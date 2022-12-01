@@ -1,16 +1,37 @@
 # 1. Exploratory Data Analysis
 ## 1. Data Sourcing
 ### 1. Introduction to EDA
+* EDA is arguably the most important and revelatory step in any kind of data analysis.
 ### 2. Introduction
 ### 3. Public and Private Data
+- A large amount of data collected by the government or other public agencies is made public for the purposes of research. Such data sets do not require special permission for access and are therefore called public data.
+- private data is that which is sensitive to organisations and is thus not available in the public domain. Banking, telecom, retail, and media are some of the key private sectors that rely heavily on data to make decisions
 ### 4. Private Data
+- While banks use data to make credit related decisions, telecoms use data to optimise plans for customers and predict customer churn. HR data analytics helps identify and predict employee behaviour.
+- While retail data analytics helps drive decisions such as pricing and stocking, the media industry uses data extensively to target viewers better. Advertisers use data to identify best avenues for targeting customers, while journalists use data visualisation to aid information.
 ### 5. Public Data
+- [Awesome Public Datasets on GitHub](https://github.com/caesar0301/awesome-public-datasets) contains a directory of sports data from tennis, cricket, football, basketball and other sports
 ### 6. Public Data Exercise
 ### 7. Summary
 ## 2. Data Cleaning
 ### 1. Introduction
 ### 2. Fixing Rows and Columns
+- Checklist for Fixing Rows
+  * Delete summary rows: Total, Subtotal rows
+  * Delete incorrect rows: Header rows, Footer rows
+  * Delete extra rows: Column number, indicators, Blank rows, Page No.
+- Checklist for Fixing Columns
+  * Merge columns for creating unique identifiers if needed: E.g. Merge State, City into Full address
+  * Split columns for more data: Split address to get State and City to analyse each separately
+  * Add column names: Add column names if missing
+  * Rename columns consistently: Abbreviations, encoded columns
+  * Delete columns: Delete unnecessary columns
+  * Align misaligned columns: Dataset may have shifted columns
 ### 3. Missing Values
+- **Set values as missing values**: Identify values that indicate missing data, and yet are not recognised by the software as such, e.g treat blank strings, "NA", "XX", "999", etc. as missing.
+- **Adding is good, exaggerating is bad**: You should try to get information from reliable external sources as much as possible, but if you can’t, then it is better to keep missing values as such rather than exaggerating the existing rows/columns.
+- **Delete rows, columns**: Rows could be deleted if the number of missing values are significant in number, as this would not impact the analysis. Columns could be removed if the missing values are quite significant in number.
+- **Fill partial missing values using business judgement:** Missing time zone, century, etc. These values are easily identifiable.
 ### 4. Standardising Values
 ### 5. Invalid Values
 ### 6. Filtering Data
