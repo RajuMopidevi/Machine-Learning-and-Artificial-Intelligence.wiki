@@ -146,6 +146,7 @@
 - word frequency distribution :  visualising the word frequencies of a given text corpus.
 - **The Zipf's law** : (discovered by the linguist-statistician George Zipf) states that the frequency of a word is inversely proportional to the rank of the word, where rank 1 is given to the most frequent word, 2 to the second most frequent and so on. This is also called the **power law distribution**
 - stopwords - these are the words having the highest frequencies (or lowest ranks) in the text, and are typically of limited 'importance'.
+- [Working with Stop Word in google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Regular_Expressions_.ipynb)
 - stopwords are removed from the text for two reasons:
 * They provide no useful information, especially in applications such as spam detector or search engine. Therefore, you’re going to remove stopwords from the spam dataset.
 * Since the frequency of words is very high, removing stopwords results in a much smaller data as far as the size of data is concerned. Reduced size results in faster computation on text data. There’s also the advantage of less number of features to deal with if stopwords are removed.
