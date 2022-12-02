@@ -155,8 +155,35 @@
 - **Tokenisation** : Break the text into different words, so that each word can be used as a feature to detect whether the given message is a spam or not.
 - Tokenisation - a technique that’s used to split the text into smaller elements. These elements can be characters, words, sentences, or even paragraphs depending on the application you’re working on.
 - [Tokenisation in Google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/tokenisation_.ipynb)
+- NLTK’s tokeniser which handles various complexities of text. One of them is that it handles contractions such as “can’t”, “hasn’t”, “wouldn’t”, and other contraction words and splits these up although there is no space between them.
+- “o’clock” is not a contraction word
+- popular tokenisers are:
+   + **Word tokeniser** splits text into different words.
+   + **Sentence tokeniser** splits text in different sentence.
+   + **Tweet tokeniser** handles emojis and hashtags that you see in social media texts
+   + **Regex tokeniser** lets you build your own custom tokeniser using regex patterns of your choice.
 ### 4. Bag-of-Words Representation
+- **bag-of-words representation** : The central idea is that any given piece of text, i.e., tweets, articles, messages, emails etc., can be “represented” by a list of all the words that occur in it (after removing the stopwords) 
+- the sequence of occurrence does not matter.
+- Each document sits on a separate row and each word of the vocabulary has a its own column. These vocabulary words are also called as **features of the text**.
+- values inside any cell can be filled in two ways 
+  1. you can either fill the cell with the frequency of a word (i.e. a cell can have a value of 0 or more)
+  2. fill the cell with either 0, in case the word is not present or 1, in case the word is present (binary format)
+- [Bag of Words in Google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/bag%2Bof%2Bwords.ipynb)
+- Redundancy is going to increase the number of features due to which the classifier can face the _curse of dimensionality_ (error increases with the increase in number of features).
 ### 6. Stemming and Lemmatization
+- The process of reducing the inflected forms of a word to its root form, which is also called **stemming**
+- Stemming makes sure that different variations of a word, say ‘warm’, warmer’, ‘warming’ and ‘warmed,’ are represented by a single token - ‘warm’, because they all represent the same information (represented by the 'stem' of the word). 
+- the stemmer will convert all the variants of ‘drive’ and ‘racing’ to those root forms only
+- The process of reducing the inflected forms of a word to its dictionary form, which is also called the **‘lemma’**
+- WordNet is a lexical database that can be used to lemmatise words in Python
+- Computationally more expensive as compared to stemming.
+- two popular stemmers:
+  * **Porter stemmer**: This was developed in 1980 and works only on English words. You can find all the detailed rules of this stemmer [here](http://snowball.tartarus.org/algorithms/porter/stemmer.html).
+  * **Snowball stemmer**: This is a more versatile stemmer that not only works on English words but also on words of other languages such as French, German, Italian, Finnish, Russian, and many more languages. You can learn more about this stemmer [here](http://snowball.tartarus.org/).
+- Words such as ‘feet’, ‘drove’, ‘arose’, ‘bought’, etc. can’t be reduced to their correct base form using a stemmer
+- A stemmer is a rule based technique, and hence, it is much faster than the lemmatizer (which searches the dictionary to look for the lemma of a word). On the other hand, a stemmer typically gives less accurate results than a lemmatizer.
+- A lemmatizer is slower because of the dictionary lookup but gives better results than a stemmer. Now, as a side note, it is important to know that for a lemmatizer to perform accurately, you need to provide the part-of-speech tag 
 ### 7. Final Bag-of-Words Representation
 ### 8. TF-IDF Representation
 ### 9. Building a Spam Detector-I
