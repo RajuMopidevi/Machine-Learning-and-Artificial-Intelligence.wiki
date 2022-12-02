@@ -1,7 +1,7 @@
 # 1. NLP Lexical Processing
 ## 1. Introduction to NLP
 ### 1. Introduction
-            - Text analytics(NLP) plays a very vital role in today’s era because of the sheer volume of text data that users generate around the world on digital channels such as social media apps, e-commerce websites, blog posts, etc
+- Text analytics(NLP) plays a very vital role in today’s era because of the sheer volume of text data that users generate around the world on digital channels such as social media apps, e-commerce websites, blog posts, etc
 ### 2. NLP: Areas of Application
 1. Social Media Analytics
 2. Banking and loan Processing
