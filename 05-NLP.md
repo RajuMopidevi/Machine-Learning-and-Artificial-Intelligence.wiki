@@ -203,8 +203,8 @@
 ### 11. Custom NER: Python Implementation Part-I
 ### 12. Custom NER: Python Implementation Part-II
 ### 13. Summary
-## 3. Semantic Processing I
-### 1. Knowledge Graph
+# 3. Semantic Processing I
+## 1. Knowledge Graph
 ### 1. Introduction to Semantic Processing
 ### 2. Knowledge Graphs
 ### 3. WordNet - Relation Between Senses
