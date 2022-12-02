@@ -131,8 +131,8 @@
    * Extracting phone numbers, and other patterns.
    * checking if a new password meets the minimum criteria or not
 - [Bonus excercise](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Bonus%2Bexercise%2Bwith%2Bsolution.ipynb)
-# 2. Basic Lexical Processing
-## 1. Introduction
+## 2. Basic Lexical Processing
+### 1. Introduction
 - Corpus is just a name to refer to textual data in NLP jargon.
 - How to preprocess text using techniques such as
   - Tokenisation
@@ -142,7 +142,7 @@
 - How to build a spam detector using one of the following models:
   - Bag-of-words model
   - TF-IDF model
-## 2. Word Frequencies and Stop Words
+### 2. Word Frequencies and Stop Words
 - word frequency distribution :  visualising the word frequencies of a given text corpus.
 - **The Zipf's law** : (discovered by the linguist-statistician George Zipf) states that the frequency of a word is inversely proportional to the rank of the word, where rank 1 is given to the most frequent word, 2 to the second most frequent and so on. This is also called the **power law distribution**
 - stopwords - these are the words having the highest frequencies (or lowest ranks) in the text, and are typically of limited 'importance'.
@@ -150,21 +150,21 @@
 * They provide no useful information, especially in applications such as spam detector or search engine. Therefore, you’re going to remove stopwords from the spam dataset.
 * Since the frequency of words is very high, removing stopwords results in a much smaller data as far as the size of data is concerned. Reduced size results in faster computation on text data. There’s also the advantage of less number of features to deal with if stopwords are removed.
 * you’re not going to remove the rarely occurring words because they might provide useful information in spam detection
-## 3. Tokenisation
-## 5. Bag-of-Words Representation
-## 6. Stemming and Lemmatization
-## 7. Final Bag-of-Words Representation
-## 8. TF-IDF Representation
-## 9. Building a Spam Detector-I
-## 10. Building a Spam Detector-II
-## 11. Summary
-# 3. Advanced Lexical Processing
-## 1. Introduction
-## 2. Canonicalisation
-## 3. Phonetic Hashing
-## 4. Edit Distance
-## 5. Spell Corrector - I
-## 6. Spell Corrector - II
-## 7. Pointwise Mutual Information - I
-## 8. Pointwise Mutual Information - II
-## 9. Summary
+### 3. Tokenisation
+### 5. Bag-of-Words Representation
+### 6. Stemming and Lemmatization
+### 7. Final Bag-of-Words Representation
+### 8. TF-IDF Representation
+### 9. Building a Spam Detector-I
+### 10. Building a Spam Detector-II
+### 11. Summary
+## 3. Advanced Lexical Processing
+### 1. Introduction
+### 2. Canonicalisation
+### 3. Phonetic Hashing
+### 4. Edit Distance
+### 5. Spell Corrector - I
+### 6. Spell Corrector - II
+### 7. Pointwise Mutual Information - I
+### 8. Pointwise Mutual Information - II
+### 9. Summary
