@@ -326,7 +326,12 @@
  $$PMI(z, y, x) = log [(P(z,y,x))/(P(z)P(y)P(x))]$$
  $$= log [(P(z|y, x)*P(y|x))*P(x)/(P(z)P(y)P(x))]$$
  $$= log [(P(z|y, x)*P(y|x))/([P(z)P(y))] $$
-
+- The window to look at to calculate the probability of a word or phrase is called the occurrence context
+- Various choices for occurrence contexts:
+  1. Entire document
+  2. Paragraph
+  3. Sentence
+  4. Word
 ### 8. Pointwise Mutual Information - II
 ### 9. Summary
 # 2. Syntactic Processing
