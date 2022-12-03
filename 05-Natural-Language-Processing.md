@@ -294,7 +294,24 @@
   * state-of-the-art performers which use deep learning architectures
 - Norvig’s spell corrector which gives you really good performance and result
 - [Spell corrector ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/spell_corrector.ipynb)
--
+- function `words()` : tokenises any document that’s passed to it
+- ‘Counter’ class : creates a frequency distribution of the words present in the seed document. Each word is stored along with its count in a Python dictionary format You could also use the NLTK’s `FreqDist()`
+- A seed document acts like a lookup dictionary for a spell corrector since it contains the correct spellings of each word. 
+- a seed document not only contains all the correct words but it could also be used to create a frequency distribution of all these words. This frequency will be taken into consideration when there are more than one possibly correct words for a given misspelled word.
+- The `edits_one()` function creates all the possible words that are one edit distance away from the input word. Most of the words that this function creates are garbage
+-  `edits_two()` function creates a list of all the possible words that are two edits away from the input word. Most of these words will also be garbage
+- The `known()` function filters out the valid English word from a list of given words. It uses the frequency distribution as a dictionary that was created using the seed document. If the words created using edits_one() and edits_two() are not in the dictionary, they’re discarded.
+- `possible_corrections()` returns a list of all the potential words that can be the correct alternative spelling.
+   1. It first checks if the word is correct or not, i.e. if the word typed by the user is a present in the dictionary or not. If the word is present, it returns no spelling suggestions since it is already a correct dictionary word.
+   2. If the user types a word which is not a dictionary word, then it creates a list of all the known words that are one edit distance away. If there are no valid words in the list created by edits_one() only then this function fetches a list of all known words that are two edits away from the input word
+   3. If there are no known words that are two edits away, then the function returns the  original input word. This means that there are no alternatives that the spell corrector could find. Hence, it simply returns the original word.
+- `prob()`:  The function returns the probability of an input word. This is exactly why you need a seed document instead of a dictionary.
+- The possible_corrections() function will return all these words. But the prob() function will create a probability associated with each of these suggestions and return the one with highest probability.
+   ```python
+      from spell_corrector import rectify
+      correct = rectify("laern")
+      print(correct)
+    ```
 ### 6. Spell Corrector - II
 ### 7. Pointwise Mutual Information - I
 ### 8. Pointwise Mutual Information - II
