@@ -165,6 +165,9 @@
 ### 4. Bag-of-Words Representation
 - **bag-of-words representation** : The central idea is that any given piece of text, i.e., tweets, articles, messages, emails etc., can be “represented” by a list of all the words that occur in it (after removing the stopwords) 
 - the sequence of occurrence does not matter.
+- The number of rows is equal to the number of documents
+- The number of columns is equal to the vocabulary size of the text corpus.
+- The value inside a cell which corresponds to a document ‘d’ and a term ‘t’ is non-zero if ‘t’ appears one or more times in 'd'.
 - Each document sits on a separate row and each word of the vocabulary has a its own column. These vocabulary words are also called as **features of the text**.
 - values inside any cell can be filled in two ways 
   1. you can either fill the cell with the frequency of a word (i.e. a cell can have a value of 0 or more)
