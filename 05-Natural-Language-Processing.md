@@ -198,6 +198,7 @@
 - The formula to calculate TF-IDF weight of a term in a document is:
    $$tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
    $$idf_{t} = log \frac{total number of documents}{total terms that have term 't'}$$
+   $$tf - idf = tf_{t,d} * idf_{t} $$
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
 ### 11. Summary
