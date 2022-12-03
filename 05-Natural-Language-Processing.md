@@ -315,6 +315,7 @@
       correct = rectify("laern")
       print(correct)
     ```
+- Here function 'rectify'  and function 'spell_check'(in the video) work the same.
 ### 7. Pointwise Mutual Information - I
 - **pointwise mutual information** (PMI): If the PMI score is more than a certain threshold then you can choose to replace these terms with a single term such as ‘International_Institute_of_Information_Technology_Bangalore’.
 - Advanced Tokenisation: 
