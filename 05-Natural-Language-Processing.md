@@ -189,7 +189,14 @@
 - With POS tag for each word, lemmatization will have more accuracy than stemming, but it will take a lot of time.
 ### 7. Final Bag-of-Words Representation
 - [Final Bag of words ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/final%2Bbag%2Bof%2Bwords.ipynb)
+- Lemmatization wont perform well if
+  - POS tag of the word is not passed along with the word
+  - Lemmatization only works on correctly spelt words. If there are a lot of misspelt words in the dataset, lemmatization makes no changes to them.
 ### 8. TF-IDF Representation
+- The term TF stands for term frequency, and the term IDF stands for inverse document frequency
+- TF-IDF model, takes into the account the importance of each word. In the bag-of-words model, each word is assumed to be equally important.
+- The formula to calculate TF-IDF weight of a term in a document is:
+$$ tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
 ### 11. Summary
