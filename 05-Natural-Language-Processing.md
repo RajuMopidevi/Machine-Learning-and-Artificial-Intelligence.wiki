@@ -287,7 +287,14 @@
   + **Substitution** of a letter in the source string. To convert ‘Iran’ to ‘Iraq’, you need to substitute ‘n’ with ‘q’
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/LevenshteinEditDistance.png?raw=true)
 - [Edit Distance ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/edit%2Bdistance.ipynb)
+- The Damerau–Levenshtein distance, apart from allowing the three edit operations, also allows the swap (transposition) operation between two adjacent characters which costs only one edit instead of two
 ### 5. Spell Corrector - I
+- Spell Corrector Techniques
+  * very basic and elementary which use lexical processing
+  * state-of-the-art performers which use deep learning architectures
+- Norvig’s spell corrector which gives you really good performance and result
+- [Spell corrector ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/spell_corrector.ipynb)
+-
 ### 6. Spell Corrector - II
 ### 7. Pointwise Mutual Information - I
 ### 8. Pointwise Mutual Information - II
