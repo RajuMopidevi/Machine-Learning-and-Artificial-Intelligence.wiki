@@ -364,7 +364,6 @@
 - A word can be tagged as a noun, verb, adjective, adverb, preposition, etc., depending upon its role in the sentence. These tags are called the PoS tags. 
 - Assigning the correct tag, such as noun, verb and adjective, is one of the most fundamental tasks in syntactic analysis.
 - Parts of speech (PoS) are the groups or classes of words that have similar grammatical properties and play similar roles in a sentence. - - PoS are defined based on how they relate to the neighbouring words.
-### 4. PoS Tagging
 - A PoS tag can be classified in two ways: open class and closed class.
 - Open class refers to tags that are evolving over time and where new words are being added for the PoS tag.
   - Noun
@@ -385,11 +384,16 @@
     - Words that can be added or taken from another language such as 'Yoga','Karma'
     - Words that are nouns but can be used as verbs such as ‘Google’
     - Words that are formed by a combination of two words such as football, full moon and washing machine
+    - A [proper noun](https://universaldependencies.org/docs/u/pos/https://universaldependencies.org/docs/u/pos/) is a noun (or nominal content word) that is the name (or part of the name) of a specific individual, place or object and is covered under open class.
+    - [Adverbs ](https://universaldependencies.org/docs/u/pos/)are words that typically modify verbs for categories such as time, place, direction or manner. They may also modify adjectives and other adverbs.
+    - An [interjection ](https://universaldependencies.org/docs/u/pos/)is a word that is used most often as an exclamation or part of an exclamation. It typically expresses an emotional reaction, is not syntactically related to other accompanying expressions and may include a combination of sounds not otherwise found in the language. It is covered under open class.
   - Closed Class
     - Articles: a, an, the 
     - Pronouns: you and I 
 - [spaCy ](https://spacy.io/)is an open-source library used for advanced natural language processing
 - alphabetical list of 36 part-of-speech tags used in the [Penn Treebank Project](https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)
+### 4. PoS Tagging
+- ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Upgrad_POSTagging.png?raw=true)
 ### 5. Hidden Markov Model - I
 ### 6. Hidden Markov Model - II
 ### 7. PoS Tagging Application Part - I
