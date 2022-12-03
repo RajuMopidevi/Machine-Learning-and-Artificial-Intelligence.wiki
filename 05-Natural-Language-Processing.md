@@ -310,11 +310,11 @@
 - The possible_corrections() function will return all these words. But the prob() function will create a probability associated with each of these suggestions and return the one with highest probability.
 
 ### 6. Spell Corrector - II
-   ```python
+```python
    from spell_corrector import rectify
    correct = rectify("laern")
    print(correct)
-    ```
+```
 - Here function 'rectify'  and function 'spell_check'(in the video) work the same.
 ### 7. Pointwise Mutual Information - I
 - **pointwise mutual information** (PMI): If the PMI score is more than a certain threshold then you can choose to replace these terms with a single term such as ‘International_Institute_of_Information_Technology_Bangalore’.
