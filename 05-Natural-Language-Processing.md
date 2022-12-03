@@ -45,7 +45,7 @@
       print('Encoded to UTF-8: ', amount_encoded, '\n', 'Type of string', type(amount_encoded), '\n')
      ```
 ### 5. Regular expressions: Quantifiers - I
-- [Regular expression in google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Regular_Expressions_.ipynb)
+- [![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Regular_Expressions_.ipynb)
 - A regular expression is a set of characters, or a pattern, which is used to find substrings in a given string
 - Regulars expressions are a language in itself since they have their own compilers
 - Used for feature extraction from text, string replacement and other string manipulations
@@ -130,7 +130,7 @@
    * Extracting emails
    * Extracting phone numbers, and other patterns.
    * checking if a new password meets the minimum criteria or not
-- [Bonus excercise](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Bonus%2Bexercise%2Bwith%2Bsolution.ipynb)
+- [Bonus excercise ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Bonus%2Bexercise%2Bwith%2Bsolution.ipynb)
 ## 2. Basic Lexical Processing
 ### 1. Introduction
 - Corpus is just a name to refer to textual data in NLP jargon.
@@ -154,7 +154,7 @@
 ### 3. Tokenisation
 - **Tokenisation** : Break the text into different words, so that each word can be used as a feature to detect whether the given message is a spam or not.
 - Tokenisation - a technique that’s used to split the text into smaller elements. These elements can be characters, words, sentences, or even paragraphs depending on the application you’re working on.
-- [Tokenisation in Google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/tokenisation_.ipynb)
+- [Tokenisation ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/tokenisation_.ipynb)
 - NLTK’s tokeniser which handles various complexities of text. One of them is that it handles contractions such as “can’t”, “hasn’t”, “wouldn’t”, and other contraction words and splits these up although there is no space between them.
 - “o’clock” is not a contraction word
 - popular tokenisers are:
@@ -169,7 +169,7 @@
 - values inside any cell can be filled in two ways 
   1. you can either fill the cell with the frequency of a word (i.e. a cell can have a value of 0 or more)
   2. fill the cell with either 0, in case the word is not present or 1, in case the word is present (binary format)
-- [Bag of Words in Google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/bag%2Bof%2Bwords.ipynb)
+- [Bag of Words ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/bag%2Bof%2Bwords.ipynb)
 - Redundancy is going to increase the number of features due to which the classifier can face the _curse of dimensionality_ (error increases with the increase in number of features).
 ### 6. Stemming and Lemmatization
 - The process of reducing the inflected forms of a word to its root form, which is also called **stemming**
@@ -184,7 +184,7 @@
 - Words such as ‘feet’, ‘drove’, ‘arose’, ‘bought’, etc. can’t be reduced to their correct base form using a stemmer
 - A stemmer is a rule based technique, and hence, it is much faster than the lemmatizer (which searches the dictionary to look for the lemma of a word). On the other hand, a stemmer typically gives less accurate results than a lemmatizer.
 - A lemmatizer is slower because of the dictionary lookup but gives better results than a stemmer. Now, as a side note, it is important to know that for a lemmatizer to perform accurately, you need to provide the part-of-speech tag. 
-- [Stemming in Google Colab](https://colab.research.google.com/github/RajuMopidevi/AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects/blob/main/05-01_LexicalProcessing/stemming.ipynb)
+- [Stemming ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects/blob/main/05-01_LexicalProcessing/stemming.ipynb)
 ### 7. Final Bag-of-Words Representation
 ### 8. TF-IDF Representation
 ### 9. Building a Spam Detector-I
