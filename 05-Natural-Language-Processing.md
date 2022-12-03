@@ -34,7 +34,7 @@
   - Before even beginning with any text processing, you need to know what kind of encoding the text has and if required, modify it to another encoding format.
   - Encoding: ![table](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/encoding.png?raw=true)
   - The default encoding for strings in python is Unicode UTF-8.
-  - [Open in Google Colab](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/05_01_NLP_01.ipynb)
+  - [![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/05_01_NLP_01.ipynb)
   - ```python
       # create a string
       amount = u"₹50"
