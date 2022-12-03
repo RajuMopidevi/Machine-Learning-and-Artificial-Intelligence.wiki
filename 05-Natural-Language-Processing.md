@@ -186,7 +186,9 @@
 - A lemmatizer is slower because of the dictionary lookup but gives better results than a stemmer. Now, as a side note, it is important to know that for a lemmatizer to perform accurately, you need to provide the part-of-speech tag. 
 - [Stemming ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects/blob/main/05-01_LexicalProcessing/stemming.ipynb)
 - [Lemmatization ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/lemmatization.ipynb)
+- With POS tag for each word, lemmatization will have more accuracy than stemming, but it will take a lot of time.
 ### 7. Final Bag-of-Words Representation
+- [Final Bag of words ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/final%2Bbag%2Bof%2Bwords.ipynb)
 ### 8. TF-IDF Representation
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
