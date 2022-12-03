@@ -255,7 +255,7 @@
     6. h, w, y => unencoded
   3. Remove all vowels
   4. Continue till the code has one letter and three numbers. If the length of Code is greater than four, then truncate it to four letters. In case the code is shorter than four letters, pad it with zeroes. 
-
+- [Soundex ![](https://colab.research.google.com/assets/colab-badge.svg)] (https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/soundex.ipynb)
 - Arriving at the Sounds of ‘Chennai’
   1. ‘C’ becomes the first letter
   2. After encoding, the code becomes CE55AI
