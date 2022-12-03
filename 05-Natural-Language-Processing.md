@@ -285,6 +285,7 @@
   + **Insertion** of a letter in the source string. To convert ‘color’ to ‘colour’, you need to insert the letter ‘u’ in the source string.
   + **Deletion** of a letter from the source string. To convert ‘Matt’ to ‘Mat’, you need to delete one of the ‘t’s from the source string.
   + **Substitution** of a letter in the source string. To convert ‘Iran’ to ‘Iraq’, you need to substitute ‘n’ with ‘q’
+- ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/LevenshteinEditDistance.png?raw=true)
 ### 5. Spell Corrector - I
 ### 6. Spell Corrector - II
 ### 7. Pointwise Mutual Information - I
