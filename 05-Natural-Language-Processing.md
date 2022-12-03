@@ -394,6 +394,14 @@
 - alphabetical list of 36 part-of-speech tags used in the [Penn Treebank Project](https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)
 ### 4. PoS Tagging
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Upgrad_POSTagging.png?raw=true)
+- How to Build a PoS Tager ?
+  1. Given a set of training documents, prepare a list of all the PoS tags assigned to a word and their respective frequencies. 
+  2. Sentence S1={W4, W1,W3,}
+  3. Predictions: W4 -> Noun, W1 -> Adjective, W3 -> Pronoun
+- ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/NaiveModel.png?raw=true)
+  - In this table, the word ‘Word_1’ occurs as a noun two times, and as an adjective, it occurs six times and so on in the training dataset
+  - In this approach, we miss the context and same PoS tagging is applied all the time
+- simple frequency-based PoS tagger, you cannot distinguish its PoS tags in different situations.
 ### 5. Hidden Markov Model - I
 ### 6. Hidden Markov Model - II
 ### 7. PoS Tagging Application Part - I
