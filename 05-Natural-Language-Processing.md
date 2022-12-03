@@ -347,8 +347,49 @@
 ## 1. Introduction to Syntactic Processing & PoS Tagging
 ### 1. Introduction
 ### 2. Syntax and Syntactic Processing
+- arrangement of words in a sentence plays a crucial role in better understanding the meaning of the sentence. These arrangements are governed by a set of rules that we refer to as ‘syntax’, and the process by which a machine understands the syntax is referred to as syntactic processing
+- Syntax: A set of rules that govern the arrangement of words and phrases to form a meaningful and well-formed sentence
+- Syntactic processing: A subset of NLP that deals with the syntax of the language.
+- Syntactic analysis checks the grammatical structure of a sentence. Semantic analysis deals with the meaning of a sentence.
+- Syntactic Processing forms the backbone of various NLP applications where it is cubical to understand the meaning and structure of language.
+- Lexical analysis is the data pre-processing and feature extraction step. It involves analysis at word level. Syntactical analysis aims at finding structural relationships among the words of a sentence.
+- lexical processing does **not** look
+  - Word order and meaning. 
+    - Syntactic analysis aims to find how words are dependent on each other. Changing the word order will make it difficult to comprehend a sentence.
+  - Incorporating stop words to analyse the grammatical structure of sentences
+    - Removing stop words can altogether change the meaning of a sentence; hence, syntactic processing analyses the grammatical structure of     a sentence by incorporating stop words.
+  - Identifying the parts-of-speech words in a sentence
+    - Identifying the correct part of speech of a word is important. Example:'cuts and bruises on his face' (Here, 'cuts' is a noun.) 'he cuts an apple' (Here, 'cuts' is a verb.)
 ### 3. Parts of Speech
+- A word can be tagged as a noun, verb, adjective, adverb, preposition, etc., depending upon its role in the sentence. These tags are called the PoS tags. 
+- Assigning the correct tag, such as noun, verb and adjective, is one of the most fundamental tasks in syntactic analysis.
+- Parts of speech (PoS) are the groups or classes of words that have similar grammatical properties and play similar roles in a sentence. - - PoS are defined based on how they relate to the neighbouring words.
 ### 4. PoS Tagging
+- A PoS tag can be classified in two ways: open class and closed class.
+- Open class refers to tags that are evolving over time and where new words are being added for the PoS tag.
+  - Noun
+  - Verb
+  - Adjective
+  - Adverb
+  - Interjection
+- Closed class refers to tags that are fixed and do not change with time.
+  - Prepositions
+  - Pronouns
+  - Conjunctions
+  - Articles
+  - Determiners
+  - Numerals
+- Examples
+  - Open Class
+    - Name of the person
+    - Words that can be added or taken from another language such as 'Yoga','Karma'
+    - Words that are nouns but can be used as verbs such as ‘Google’
+    - Words that are formed by a combination of two words such as football, full moon and washing machine
+  - Closed Class
+    - Articles: a, an, the 
+    - Pronouns: you and I 
+- [spaCy ](https://spacy.io/)is an open-source library used for advanced natural language processing
+- alphabetical list of 36 part-of-speech tags used in the [Penn Treebank Project](https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)
 ### 5. Hidden Markov Model - I
 ### 6. Hidden Markov Model - II
 ### 7. PoS Tagging Application Part - I
