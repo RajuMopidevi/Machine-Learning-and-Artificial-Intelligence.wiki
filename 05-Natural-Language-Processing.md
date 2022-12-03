@@ -82,6 +82,7 @@
      pattern = re.compile("a+")
      result = pattern.search("abc")
    ```
+- Here function 'rectify'  and function 'spell_check'(in the video) work the same.
 ### 8. Regular Expressions: Anchors and Wildcard
 - Anchors are used to specify the start and end of the string.
 - The ‘^’ specifies the start of the string. The character followed by the ‘^’ in the pattern should be the first character of the string in order for a string to match the pattern.
