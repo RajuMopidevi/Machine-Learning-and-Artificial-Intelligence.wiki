@@ -196,7 +196,7 @@
 - The term TF stands for term frequency, and the term IDF stands for inverse document frequency
 - TF-IDF model, takes into the account the importance of each word. In the bag-of-words model, each word is assumed to be equally important.
 - The formula to calculate TF-IDF weight of a term in a document is:
-$$ tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
+   $$ tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
 ### 11. Summary
