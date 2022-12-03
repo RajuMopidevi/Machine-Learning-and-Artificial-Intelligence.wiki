@@ -333,6 +333,15 @@
   3. Sentence
   4. Word
 ### 8. Pointwise Mutual Information - II
+- n-grams: N-Grams: A sequence of ’n’ consecutive words from an input stream
+  - Example: “To be or not to be”
+  - Bigram(2-gram) of above string
+    - (“To be”, “be or”,”or not”,”not to”,”to be”)
+- calculating PMI for terms whose length is more than two is still very costly for any relatively large corpus of text
+- After calculating the PMI score, you can compare it with a cutoff value and see if PMI is larger or smaller than the cutoff value.
+- A good cutoff value is zero. Terms with PMI larger than zero are valid terms, i.e. they don’t need to be tokenised into different words
+  - For example, the term ‘New Delhi’ has a PMI greater than zero. It can be replaced with ‘New_Delhi’. This way, it won’t be tokenised while using the NLTK tokeniser.
+
 ### 9. Summary
 # 2. Syntactic Processing
 ## 1. Introduction to Syntactic Processing & PoS Tagging
