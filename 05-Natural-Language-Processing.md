@@ -200,6 +200,9 @@
    $$idf_{t} = log \frac{total number of documents}{total documents that have term 't'}$$
    $$tf - idf = tf_{t,d} * idf_{t} $$
 - For a given set of documents, the idf score of a term is same across all the documents. 
+- In the **tf score** representation, some people use only the frequency of the term, i.e. they don’t divide the frequency of the term with the total number of terms
+- In the **idf score** representation, some people use natural log instead of the log with base 10
+[TF IDF ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/tf_idf.ipynb)
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
 ### 11. Summary
