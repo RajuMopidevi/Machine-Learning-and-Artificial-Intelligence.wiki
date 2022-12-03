@@ -323,9 +323,9 @@
   2. Terms such as ‘New York’, ‘Indian Institute of Technology’ should be represented as single entity.
 - $$PMI(x, y) = log ( P(x, y)/P(x)P(y) )$$
 - For terms with three words, the formula becomes:
-  $$$PMI(z, y, x) = log [(P(z,y,x))/(P(z)P(y)P(x))]$$$
-  $$$= log [(P(z|y, x)*P(y|x))*P(x)/(P(z)P(y)P(x))]$$$
-  $$$= log [(P(z|y, x)*P(y|x))/([P(z)P(y))] $$$
+- $$$PMI(z, y, x) = log [(P(z,y,x))/(P(z)P(y)P(x))]$$$
+- $$$= log [(P(z|y, x)*P(y|x))*P(x)/(P(z)P(y)P(x))]$$$
+- $$$= log [(P(z|y, x)*P(y|x))/([P(z)P(y))] $$$
 
 ### 8. Pointwise Mutual Information - II
 ### 9. Summary
