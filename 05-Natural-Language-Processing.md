@@ -261,7 +261,30 @@
   2. After encoding, the code becomes CE55AI
   3. After removing the vowels and merging 55 into a single 5, the code becomes C5
   4. The code is shorter than four letters, so it is padded with zeros to get the final code C500
+- American Soundex is the most popular Soundex algorithm. It buckets British and American spellings of a word to a common code.
+- It doesn't matter which language the input word comes from - as long as the words sound similar, they will get the same hash code.
+- Arriving at the Sounds of ‘Mississippi’
+  1. After mapping the consonants, the code becomes MI22I22I11I.
+  2. remove all the vowels => M21
+  3. Pad/Truncate to make it 4 characters => M210
+- The vowels and the letters ‘H’, ‘Y’ and ‘W’ are the letters whose sounds change in a word in different accents and pronunciations.
+- Words with different pronunciations tend to have same consonant sounds but different vowels and ‘H’, ‘Y’ and ‘W’ sounds. Hence, they are not the identity of the words. The consonants are the real identity of the words except for the consonants ‘H’, ‘Y’ and ‘W’.
+- | city names | Soundex codes  |
+  | ------ | --------|  
+  |Banglore | B524 |
+  |Bengaluru | B524 |
+  |Bagalkota | B242 |
+  |Bombay | B510 |
+  |Bambai | B510 |
+  |Mumbai | M510 |
+  |Mysuru | M260 |
+  | Chandigarh|C532|
 ### 4. Edit Distance
+- An edit distance is a distance between two strings which is a non-negative integer number. The minimum number of edits required to convert a string into another.
+- An edit operation can be one of the following:
+  + **Insertion** of a letter in the source string. To convert ‘color’ to ‘colour’, you need to insert the letter ‘u’ in the source string.
+  + **Deletion** of a letter from the source string. To convert ‘Matt’ to ‘Mat’, you need to delete one of the ‘t’s from the source string.
+  + **Substitution** of a letter in the source string. To convert ‘Iran’ to ‘Iraq’, you need to substitute ‘n’ with ‘q’
 ### 5. Spell Corrector - I
 ### 6. Spell Corrector - II
 ### 7. Pointwise Mutual Information - I
