@@ -307,13 +307,24 @@
    3. If there are no known words that are two edits away, then the function returns the  original input word. This means that there are no alternatives that the spell corrector could find. Hence, it simply returns the original word.
 - `prob()`:  The function returns the probability of an input word. This is exactly why you need a seed document instead of a dictionary.
 - The possible_corrections() function will return all these words. But the prob() function will create a probability associated with each of these suggestions and return the one with highest probability.
+
+### 6. Spell Corrector - II
    ```python
       from spell_corrector import rectify
       correct = rectify("laern")
       print(correct)
     ```
-### 6. Spell Corrector - II
 ### 7. Pointwise Mutual Information - I
+- **pointwise mutual information** (PMI): If the PMI score is more than a certain threshold then you can choose to replace these terms with a single term such as ‘International_Institute_of_Information_Technology_Bangalore’.
+- Advanced Tokenisation: 
+  1. Involves identifying separate terms and representing them as a single token.
+  2. Terms such as ‘New York’, ‘Indian Institute of Technology’ should be represented as single entity.
+- $$PMI(x, y) = log ( P(x, y)/P(x)P(y) )$$
+- For terms with three words, the formula becomes:
+  $$$PMI(z, y, x) = log [(P(z,y,x))/(P(z)P(y)P(x))]
+                  = log [(P(z|y, x)*P(y|x))*P(x)/(P(z)P(y)P(x))]
+                  = log [(P(z|y, x)*P(y|x))/([P(z)P(y))] $$$
+
 ### 8. Pointwise Mutual Information - II
 ### 9. Summary
 # 2. Syntactic Processing
