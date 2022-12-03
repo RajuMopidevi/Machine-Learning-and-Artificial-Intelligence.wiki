@@ -195,6 +195,7 @@
 ### 8. TF-IDF Representation
 - The term TF stands for term frequency, and the term IDF stands for inverse document frequency
 - TF-IDF model, takes into the account the importance of each word. In the bag-of-words model, each word is assumed to be equally important.
+- the rationale behind the concept of inverse document frequency to capture word importance : If a term appears only in a select few documents, it is considered as important. The idea behind including the inverse document frequency was to get a holistic view of the word importance based on looking at the presence of the words in other documents too, rather than just looking at its presence in the current document.
 - The formula to calculate TF-IDF weight of a term in a document is:
    $$tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
    $$idf_{t} = log \frac{total number of documents}{total documents that have term 't'}$$
