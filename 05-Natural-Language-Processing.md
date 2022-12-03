@@ -205,7 +205,15 @@
 - [TF IDF ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/tf_idf.ipynb)
 ### 9. Building a Spam Detector-I
 - [Spam Detector ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Spam%2BDetector.ipynb)
+- Words less than a certain threshold are removed to eliminate special characters such as double exclamation marks, or double dots (the period character). And you won’t lose any information by doing this because there are no words less than two characters other than some stopwords (such as ‘am’, ‘is’, etc.).
 ### 10. Building a Spam Detector-II
+- Naive Bayes assumes independence between features. Now, in text classification such as spam detection, only the presence of certain words matter. It doesn't matter if they occur before or after certain words. Hence, Naive Bayes often performs very well on these problems.
+-  ‘binary’ parameter to ‘True’ in the CountVectorizer() function : ‘1’ means the word, ‘0’ means the absence of that word in that document.
+-  pickle library can be used to save the model on the disk.
+- Improve spam detector
+  * Look for the phone numbers in the message
+  * Look for the capitalized words at the start of the message.
+  * Look for multiple special characters such as exclamation marks.
 ### 11. Summary
 ## 3. Advanced Lexical Processing
 ### 1. Introduction
