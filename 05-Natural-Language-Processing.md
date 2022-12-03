@@ -222,7 +222,45 @@
 ## 3. Advanced Lexical Processing
 ### 1. Introduction
 ### 2. Canonicalisation
+- **canonicalisation** means to reduce a word to its base form. Stemming and lemmatization were just specific instances of it. Stemming tries to reduce a word to its root form. Lemmatization tries to reduce a word to its lemma. The root and the lemma are nothing but the base forms of the inflected words.
+-   | British Spelling  | Americal Spelling |
+    |----------|--------------|
+    | Colour   | Color |
+    | Theatre   | Theatre |
+    | Defence   | Defense |
+    | Travelling   | Traveling |
+    | Tokenise   | Tokenize |
+- working on a text corpus which contains misspelt words ( Ex: ‘disappearing’ - ‘dissappearng’  and ’disapearing’)
+  * Stemming gives -  ‘dissappear’ and ‘disapear’ ( Still have redundant tokens)
+  * lemmatization won’t even work on these two words and will return the same words if it is applied because it only works on correct dictionary spelling
+- **edit distance** which can then be used to build a spell corrector to rectify the spelling errors in the text
+- **phonetic hashing** which will help you canonicalise different versions of the same word to a base word.
 ### 3. Phonetic Hashing
+- **phonetic hashing** : reduce all the variations of a particular word to a common word
+1. Phonetic having is used to canonicalise words that have different variants but the same phonetic characteristics, i.e. the same pronunciation. 
+2. Each word is assigned. A hash code based on its phoneme
+3. The phoneme is the smallest unit of sound
+4. Soundexes are algorithms that can be used to calculate the hash code of a given word. The algorithms differ from language to language. 
+- just by looking at the pattern of the consonants, we get the pronunciation class
+- Algorithm (For a given word, apply the following steps):
+  1. Retain the first letter of the word as is
+    1. Soundex is based on the rationale that English pronunciation depends on the first letter and pattern of consonants
+        1. Example: Words such as ‘flower’,’aprln’,’brdg’ are still interpretable
+  2. Replace consonants with digits according to the following
+    1. b,f,p,v -> 1
+    2. c, g, j, k, q, s, x, z => 2
+    3. d, t => 3
+    4. m, n => 5
+    5. r => 6
+    6. h, w, y => unencoded
+  3. Remove all vowels
+  4. Continue till the code has one letter and three numbers. If the length of Code is greater than four, then truncate it to four letters. In case the code is shorter than four letters, pad it with zeroes. 
+
+- Arriving at the Sounds of ‘Chennai’
+  1. ‘C’ becomes the first letter
+  2. After encoding, the code becomes CE55AI
+  3. After removing the vowels and merging 55 into a single 5, the code becomes C5
+  4. The code is shorter than four letters, so it is padded with zeros to get the final code C500
 ### 4. Edit Distance
 ### 5. Spell Corrector - I
 ### 6. Spell Corrector - II
