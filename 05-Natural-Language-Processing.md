@@ -311,9 +311,9 @@
 
 ### 6. Spell Corrector - II
    ```python
-      from spell_corrector import rectify
-      correct = rectify("laern")
-      print(correct)
+   from spell_corrector import rectify
+   correct = rectify("laern")
+   print(correct)
     ```
 - Here function 'rectify'  and function 'spell_check'(in the video) work the same.
 ### 7. Pointwise Mutual Information - I
