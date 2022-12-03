@@ -341,7 +341,7 @@
 - After calculating the PMI score, you can compare it with a cutoff value and see if PMI is larger or smaller than the cutoff value.
 - A good cutoff value is zero. Terms with PMI larger than zero are valid terms, i.e. they don’t need to be tokenised into different words
   - For example, the term ‘New Delhi’ has a PMI greater than zero. It can be replaced with ‘New_Delhi’. This way, it won’t be tokenised while using the NLTK tokeniser.
-
+- Terms that have PMI higher than zero can be replaced by a single term by simply attaching the multiple words using an underscore.
 ### 9. Summary
 # 2. Syntactic Processing
 ## 1. Introduction to Syntactic Processing & PoS Tagging
