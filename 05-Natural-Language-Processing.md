@@ -199,6 +199,7 @@
    $$tf_{t,d} = \frac{frequency of term 't' in document 'd'}{total terms in document 'd'}$$
    $$idf_{t} = log \frac{total number of documents}{total documents that have term 't'}$$
    $$tf - idf = tf_{t,d} * idf_{t} $$
+- For a given set of documents, the idf score of a term is same across all the documents. 
 ### 9. Building a Spam Detector-I
 ### 10. Building a Spam Detector-II
 ### 11. Summary
