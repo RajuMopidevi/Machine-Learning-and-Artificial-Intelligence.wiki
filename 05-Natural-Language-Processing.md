@@ -415,8 +415,12 @@
 - **Transition matrix**: This matrix contains PoS tags in the column and row headers. Let’s try to understand the conditional probability values that have been given in the following table.
 ### 6. Hidden Markov Model - II
 - There are many combinations of PoS tags possible for the sentence ‘S’ such as NVN, NNN, VVV and VVN or NNV.
--  generalised expression of n terms and t tags
+- Score of NNN for Sentence "Sumit teaches NLP":
+  - [P(Start-Noun)*P(Sumit|Noun)]*[P(Noun-Noun)*P(teaches|Noun)]*[P(Noun-Noun)*P(NLP|Noun)]
+-  generalised expression of n terms and t tags -  t^n
 ### 7. PoS Tagging Application Part - I
+- **Heteronyms** are words that have the same spelling but mean differently when pronounced differently.
+- [Heteronyms ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Heteronyms_POS.ipynb)
 ### 8. PoS Tagging Application Part - II
 ### 9. PoS Tagging Case Study Part - I
 ### 10. PoS Tagging Case Study Part - II
