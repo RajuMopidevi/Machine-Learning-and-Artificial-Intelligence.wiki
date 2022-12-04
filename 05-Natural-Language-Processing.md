@@ -523,6 +523,7 @@
        + effect -> prep -> on
     - The word ‘markets’ is an object of the word ‘on’.
        + on -> pobj -> markets
+- [visualise the dependency parse of this sentence here.](https://explosion.ai/demos/displacy?text=Economic%20news%20had%20little%20effect%20on%20financial%20markets&model=en_core_web_sm&cpu=0&cph=0)
 ### 4. Parsing - Python Demonstration Part - I
 ### 5. Parsing - Python Demonstration Part - II
 ### 6. Parsing - Python Demonstration Part - III
