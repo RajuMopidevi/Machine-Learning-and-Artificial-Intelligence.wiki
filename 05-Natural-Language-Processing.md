@@ -476,6 +476,15 @@
 ## 2. Parsing
 ### 1. Introduction
 ### 2. Constituency Parsing
+- Constituency parsing is the process of identifying the constituents in a sentence and the relation between them. This helps understand the syntactic nature of the sentence and its meaning.
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/ConstituencyParsing.png)
+- a constituent parse tree can be divided into three levels 
+  - Sentence constituent:
+    - S (upGrad is a great platform)
+    - NP: Noun phrase (upGrad) 
+    - VP: Verb phrase (is a great platform) 
+  - Sentence words:  ‘upGrad’, ‘is’, ‘a’, ‘great’, ‘platform’
+  - Part-of-speech tags: NNP, VBZ, NP, DT, JJ, NN 
 ### 3. Dependency Parsing
 ### 4. Parsing - Python Demonstration Part - I
 ### 5. Parsing - Python Demonstration Part - II
