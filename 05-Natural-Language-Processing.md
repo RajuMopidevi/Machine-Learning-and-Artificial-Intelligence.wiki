@@ -411,8 +411,11 @@
 - two assumptions that HMM
   - The PoS tag of the next word is dependent only on the PoS tag of the current word.
   - The probability of the next word depends on the PoS tag of the next word. 
-
+- **Emission matrix**: This matrix contains all words of the corpus as row labels; the PoS tag is a column header, and the values are the conditional probability values.
+- **Transition matrix**: This matrix contains PoS tags in the column and row headers. Let’s try to understand the conditional probability values that have been given in the following table.
 ### 6. Hidden Markov Model - II
+- There are many combinations of PoS tags possible for the sentence ‘S’ such as NVN, NNN, VVV and VVN or NNV.
+-  generalised expression of n terms and t tags
 ### 7. PoS Tagging Application Part - I
 ### 8. PoS Tagging Application Part - II
 ### 9. PoS Tagging Case Study Part - I
