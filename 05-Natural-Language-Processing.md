@@ -426,10 +426,33 @@
 ```python
    model = spacy.load(“en_core_web_sm”)
 ```
-- ‘en’ stands for English language, which means you are working specifically on English language using the spaCy library.
-- ‘core’ stands for core NLP tasks such as lemmatization or PoS tagging, which means you are loading the pre-built models which can perform some of the core NLP-related tasks.
-- ‘web’ is the pre-built model of the spaCy library which you will use for NLP tasks that are trained from web source content such as blogs, social media and comments.
-- ‘sm’ means small models which are faster and use smaller pipelines but are comparatively less accurate. As a complement to ‘sm’, you can use ‘lg’ or ‘md’ for larger pipelines which will be more accurate than ‘sm’.
+- ‘**en**’ stands for English language, which means you are working specifically on English language using the spaCy library.
+- ‘**core**’ stands for core NLP tasks such as lemmatization or PoS tagging, which means you are loading the pre-built models which can perform some of the core NLP-related tasks.
+- ‘**web**’ is the pre-built model of the spaCy library which you will use for NLP tasks that are trained from web source content such as blogs, social media and comments.
+- ‘**sm**’ means small models which are faster and use smaller pipelines but are comparatively less accurate. As a complement to ‘sm’, you can use ‘**lg**’ or ‘**md**’ for larger pipelines which will be more accurate than ‘sm’.
+```python
+   #Use the model to process the input sentence
+   tokens = model("She wished she could desert him in the desert.")
+   # Print the tokens and their respective PoS tags.
+   for token in tokens:
+      print(token.text, "--", token.pos_, "--", token.tag_)
+```
+- ‘token.pos_’, it prints the part of speech and using ‘token.tag_’, it prints the PoS tags corresponding to each token in a given sentence.(provided by the Penn treebank)
+- **Word sense disambiguation (WSD)**: WSD is an open problem in computational linguistics concerned with which sense of word is used in a sentence. When the system is not able to identify its correct pronunciation for the words which have the same PoS tag but different meanings in different contexts
+- PoS tagging works pretty accurately to detect heteronyms but fails to distinguish between the words having the same spelling and the same PoS tags
+- WSD is altogether a broader area to discover and it is an open problem in computational linguistics concerned with identifying which sense of a word is used in a sentence.
+- Live 
+  - he word ‘live’ can have a VERB PoS tag and sometimes it may have an ADJECTIVE PoS tag. Consider the following two examples:
+    - We can see live (adjective) animals.
+    - I live (verb) in India.
+- Minute 
+  - The word ‘minute’ can act as an adjective (which means small, the pronunciation is ‘mainute’) or it can act as a noun (a unit of time, the pronunciation is ‘minut’). Consider the following two examples: 
+    - There is a minute (adjective) difference in crimson red and red colours.
+    - The minute (noun) hand of the clock is broken down.
+- Wind
+  - The word ‘wind’ can act as a noun (related to air movement, the pronunciation is ‘wind’) or it can act as a verb (related to tightening the spring, the pronunciation is ‘waind’). Consider the following two examples:
+    - We have experienced a heavy wind (noun) in the afternoon.
+    - Please wind (verb) up the rope on the terrace.
 ### 9. PoS Tagging Case Study Part - I
 ### 10. PoS Tagging Case Study Part - II
 ### 11. Summary
