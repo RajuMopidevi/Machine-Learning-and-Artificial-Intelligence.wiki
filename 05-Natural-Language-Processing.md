@@ -402,6 +402,9 @@
   - In this table, the word ‘Word_1’ occurs as a noun two times, and as an adjective, it occurs six times and so on in the training dataset
   - In this approach, we miss the context and same PoS tagging is applied all the time
 - simple frequency-based PoS tagger, you cannot distinguish its PoS tags in different situations.
+- two types of PoS taggers
+  - **Rule-based tagger**: Here, you assign the most frequent PoS tags that appear in the training data to the test data set. However, sometimes, it does not give satisfactory results because it does not incorporate the context of the word.
+  - **Sequential tagger (Hidden Markov Model)**: Sequence labelling is the task of assigning respective PoS tags of words in a sentence using the PoS tag of the previous word in that sentence.
 ### 5. Hidden Markov Model - I
 - Sequence labelling is the task of assigning the respective PoS tags of the words in the sentence using the PoS tag of the previous word in the sentence.
 - Hidden Markov Model can be used to do sequence labelling, which means that it takes input of words in a sequence and assigns the PoS tags to each word based on the PoS tag of the previous word. 
@@ -412,13 +415,16 @@
   - The PoS tag of the next word is dependent only on the PoS tag of the current word.
   - The probability of the next word depends on the PoS tag of the next word. 
 - **Emission matrix**: This matrix contains all words of the corpus as row labels; the PoS tag is a column header, and the values are the conditional probability values.
-- **Transition matrix**: This matrix contains PoS tags in the column and row headers. Let’s try to understand the conditional probability values that have been given in the following table.
+- **Transition matrix**: This matrix contains PoS tags in the column and row headers. .
 ### 6. Hidden Markov Model - II
 - There are many combinations of PoS tags possible for the sentence ‘S’ such as NVN, NNN, VVV and VVN or NNV.
 - Score of NNN for Sentence "Sumit teaches NLP":
   - [P(Start-Noun)*P(Sumit|Noun)]*[P(Noun-Noun)*P(teaches|Noun)]*[P(Noun-Noun)*P(NLP|Noun)]
 -  generalised expression of n terms and t tags -  t^n
 ### 7. PoS Tagging Application Part - I
+- PoS tag in a given sentence and completed two use cases:
+  - Heteronyms use case
+  - Feature extraction case study
 - **Heteronyms** are words that have the same spelling but mean differently when pronounced differently.
 - [Heteronyms ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Heteronyms_POS.ipynb)
 ### 8. PoS Tagging Application Part - II
