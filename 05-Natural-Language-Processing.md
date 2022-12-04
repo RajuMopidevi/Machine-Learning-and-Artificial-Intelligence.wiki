@@ -525,6 +525,11 @@
        + on -> pobj -> markets
 - [visualise the dependency parse of this sentence here.](https://explosion.ai/demos/displacy?text=Economic%20news%20had%20little%20effect%20on%20financial%20markets&model=en_core_web_sm&cpu=0&cph=0)
 ### 4. Parsing - Python Demonstration Part - I
+- it is always recommended to avoid using passive sentences in your text, document or email. So, here, you are going to design an application to identify whether a particular sentence is in active or passive voice. 
+- ‘displacy’ library which is a modern syntactic dependency visualiser.
+- When you build the dependency parse tree of all the passive sentences, there is a presence of ‘nsubjpass’ dependency relation most of the time
+- the number of arrows emitting from a particular word of a sentence in the dependency parse tree are called the ‘children’ of that word
+- The root word in any dependency parse tree does not have any parent. It will however have children.
 ### 5. Parsing - Python Demonstration Part - II
 ### 6. Parsing - Python Demonstration Part - III
 ### 7. Summary
