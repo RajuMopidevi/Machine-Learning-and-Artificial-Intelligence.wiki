@@ -396,13 +396,22 @@
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Upgrad_POSTagging.png?raw=true)
 - How to Build a PoS Tager ?
   1. Given a set of training documents, prepare a list of all the PoS tags assigned to a word and their respective frequencies. 
-  2. Sentence S1={W4, W1,W3,}
-  3. Predictions: W4 -> Noun, W1 -> Adjective, W3 -> Pronoun
+  2. Sentence S1={ $$W_{4}, W_{1},W_{3} $$,}
+  3. Predictions: $$W_{4}$$ -> Noun, $$W_{1}$$ -> Adjective, $$W_{3}$$ -> Pronoun
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/NaiveModel.png?raw=true)
   - In this table, the word ‘Word_1’ occurs as a noun two times, and as an adjective, it occurs six times and so on in the training dataset
   - In this approach, we miss the context and same PoS tagging is applied all the time
 - simple frequency-based PoS tagger, you cannot distinguish its PoS tags in different situations.
 ### 5. Hidden Markov Model - I
+- Sequence labelling is the task of assigning the respective PoS tags of the words in the sentence using the PoS tag of the previous word in the sentence.
+- Hidden Markov Model can be used to do sequence labelling, which means that it takes input of words in a sequence and assigns the PoS tags to each word based on the PoS tag of the previous word. 
+- Hidden Markov Model:
+  - When you observe (read/listen) a sentence, you only observe the words in the sentence and not their PoS tags; thus, PoS tags are hidden.
+  - You must infer these hidden tags from your observations, and that's why Hidden Markov Model is called Hidden.
+- two assumptions that HMM
+  - The PoS tag of the next word is dependent only on the PoS tag of the current word.
+  - The probability of the next word depends on the PoS tag of the next word. 
+
 ### 6. Hidden Markov Model - II
 ### 7. PoS Tagging Application Part - I
 ### 8. PoS Tagging Application Part - II
