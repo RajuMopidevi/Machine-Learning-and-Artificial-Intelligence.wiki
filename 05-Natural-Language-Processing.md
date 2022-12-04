@@ -472,6 +472,7 @@
 - [Case Study using Samsung Data ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/POS2_ipynb_txt.ipynb)
 - [Case Study data after Removing stop words ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/POS4_ipynb_txt.ipynb)
 ### 11. Summary
+[Syntactic Processing ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/SyntacticProcessing_Summary.ipynb)
 ## 2. Parsing
 ### 1. Introduction
 ### 2. Constituency Parsing
