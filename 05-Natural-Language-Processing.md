@@ -396,8 +396,8 @@
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/Upgrad_POSTagging.png?raw=true)
 - How to Build a PoS Tager ?
   1. Given a set of training documents, prepare a list of all the PoS tags assigned to a word and their respective frequencies. 
-  2. Sentence S1={ $$W_{4}, W_{1},W_{3} $$,}
-  3. Predictions: $$W_{4}$$ -> Noun, $$W_{1}$$ -> Adjective, $$W_{3}$$ -> Pronoun
+  2. Sentence S1={ W4, W1,W3,}
+  3. Predictions: W_4 -> Noun, W1 -> Adjective, W3 -> Pronoun
 - ![](https://github.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/NaiveModel.png?raw=true)
   - In this table, the word ‘Word_1’ occurs as a noun two times, and as an adjective, it occurs six times and so on in the training dataset
   - In this approach, we miss the context and same PoS tagging is applied all the time
