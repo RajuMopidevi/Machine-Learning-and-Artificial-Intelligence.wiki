@@ -458,7 +458,7 @@
 - ```python
    # shorten the pipeline loading
    nlp=spacy.load('en_core_web_sm',disable=['parser','ner'])
-```
+  ```
 - The most frequently used lemmatized forms of nouns inform us about the product features people are talking about in product reviews.
 - In order to process the review data faster, Spacy allows us to use the idea of enabling parts of the model inference pipeline via the spacy.loads() command and the disable parameter.
 - [Case Study using Samsung Data ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/POS2_ipynb_txt.ipynb)
