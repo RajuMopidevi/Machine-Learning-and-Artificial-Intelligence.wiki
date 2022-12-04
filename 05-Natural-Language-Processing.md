@@ -454,6 +454,8 @@
     - We have experienced a heavy wind (noun) in the afternoon.
     - Please wind (verb) up the rope on the terrace.
 ### 9. PoS Tagging Case Study Part - I
+- What will be the correct order of steps before extracting the noun PoS tags from the data set.
+  - Calculate the PoS tags of each token and then convert them into their lemma form so that each word comes into their root form. Now, once you find the lemma form of each token, count the frequency of each word which has a noun PoS tag.
 ### 10. PoS Tagging Case Study Part - II
 - ```python
    # shorten the pipeline loading
@@ -462,6 +464,7 @@
 - The most frequently used lemmatized forms of nouns inform us about the product features people are talking about in product reviews.
 - In order to process the review data faster, Spacy allows us to use the idea of enabling parts of the model inference pipeline via the spacy.loads() command and the disable parameter.
 - [Case Study using Samsung Data ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/POS2_ipynb_txt.ipynb)
+- [Case Study data after Removing stop words ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/POS4_ipynb_txt.ipynb)
 ### 11. Summary
 ## 2. Parsing
 ### 1. Introduction
