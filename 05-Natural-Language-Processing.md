@@ -485,7 +485,44 @@
     - VP: Verb phrase (is a great platform) 
   - Sentence words:  ‘upGrad’, ‘is’, ‘a’, ‘great’, ‘platform’
   - Part-of-speech tags: NNP, VBZ, NP, DT, JJ, NN 
+- A constituency parse tree always contains the words of a sentence as its terminal nodes. Usually, each word has a parent node containing its part-of-speech tag (noun, adjective, verb, etc.).
+- All the other non-terminal nodes represent the constituents of the sentence and are usually one of verb phrases, noun phrases or prepositional phrases (PP)
+- a sentence can be created with the concatenation of a noun phrase and a verb phrase
+- the noun phrase is divided into a determiner, adjective and noun
+- constituency parsing creates trees containing a syntactical representation of a sentence according to a context-free grammar rule. This representation is highly hierarchical and divides the sentences into its single phrasal constituent.
+- constituency parsing has been used in word processing software, grammar checking software, question answering system, etc..
+- To understand ambiguity with a parse tree, let’s consider this sentence : “Look at the man with one eye.” 
+  - This sentence may have the following two meanings: 
+     - Look at the man using only one of his eyes.
+     - Look at the man who has one eye.
+- if we are able to identify the relationship among the words instead of looking at individual constituents or PoS tags, then understanding each word with other words will be easier, and the machine will be able to understand the syntax or meaning of the sentence better. This relationship structure can be drawn using the **dependency parsing technique**
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/ParseTree.jpeg)
 ### 3. Dependency Parsing
+- Dependency parsing identifies the relation between words and produces a concise representation of these dependencies. 
+- Dependency parsing, as the name suggests, aims at uncovering the dependencies between individual lexical items(words) and does not depend on the order of these items.
+- Unlike Constituency parsing, Dependency parsing does not describe the overall structure of the sentence
+- It only identify relations(dependencies) between individual words in a sentence and produces a concise representation of these dependencies.  
+- Each word is a node in parse tree
+- There exactly one node with no incoming arc(root)
+- Each non-root has exactly one incoming arc
+- There is a unique path from root node to each non-root node
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/DependencyParseTree.png)
+  - the role of each word one by one
+    - The word 'had' is the root. 
+    - The phrase ‘Economic news’ is the nominal subject (nsubj).
+    - The phrase 'little effect' is the direct object (dobj) of the verb 'had'
+    - The word 'on' is a preposition associated with 'little effect'.
+    - The noun phrase 'financial markets' is the object of 'on'.
+  - the role of each word in the parse
+    - The word 'Economic' is the modifier of ‘news’. 
+       + news -> amod -> economic)
+    - The words ‘financial’ and ‘little’ modify the words 'markets' and 'effect', respectively.
+       + effect -> amod -> little
+       + markets -> amod -> financial
+    - The two words ‘on’ and ‘markets’ have no incoming arcs. The word ‘on’ is dependent on the word ‘effect’ as a nominal modifier.
+       + effect -> prep -> on
+    - The word ‘markets’ is an object of the word ‘on’.
+       + on -> pobj -> markets
 ### 4. Parsing - Python Demonstration Part - I
 ### 5. Parsing - Python Demonstration Part - II
 ### 6. Parsing - Python Demonstration Part - III
