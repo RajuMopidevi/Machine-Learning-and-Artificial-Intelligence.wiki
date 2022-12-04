@@ -422,6 +422,14 @@
 - **Heteronyms** are words that have the same spelling but mean differently when pronounced differently.
 - [Heteronyms ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Heteronyms_POS.ipynb)
 ### 8. PoS Tagging Application Part - II
+- PoS tagging using spaCy
+```python
+   model = spacy.load(“en_core_web_sm”)
+```
+- ‘en’ stands for English language, which means you are working specifically on English language using the spaCy library.
+- ‘core’ stands for core NLP tasks such as lemmatization or PoS tagging, which means you are loading the pre-built models which can perform some of the core NLP-related tasks.
+- ‘web’ is the pre-built model of the spaCy library which you will use for NLP tasks that are trained from web source content such as blogs, social media and comments.
+- ‘sm’ means small models which are faster and use smaller pipelines but are comparatively less accurate. As a complement to ‘sm’, you can use ‘lg’ or ‘md’ for larger pipelines which will be more accurate than ‘sm’.
 ### 9. PoS Tagging Case Study Part - I
 ### 10. PoS Tagging Case Study Part - II
 ### 11. Summary
