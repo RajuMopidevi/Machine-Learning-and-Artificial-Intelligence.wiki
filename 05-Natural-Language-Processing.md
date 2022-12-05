@@ -506,6 +506,7 @@
 - There exactly one node with no incoming arc(root)
 - Each non-root has exactly one incoming arc
 - There is a unique path from root node to each non-root node
+- the universal dependency tags [here ](https://universaldependencies.org/docs/en/dep/)that spaCy uses
 - ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/DependencyParseTree.png)
   - the role of each word one by one
     - The word 'had' is the root. 
