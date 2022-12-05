@@ -564,6 +564,15 @@
 
 ### 4. IOB Labelling
 - IOB (inside-outside-beginning) labelling is one of many popular formats in which the training data for creating a custom NER is stored. IOB labels are manually generated.
+- The IOB format tags each token in the sentence with one of the following three labels: I - inside (the entity), O - outside (the entity) and B - at the beginning (of entity). IOB labelling can be especially helpful when the entities contain multiple words. 
+- Some applications use labelling method instead of IOB format
+- Consider the following example for IOB labelling:
+Sentence: ‘Donald Trump visit New Delhi on February 25, 2020 ”
+| Donald | Trump | visit | New | Delhi | on | February | 25 | , | 2020 |
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+|B-Person | I-Person | O | B-GPE | I-GPE | O | B-Date | I-Date | I-Date | I-Date|
+
+
 ### 5. NER: Python Demonstration
 ### 6. ConditionalRandom Field: Overview
 ### 7. CRF: Model Training Part-I
