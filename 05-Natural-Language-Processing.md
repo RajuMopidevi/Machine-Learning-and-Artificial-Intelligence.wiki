@@ -531,12 +531,16 @@
 - When you build the dependency parse tree of all the passive sentences, there is a presence of ‘nsubjpass’ dependency relation most of the time
 - the number of arrows emitting from a particular word of a sentence in the dependency parse tree are called the ‘children’ of that word
 - The root word in any dependency parse tree does not have any parent. It will however have children.
+- [Parsing - Python Demonstration Part - I ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Dep_parsing1_ipynb_txt.ipynb)
 ### 5. Parsing - Python Demonstration Part - II
+- [Parsing - Python Demonstration Part - II ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Dep_parsing2_ipynb_txt.ipynb)
 ### 6. Parsing - Python Demonstration Part - III
+- [Parsing - Python Demonstration Part - III ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Dep_parsing3_ipynb_txt.ipynb)
 ### 7. Summary
 ## 3. NER and CRF
 ### 1. Introduction
 ### 2. Named Entity Recognition
+- NER techniques are applied in various fields such as search engine, chatbot and mainly in entity extraction in the long texts such as reviews, books, blogs and comments
 ### 3. Name Entity Recognition How to ?
 ### 4. IOB Labelling
 ### 5. NER: Python Demonstration
