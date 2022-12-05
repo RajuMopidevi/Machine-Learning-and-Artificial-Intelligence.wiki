@@ -541,8 +541,29 @@
 ### 1. Introduction
 ### 2. Named Entity Recognition
 - NER techniques are applied in various fields such as search engine, chatbot and mainly in entity extraction in the long texts such as reviews, books, blogs and comments
+- Named Entity Recognition (NER) enables you to easily identify the key elements in a piece of text, such as a person’s name, locations, brands, monetary values, dates and so on. 
+- Most off-the-shelf tools for NER are shipped with pre-trained models and pre-defined named Entity types that they can recognise. But that may not always be sufficient for our applications
+- Some commonly used entity types are as follows:
+  + **PER**: Name of a person (John, James, Sachin Tendulkar)
+  + **GPE**: Geopolitical entity (Europe, India, China)
+  + **ORG**: Organisation (WHO, upGrad, Google)
+  + **LOC**: Location (River, forest, country name)
+  + **Date** is an entity type of entities such as ‘18 Jan’ and ‘first quarter’.
 ### 3. Name Entity Recognition How to ?
+- Most of the named entities are names of people (Mother Teresa), places (California, New York), organisations (American Express, Deutsche Bank), etc.
+- **Noun PoS tags**: Most entities are noun PoS tags. However, extracting noun PoS tags is not enough because in some cases, this technique provides ambiguous results. 
+- Simple rule-based NER tagger: This is another approach to building an NER system. It involves defining simple rules such as identification of faculty entities by searching ‘PhD’ in the prefix of a person's name.
+- However, such rules are not complete by themselves because they only work on selected use cases. There will always be some ambiguity in such rules. 
+- Simple rules to identify named entities:
+  - Depending on the application, simple rule-based methods can work. 
+    - Example: Creating a list of faculty members holding a PhD at all IITs
+    - Simple Rule: a faculty with PhD will have Dr or Doctor before its name.
+- Works only for very simple cases:
+  - May not always be possible to come up with unambiguous rules.  
+- Use Machine Learning to recognise Named Entities
+
 ### 4. IOB Labelling
+- IOB (inside-outside-beginning) labelling is one of many popular formats in which the training data for creating a custom NER is stored. IOB labels are manually generated.
 ### 5. NER: Python Demonstration
 ### 6. ConditionalRandom Field: Overview
 ### 7. CRF: Model Training Part-I
