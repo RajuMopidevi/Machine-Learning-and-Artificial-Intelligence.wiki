@@ -572,8 +572,17 @@
   |B-Person | I-Person | O | B-GPE | I-GPE | O | B-Date | I-Date | I-Date | I-Date|
 - Some applications use labelling method instead of IOB format
 - S: ‘In[O] the[O] initial[O] stage[O], Cancer[D] can[O] be[O] treated[O] using[O] Chemotherapy[T]’
-
 ### 5. NER: Python Demonstration
+- [NER: Python Demonstration ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/Dep_parsing3_ipynb_txt.ipynb)
+  ```python
+  import spacy # import spacy module
+  model = spacy.load("en_core_web_sm") #load pre-trained model
+  doc = "Any sentence"
+ 
+  processed_doc = model(doc); #process input and perform NLP tasks
+  for ent in processed_doc.ents:
+     print(ent.text, " -- ", ent.start_char, " -- ", ent.end_char, " -- ", ent.label_)
+  ```
 ### 6. ConditionalRandom Field: Overview
 ### 7. CRF: Model Training Part-I
 ### 8. CRF: Model Training Part-II
