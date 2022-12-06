@@ -583,7 +583,15 @@
   for ent in processed_doc.ents:
      print(ent.text, " -- ", ent.start_char, " -- ", ent.end_char, " -- ", ent.label_)
   ```
+- we can use NER techniques to automatically identify PERSONS in the text and remove PERSON names from the text
 ### 6. ConditionalRandom Field: Overview
+- you can not perform Named Entity Recognition using a predefined model in Spacy all the time because you may get the wrong result
+- sequence labelling can be used to perform Name Entity Recognition tasks
+- Conditional Random Fields are the class of probabilistic models. There are two terms in the CRF nomenclature that you need to keep in mind, which are as follows:
+  + **Random fields**: These indicate that the CRF is probability a distribution-based machine learning model.
+  + **Conditional**: This indicates that the probabilities are conditional probabilities.
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/customNERusingCRF.png)
+- $$f_{1}(X,x_{i},x_{i-1},i)=1 if x_{i} = Xx+$$ ; otherwise, 0 (word starting with capital letter)
 ### 7. CRF: Model Training Part-I
 ### 8. CRF: Model Training Part-II
 ### 9. CRF: Model Training Part-III
