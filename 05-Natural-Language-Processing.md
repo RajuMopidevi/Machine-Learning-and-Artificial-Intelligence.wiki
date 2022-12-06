@@ -626,6 +626,41 @@
 - If the model calculates the highest score for a different incorrect combination of NER sequence, then it will predict that incorrect sequence as the output, and the model will throw an error.
 ### 11. Custom NER: Python Implementation Part-I
 - [CRF ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/CRF.ipynb)
+- to perform the CRF model building task, below packages will be used
+   - pycrf
+   - sklearn-crfsuite
+```python
+#Define a function to get the above defined features for a word.
+	def getFeaturesForOneWord(sentence, pos):
+	  word = sentence[pos]
+	 
+	  features = [
+	    'word.lower=' + word.lower(), # serves as word id
+	    'word[-3:]=' + word[-3:],     # last three characters
+	    'word[-2:]=' + word[-2:],     # last two characters
+	    'word.isupper=%s' % word.isupper(),  # is the word in all uppercase
+	    'word.isdigit=%s' % word.isdigit(),  # is the word a number
+	    'words.startsWithCapital=%s' % word[0].isupper() # is the word starting with a capital letter
+	  ]
+	 
+	  if(pos > 0):
+	    prev_word = sentence[pos-1]
+	    features.extend([
+	    'prev_word.lower=' + prev_word.lower(), 
+	    'prev_word.isupper=%s' % prev_word.isupper(),
+	    'prev_word.isdigit=%s' % prev_word.isdigit(),
+	    'prev_words.startsWithCapital=%s' % prev_word[0].isupper()
+	  ])
+	  else:
+	    features.append('BEG') # feature to track begin of sentence 
+	 
+	  if(pos == len(sentence)-1):
+	    features.append('END') # feature to track end of sentence
+	 
+	  return features
+
+
+```
 ### 12. Custom NER: Python Implementation Part-II
 ### 13. Summary
 # 3. Semantic Processing I
