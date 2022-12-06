@@ -621,7 +621,11 @@
 - the model considers all the possible combinations of IOB tags of the given training example and calculates the scores of each combination using the weights corresponding to each feature function. The model starts the computation by taking any random initial weights for each feature function and iteratively modifies the weights until it reaches a stage where the score of the correct IOB tag sequence is the highest.
 ### 9. CRF: Model Training Part-III
 ### 10. CRF: Model Prediction
+- The CRF model generates weights iteratively for each feature function such that the correct sequence of NER tags of the training corpus obtains the highest score.
+- When you predict the NER tags for a given test sequence, it provides the output of NER tags with the highest score after calculating it using the already trained weights.
+- If the model calculates the highest score for a different incorrect combination of NER sequence, then it will predict that incorrect sequence as the output, and the model will throw an error.
 ### 11. Custom NER: Python Implementation Part-I
+- [CRF ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/CRF.ipynb)
 ### 12. Custom NER: Python Implementation Part-II
 ### 13. Summary
 # 3. Semantic Processing I
