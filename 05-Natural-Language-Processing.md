@@ -658,10 +658,32 @@
 	    features.append('END') # feature to track end of sentence
 	 
 	  return features
-
-
 ```
+- This function is divided into the following two parts:
+  - Getting the information of the current word
+  - Getting the information of the previous word
+- function ‘**getFeaturesForOneWord(sentence, pos)**’, you are defining the features to get the information on the current word.
+- six feature functions, which are as follows:
+  - Feature-1 (‘word.lower’): This functionality is converting the current word into lowercase and giving the value of feature as a lowercase word.
+  - Feature-2 (‘word[-3:]’): This feature is getting the last three characters of the current word. The purpose of defining this feature is to check whether a word contains ‘ing’ or ‘ed’ or any other characters at the end so that the model can check if it is a verb or not.
+  - Feature-3 (‘word[-2:]’): This feature is getting the last two characters of the current word. The purpose of defining this feature is to check whether a word contains ‘ing’, ‘ed’ or any other characters at the end so that the model can check if it is a verb or not.
+  - Feature-4 (‘word.isupper’): This feature will return True if the word is in uppercase; otherwise, it will return False.
+  - Feature-5 (‘word.isdigit’): This feature will return True if the word is a digit; otherwise, it will return False.
+  - Feature-6 (‘words.StartsWithCapital’): This feature will return True if the word starts with an uppercase character; otherwise, it will return False.
+  - Feature-7 (‘prev_word.lower’): This function converts the previous word into lowercase and gives the value of feature as a lowercase word.
+  - Feature-8 (‘prev_word.isupper’): This feature will return True if the previous word is in uppercase; otherwise, it will return False.
+  - Feature-9 (‘prev_word.isdigit’): This feature will return True if the previous word is a digit; otherwise, it will return False.
+  - Feature-10 (‘prev_words.StartsWithCapital’): This feature will return True if the previous word starts with an uppercase character; otherwise, it will return False.
+  - Feature-11 (‘BEG’): This feature will return ‘BEG’ if the word is the first word of the sentence.
+  - Feature-12 (‘END’): This feature will return ‘END’ if the word is the last word of the sentence.
+- The input variable (X) is computed using the function ‘getFeaturesForOneSentence’, and the output variable (Y) is computed using the ‘getLabelsInListForOneSentence’ function.
 ### 12. Custom NER: Python Implementation Part-II
+- fit the model using ‘X_train’ and ‘Y_train with a iteration limit as 100
+```python
+	# Build the CRF model.
+	crf = sklearn_crfsuite.CRF(max_iterations=100)
+	crf.fit(X_train, Y_train)
+```
 ### 13. Summary
 # 3. Semantic Processing I
 ## 1. Knowledge Graph
