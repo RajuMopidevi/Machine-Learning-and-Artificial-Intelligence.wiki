@@ -593,6 +593,11 @@
 - ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/customNERusingCRF.png)
 - $$f_{1}(X,x_{i},x_{i-1},i)=1  (if x_{i} = Xx+) $$ 
 - $$f_{1}(X,x_{i},x_{i-1},i)=0 $$ (word starting with capital letter)
+- $F_{1}$ - Feature function with 4 inputs
+- i  - position / location of word in sentence
+- X - complete input sequence
+- $xi$ = word at a given position I
+- $x_{i-1}$ = word at a position I-1
 ### 7. CRF: Model Training Part-I
 ### 8. CRF: Model Training Part-II
 ### 9. CRF: Model Training Part-III
