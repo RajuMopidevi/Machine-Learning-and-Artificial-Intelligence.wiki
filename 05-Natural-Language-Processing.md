@@ -599,6 +599,16 @@
 - $xi$ = word at a given position I
 - $x_{i-1}$ = word at a position I-1
 ### 7. CRF: Model Training Part-I
+- Apart from the training data set, you require features and their values to train a machine learning model. Here, the training corpus is nothing but the text data. You need to create features out of this text data, which you can feed into the model.
+- Some commonly used features in the CRF technique for NER applications are as follows:
+  - You can build logic on the input word ‘$x_{i}$’ and on the surrounding words, which could be ‘$x_{i-1}$’ or ‘$x_{i+1}$’.
+  - The PoS tag of the word ‘xi’ and surrounding words.
+  - Is a particular word present in a dictionary (dictionary of common names, dictionary of organic chemicals, etc.)
+  - Word shapes:
+    - 26-03-2021 => dd-dd-dddd
+    - 26 Mar 2021 => dd Xxx dddd
+    - W.H.O => X.X.X
+    - Presence of prefix and suffixes 
 ### 8. CRF: Model Training Part-II
 ### 9. CRF: Model Training Part-III
 ### 10. CRF: Model Prediction
