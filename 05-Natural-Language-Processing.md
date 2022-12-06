@@ -614,6 +614,11 @@
   - $f1 (X, x_{i}, x_{i-1}, i) = 1$ if $x_{i}= Xx+;$ otherwise, 0 (Words starting with an uppercase letter)
   - $f2 (X, x_{i}, x_{i-1}, i) = 1$ if $x_{i}= Noun$ and $x_{i-1}$ is Noun; otherwise, 0 (Continuous entity)
   - $f3 (X, x_{i}, x_{i-1}, i) = 1$ if $x_{i} = Inc$ and $x_{i-1} = B-Org;$ otherwise, 0 (Company names often end with Inc.)
+- the definition of the feature functions as follows:
+  - The f1 feature indicates that if a particular word in the given sentence starts with an uppercase letter, then assign 1 as the value of f1; otherwise, assign 0 as the value of f1 to this word. 
+  - The f2 feature indicates that if a particular word in the given sentence has a PoS tag of noun and the word before it also has a PoS tag of noun, then assign 1 as the value of f2 as to this word; otherwise, assign 0 as the value of f2 to this word.
+  - The f3 feature indicates that if a particular word in the given sentence is ‘Inc’ and the word before it has the NER tag of B-ORG, then assign 1 the value of f3 to this word; otherwise, assign 0 as the value of f3 to this word.
+- the model considers all the possible combinations of IOB tags of the given training example and calculates the scores of each combination using the weights corresponding to each feature function. The model starts the computation by taking any random initial weights for each feature function and iteratively modifies the weights until it reaches a stage where the score of the correct IOB tag sequence is the highest.
 ### 9. CRF: Model Training Part-III
 ### 10. CRF: Model Prediction
 ### 11. Custom NER: Python Implementation Part-I
