@@ -591,7 +591,8 @@
   + **Random fields**: These indicate that the CRF is probability a distribution-based machine learning model.
   + **Conditional**: This indicates that the probabilities are conditional probabilities.
 - ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-02_SyntacticProcessing/customNERusingCRF.png)
-- $$f_{1}(X,x_{i},x_{i-1},i)=1 if x_{i} = Xx+$$ ; otherwise, 0 (word starting with capital letter)
+- $$f_{1}(X,x_{i},x_{i-1},i)=1  (if x_{i} = Xx+) $$ 
+- $$f_{1}(X,x_{i},x_{i-1},i)=0 $$ (word starting with capital letter)
 ### 7. CRF: Model Training Part-I
 ### 8. CRF: Model Training Part-II
 ### 9. CRF: Model Training Part-III
