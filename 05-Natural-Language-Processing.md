@@ -561,7 +561,7 @@
 - Works only for very simple cases:
   - May not always be possible to come up with unambiguous rules.  
 - Use Machine Learning to recognise Named Entities
-- [NER Commented ![](https://colab.research.google.com/assets/colab-badge.svg)] (https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/NER_Commented.ipynb)
+- [NER Commented ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-02_SyntacticProcessing/NER_Commented.ipynb)
 ### 4. IOB Labelling
 - IOB (inside-outside-beginning) labelling is one of many popular formats in which the training data for creating a custom NER is stored. IOB labels are manually generated.
 - The IOB format tags each token in the sentence with one of the following three labels: I - inside (the entity), O - outside (the entity) and B - at the beginning (of entity). IOB labelling can be especially helpful when the entities contain multiple words. 
