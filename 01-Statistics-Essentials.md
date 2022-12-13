@@ -203,7 +203,7 @@
  |Sample( $$X_1, X_2, X_3, ..., X_N$$) | Sample Mean | $$\mu$$ | $$\frac{\displaystyle\sum_{i=1}^{N} X_i}{n}$$ |
  |Sample( $$X_1, X_2, X_3, ..., X_N$$) | Sample Variance | $$\sigma^{2}$$ | $$\frac{\displaystyle\sum_{i=1}^{N} (X_i - \overline{X})^2}{n-1}$$ |
 ### 2. Sampling Distributions
-The sampling distribution’s mean is denoted by $μ_{X}$
+The sampling distribution’s mean is denoted by $μ_{\bar{X}}$
 , as it is the mean of the sampling means
 ### 3. Properties of Sampling Distributions
 ### 5. Central Limit Theorem
