@@ -717,7 +717,13 @@
 # 3. Semantic Processing I
 ## 1. Knowledge Graph
 ### 1. Introduction to Semantic Processing
+- Semantic processing is probably the most challenging area in the field of NLP partly because the concept of 'meaning' itself is quite wide and because it is difficult to make machines understand the text the same way as we do–inferring the intent of a statement, the meanings of ambiguous words, dealing with synonyms, detecting sarcasm, etc.
 ### 2. Knowledge Graphs
+- In the case of semantic processing, the text data is aggregated on the graph-based data structure. In the knowledge graph, entities are represented by nodes, where some pairs of the entities are related in some sense. These relations are represented by edges.
+- A 'graph' is a structure that contains a set of objects (repreented by nodes), where some paris of objects are related (via edges) in some sense.
+- Graphs as Semantic Database: Nodes represent entities, and edges contains semantic relation between them
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-03_SemanticProcessing_I/graph.png)
+- 
 ### 3. WordNet - Relation Between Senses
 ### 4. WordNet - Code Demo
 ### 5. Word Sense Disambiguation
