@@ -723,7 +723,18 @@
 - A 'graph' is a structure that contains a set of objects (repreented by nodes), where some paris of objects are related (via edges) in some sense.
 - Graphs as Semantic Database: Nodes represent entities, and edges contains semantic relation between them
 - ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-03_SemanticProcessing_I/graph.png)
-- 
+- The different types of knowledge graphs are as follows:
+  - [WordNet:](https://wordnet.princeton.edu/) This is a lexical database of semantic relations between words. It is developed by Princeton University.
+  - [ConceptNet](https://conceptnet.io/): This is a freely available semantic network that is designed to help computers understand the meanings of words that people use. It is developed by MIT.
+  - Unified Medical Language System (UMLS): It is a set of files and software that brings together many health and biomedical vocabularies and standards to enable interoperability between computer systems.
+  - Google Search
+- ![](https://raw.githubusercontent.com/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/main/05-03_SemanticProcessing_I/wordNet.png)
+- Many companies create their own knowledge graphs according to their company requirements.
+  - Microsoft uses knowledge graphs for the Bing search engine, LinkedIn data and academics.
+  - Facebook develops connections between people, events and ideas, focusing mainly on news, people and events related to the social network.
+  - IBM provides a framework for other companies and/or industries to develop internal knowledge graphs.
+  - eBay is currently developing a knowledge graph that functions to provide connections between users and the products present on the website.
+- Watson is a question answering computer system that can answer questions posed in natural language. It is based on knowledge graphs.
 ### 3. WordNet - Relation Between Senses
 ### 4. WordNet - Code Demo
 ### 5. Word Sense Disambiguation
