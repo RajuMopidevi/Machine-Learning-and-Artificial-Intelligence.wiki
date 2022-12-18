@@ -751,6 +751,7 @@
 2. **Meronym**: A relation between a part and its whole.
    - Example: Eyes is the meronym of human body
 ### 4. WordNet - Code Demo
+[WordNet ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-03_SemanticProcessing_I/intro_to_wordnet.ipynb)
 ### 5. Word Sense Disambiguation
 ### 6. Word Sense Disambiguation - Code Demonstration
 ### 7. Summary
