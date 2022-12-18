@@ -763,9 +763,9 @@
 - Lesk Algorithm
   - It is unsupervised WSD algorithm based on comparing dictionary definitions of the word and its neighbouring words
   - It chooses the sense with most word overlap between gloss and context
-
 ### 6. Word Sense Disambiguation - Code Demonstration
 - [Lesk ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-03_SemanticProcessing_I/lesk.ipynb)
+- Although the Lesk algorithm could give the correct sense, we had to provide the POS tag of the word as the input for it to perform accurately
 ### 7. Summary
 ## 2. Distributional Semantics Part 1
 ### 1. Introduction to Session
