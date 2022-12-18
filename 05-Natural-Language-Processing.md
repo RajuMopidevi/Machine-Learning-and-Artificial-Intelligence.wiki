@@ -794,6 +794,10 @@
   ||x||, ||y|| magnitude of 'x' and 'y' respectively
 - ![Cosine Similarity](https://i.imgur.com/vBfAm0c.png)
   $S(Woman,Man)=cos(θ)=\frac{Woman.Man}{||Woman|| ||Man||}$
+  $Woman.Man=(2)(2)+(12)(6)$
+  $||Woman||=\sqrt{2^{2}+12^{2}}=\sqrt{4+144}=\sqrt{148}$
+  $||Man||=\sqrt{2^{2}+6^{2}}=\sqrt{4+36}=\sqrt{40}$
+  $S(Woman,Man)=cos(θ)=\frac{76}{\sqrt{148} \sqrt{40}}$
 ### 5. Bag of Words Representation
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
