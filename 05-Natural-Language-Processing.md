@@ -747,9 +747,9 @@
   - Hyponym: A relation between a concept and its subordinate
     - Example: Apple is the hyponym of fruits.
 1. Holonym: A relation between a whole and its parts
-  - Example: Face is the holonym of eyes.
+   - Example: Face is the holonym of eyes.
 2. Meronym: A relation between a part and its whole.
-  - Example: Eyes is the meronym of human body
+   - Example: Eyes is the meronym of human body
 ### 4. WordNet - Code Demo
 ### 5. Word Sense Disambiguation
 ### 6. Word Sense Disambiguation - Code Demonstration
