@@ -792,6 +792,8 @@
   $$S(x,y)=cos(θ)=\frac{x.y}{||x||*||y||} $$
   x.y = dot product of the vectors x and y
   ||x||, ||y|| magnitude of 'x' and 'y' respectively
+- ![Cosine Similarity](https://i.imgur.com/vBfAm0c.png)
+  $S(Woman,Man)=cos(θ)=\frac{Woman.Man}{||Woman|| ||Man||}$
 ### 5. Bag of Words Representation
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
