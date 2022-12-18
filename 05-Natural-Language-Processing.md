@@ -789,9 +789,9 @@
 - For smaller θ, the cosine value is close to 1. Such words are called synonymous words
 - For θ = 90 and cos(θ) = 0 corresponds to unrelated words.
 - For θ values where the cosine value is negative, words are called antonyms.
-$$$S(x,y)=cos(θ)=\frac{x.y}{||x||*||y||} $$$
-x.y = dot product of the vectors x and y
-||x||, ||y|| magnitude of 'x' and 'y' respectively
+  $$$S(x,y)=cos(θ)=\frac{x.y}{||x||*||y||} $$$
+  x.y = dot product of the vectors x and y
+  ||x||, ||y|| magnitude of 'x' and 'y' respectively
 ### 5. Bag of Words Representation
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
