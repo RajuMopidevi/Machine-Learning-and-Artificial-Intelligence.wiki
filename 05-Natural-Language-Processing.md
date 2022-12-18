@@ -799,8 +799,17 @@
   $$||Man||=\sqrt{2^{2}+6^{2}}=\sqrt{4+36}=\sqrt{40}$$
   $$S(Woman,Man)=cos(θ)=\frac{76}{\sqrt{148} \sqrt{40}}$$
 ### 5. Bag of Words Representation
+- Bag of Words is a representation of text that describes the occurrence of words within a corpus of text, treating each word independently.
+- For example, the following text extract from A Tale of Two Cities authored by Charles Dickens can be converted into a bag-of-words representation: 
 - ![Bag of Words](https://i.imgur.com/eJP8CeL.png)
+- The above table represents the one-hot encoded vector for the text extract. If a word is present in the sentence, a value of ‘1’ is assigned; otherwise, ‘0’ is assigned.
+- To understand the relationship between words, cosine similarity can be applied on the one-hot encoded representation of this text corpus
 - ![Bag of Words](https://i.imgur.com/CW9vLtN.png)
+- Frequency-based representations of word vectors don't contain semantic information
+- An alternate way of learning vector representations is required
+- The cosine similarity for unrelated words, related words and antonyms is zero. 
+- the bag-of-words representation is not the most accurate way to convert words into its vectors. 
+- The vectors captured by Bag of Words do not capture the meaning of words. 
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
 ### 1. Introduction to Session
