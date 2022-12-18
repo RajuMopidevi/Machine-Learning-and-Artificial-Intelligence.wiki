@@ -736,6 +736,20 @@
   - eBay is currently developing a knowledge graph that functions to provide connections between users and the products present on the website.
 - Watson is a question answering computer system that can answer questions posed in natural language. It is based on knowledge graphs.
 ### 3. WordNet - Relation Between Senses
+- The types of relationship between different words can be grouped as follows:
+  - Synonym: A relation between two similar concepts
+    - Example: Large is a synonym of big.
+  - Antonym: A relation between two opposite concepts
+    - Example: Large is an antonym of big.
+  - Hypernym: A relation between a concept and its superordinate
+    - A superordinate is all-encompassing.
+    - Example: Fruits is the hypernym of mango.
+  - Hyponym: A relation between a concept and its subordinate
+    - Example: Apple is the hyponym of fruits.
+1. Holonym: A relation between a whole and its parts
+  - Example: Face is the holonym of eyes.
+2. Meronym: A relation between a part and its whole.
+  - Example: Eyes is the meronym of human body
 ### 4. WordNet - Code Demo
 ### 5. Word Sense Disambiguation
 ### 6. Word Sense Disambiguation - Code Demonstration
