@@ -32,7 +32,7 @@
   - The first encoding standard that came into existence was the **ASCII (American Standard Code for Information Interchange)** standard, in 1960.
   - **Unicode standard** supports all the languages in the world - both modern and the older ones.
   - Before even beginning with any text processing, you need to know what kind of encoding the text has and if required, modify it to another encoding format.
-  - Encoding: ![Imgur](https://i.imgur.com/qRIcAaY)
+  - Encoding: ![Imgur](https://i.imgur.com/qRIcAaY.png)
   - The default encoding for strings in python is Unicode UTF-8.
   - [Encoding in ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/05_01_NLP_01.ipynb)
   - ```python
@@ -286,7 +286,7 @@
   + **Insertion** of a letter in the source string. To convert ‘color’ to ‘colour’, you need to insert the letter ‘u’ in the source string.
   + **Deletion** of a letter from the source string. To convert ‘Matt’ to ‘Mat’, you need to delete one of the ‘t’s from the source string.
   + **Substitution** of a letter in the source string. To convert ‘Iran’ to ‘Iraq’, you need to substitute ‘n’ with ‘q’
-- ![Imgur](https://i.imgur.com/pFHDayq)
+- ![Imgur](https://i.imgur.com/pFHDayq.png)
 - [Edit Distance ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-01_LexicalProcessing/edit%2Bdistance.ipynb)
 - The Damerau–Levenshtein distance, apart from allowing the three edit operations, also allows the swap (transposition) operation between two adjacent characters which costs only one edit instead of two
 ### 5. Spell Corrector - I
@@ -393,12 +393,12 @@
 - [spaCy ](https://spacy.io/)is an open-source library used for advanced natural language processing
 - alphabetical list of 36 part-of-speech tags used in the [Penn Treebank Project](https://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)
 ### 4. PoS Tagging
-- ![Imgur](https://i.imgur.com/EBQczag)
+- ![Imgur](https://i.imgur.com/EBQczag.png)
 - How to Build a PoS Tager ?
   1. Given a set of training documents, prepare a list of all the PoS tags assigned to a word and their respective frequencies. 
   2. Sentence S1={ W4, W1,W3,}
   3. Predictions: W_4 -> Noun, W1 -> Adjective, W3 -> Pronoun
-- ![Imgur](https://i.imgur.com/WFYtkUw)
+- ![Imgur](https://i.imgur.com/WFYtkUw.png)
   - In this table, the word ‘Word_1’ occurs as a noun two times, and as an adjective, it occurs six times and so on in the training dataset
   - In this approach, we miss the context and same PoS tagging is applied all the time
 - simple frequency-based PoS tagger, you cannot distinguish its PoS tags in different situations.
@@ -496,7 +496,7 @@
      - Look at the man using only one of his eyes.
      - Look at the man who has one eye.
 - if we are able to identify the relationship among the words instead of looking at individual constituents or PoS tags, then understanding each word with other words will be easier, and the machine will be able to understand the syntax or meaning of the sentence better. This relationship structure can be drawn using the **dependency parsing technique**
-- ![Imgur](https://i.imgur.com/IN2yfyc)
+- ![Imgur](https://i.imgur.com/IN2yfyc.png)
 ### 3. Dependency Parsing
 - Dependency parsing identifies the relation between words and produces a concise representation of these dependencies. 
 - Dependency parsing, as the name suggests, aims at uncovering the dependencies between individual lexical items(words) and does not depend on the order of these items.
@@ -507,7 +507,7 @@
 - Each non-root has exactly one incoming arc
 - There is a unique path from root node to each non-root node
 - the universal dependency tags [here ](https://universaldependencies.org/docs/en/dep/)that spaCy uses
-- ![Imgur](https://i.imgur.com/xbqPuvn)
+- ![Imgur](https://i.imgur.com/xbqPuvn.png)
   - the role of each word one by one
     - The word 'had' is the root. 
     - The phrase ‘Economic news’ is the nominal subject (nsubj).
@@ -590,7 +590,7 @@
 - Conditional Random Fields are the class of probabilistic models. There are two terms in the CRF nomenclature that you need to keep in mind, which are as follows:
   + **Random fields**: These indicate that the CRF is probability a distribution-based machine learning model.
   + **Conditional**: This indicates that the probabilities are conditional probabilities.
-- ![Imgur](https://i.imgur.com/4ZXkvpQ)
+- ![Imgur](https://i.imgur.com/4ZXkvpQ.png)
 - $$f_{1}(X,x_{i},x_{i-1},i)=1  (if x_{i} = Xx+) $$ 
 - $$f_{1}(X,x_{i},x_{i-1},i)=0 $$ (word starting with capital letter)
 - $F_{1}$ - Feature function with 4 inputs
@@ -722,13 +722,13 @@
 - In the case of semantic processing, the text data is aggregated on the graph-based data structure. In the knowledge graph, entities are represented by nodes, where some pairs of the entities are related in some sense. These relations are represented by edges.
 - A 'graph' is a structure that contains a set of objects (repreented by nodes), where some paris of objects are related (via edges) in some sense.
 - Graphs as Semantic Database: Nodes represent entities, and edges contains semantic relation between them
-- ![Imgur](https://i.imgur.com/j2Hzwfk)
+- ![Imgur](https://i.imgur.com/j2Hzwfk.png)
 - The different types of knowledge graphs are as follows:
   - [WordNet:](https://wordnet.princeton.edu/) This is a lexical database of semantic relations between words. It is developed by Princeton University.
   - [ConceptNet](https://conceptnet.io/): This is a freely available semantic network that is designed to help computers understand the meanings of words that people use. It is developed by MIT.
   - Unified Medical Language System (UMLS): It is a set of files and software that brings together many health and biomedical vocabularies and standards to enable interoperability between computer systems.
   - Google Search
-- ![Imgur](https://i.imgur.com/ZQgnhoy)
+- ![Imgur](https://i.imgur.com/ZQgnhoy.png)
 - Many companies create their own knowledge graphs according to their company requirements.
   - Microsoft uses knowledge graphs for the Bing search engine, LinkedIn data and academics.
   - Facebook develops connections between people, events and ideas, focusing mainly on news, people and events related to the social network.
