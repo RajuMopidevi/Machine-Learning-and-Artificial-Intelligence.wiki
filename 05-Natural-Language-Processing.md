@@ -736,6 +736,8 @@
   - eBay is currently developing a knowledge graph that functions to provide connections between users and the products present on the website.
 - Watson is a question answering computer system that can answer questions posed in natural language. It is based on knowledge graphs.
 ### 3. WordNet - Relation Between Senses
+- Nouns, Verbs, adjectives and adverbs of a particular word are grouped into different senses
+- Each sense contains glossary and an example sentences
 - The types of relationship between different words can be grouped as follows:
   - **Synonym**: A relation between two similar concepts
     - Example: Large is a synonym of big.
@@ -752,11 +754,18 @@
    - Example: Eyes is the meronym of human body
 ### 4. WordNet - Code Demo
 - [WordNet ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-03_SemanticProcessing_I/intro_to_wordnet.ipynb)
-- We can traverse the graph **downwards **using the **hyponyms** function
-- **Meronyms **function to traverse the ‘has part’ relation
-- Traversed the graph **upwards **using the **hypernyms **function
+- We can traverse the graph **downwards** using the **hyponyms** function
+- **Meronyms** function to traverse the ‘has part’ relation
+- Traversed the graph **upwards** using the **hypernyms** function
 ### 5. Word Sense Disambiguation
+- **Homonymy** is when a word has multiple (entirely different) meanings. For example, consider the word ‘pupil’. It can either refer to students or eye pupils depending on the context in which it is used
+- To solve ambiguity problem, the Lesk algorithm is used
+- Lesk Algorithm
+  - It is unsupervised WSD algorithm based on comparing dictionary definitions of the word and its neighbouring words
+  - It chooses the sense with most word overlap between gloss and context
+
 ### 6. Word Sense Disambiguation - Code Demonstration
+- [Lesk ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-03_SemanticProcessing_I/lesk.ipynb)
 ### 7. Summary
 ## 2. Distributional Semantics Part 1
 ### 1. Introduction to Session
