@@ -772,12 +772,26 @@
   1. Grammer is not really necessary to understand natural language
   2. Meaning can be inferred from Context
   3. Distributional Semantics
-    a. Word Embeddings
-    b. Applications: Chatbots and Sentiment Analysis
-    c. IMBD Movie Review Classification
+     a. Word Embeddings
+     b. Applications: Chatbots and Sentiment Analysis
+     c. IMBD Movie Review Classification
 ### 2. Inspiration for Semantic Processing
+- Most of the communication done nowadays is via text or social media. Here, a more relaxed and informal tone of writing is used yet, it is still packed with information
+- The dictionary definitions are not quite straightforward. Understanding a definition refers to understanding all the words within the definition of the word. However, we do not rely on a dictionary every time we don’t understand the meaning of a word.
+- You understand the meaning of the word from the overall context of the surrounding words.
+- Distributional semantics creates word vectors such that the word’s meaning is captured from its context.
 ### 3. Geometric Representation of Meaning
+- Distributional semantics lets you capture the meaning of the word as vectors. The different aspects of meaning can be captured using geometry. 
+- After converting words into vectors, the next step is to perform vector arithmetic!
+- A major advantage of representing words as vectors is the ability to compare them through the vector operations
 ### 4. Cosine Similarity
+- The fundamental way of measuring the similarity between two vectors is the **cosine similarity**.
+- For smaller θ, the cosine value is close to 1. Such words are called synonymous words
+- For θ = 90 and cos(θ) = 0 corresponds to unrelated words.
+- For θ values where the cosine value is negative, words are called antonyms.
+$$$S(x,y)=cos(θ)=\frac{x.y}{||x||*||y||} $$$
+x.y = dot product of the vectors x and y
+||x||, ||y|| magnitude of 'x' and 'y' respectively
 ### 5. Bag of Words Representation
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
