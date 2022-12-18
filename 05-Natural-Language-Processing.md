@@ -799,6 +799,8 @@
   $$||Man||=\sqrt{2^{2}+6^{2}}=\sqrt{4+36}=\sqrt{40}$$
   $$S(Woman,Man)=cos(θ)=\frac{76}{\sqrt{148} \sqrt{40}}$$
 ### 5. Bag of Words Representation
+- ![Bag of Words](https://i.imgur.com/eJP8CeL.png)
+- ![Bag of Words](https://i.imgur.com/CW9vLtN.png)
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
 ### 1. Introduction to Session
