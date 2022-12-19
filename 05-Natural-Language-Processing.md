@@ -812,16 +812,46 @@
 - The vectors captured by Bag of Words do not capture the meaning of words. 
 ### 6. Summary
 ## 3. Distributional Semantics Part 2
-### 1. Introduction to Session
-### 2. Intuition of Word2Vec Model
-### 3. Recall for Forward Pass
-### 4. Input Data for CBOW
-### 5. Training of CBOW Model
-### 6. Weight Matrices
-### 7. Skip-Gram Model
-### 8. Code Demonstration - Gensim Part 1
-### 9. Code Demonstration - Gensim Part 2
-### 10. Summary
+### 1. Intuition of Word2Vec Model
+- We can decipher the meaning of an unknown word simply by taking a look at its surrounding words.
+- Word2Vec model
+  - Step 1: Make a neural network that predicts a word, given the nearby words as shown below
+  - ![Step 1 Word2Vec Model](https://i.imgur.com/OF68sh1.png)
+  - Step 2: Wait for it to predict well enough. Train the neural network such that the probability of the glitters is the highest in the output layer, as the network is trying to predict glitters as shown below.
+  - ![Step 2 Word2Vec Model](https://i.imgur.com/zZmnWlA.png) 
+  - Step 3: Find out what it has learnt
+    - we are interested in the weight matrices which contain the semantic information, known as word embeddings
+    - the word vectors are not found in the output of neural networks but in the weight matrices
+- two different algorithms of the Word2Vec
+  - Skipgram model
+  - Continuous Bag Of Words (CBOW) model
+### 2. Recall for Forward Pass
+- ![Neural network](https://i.imgur.com/OTql4nP.png)
+- different components in a fully connected neural network. 
+  - Input Layer
+  - Weight Matrix ($W_{1}$)
+  - Hidden Layer 1
+  - Activation function of layer 1 ($f_{1}$)
+  - Weight Matrix ($W_{2}$)
+  - Hidden Layer 2
+  - Activation function of layer 2 ($f_{2}$)
+  - Weight Matrix ($W_{0}$)
+  - Output Layer
+  - Activation function of output layer  ($f_{0}$)
+- The dimensions of the weight matrix are deduced from the numbers of neurons in the previous layer and in the next layer.
+- Number of rows of the weight matrix = Number of neurons in the previous layer
+- Number of columns of the weight matrix = Number of neurons in the next layer
+- Input to the first layer: 
+- Output of the first layer:
+- Input to the second layer:
+- Output of the second layer:
+### 3. Input Data for CBOW
+### 4. Training of CBOW Model
+### 5. Weight Matrices
+### 6. Skip-Gram Model
+### 7. Code Demonstration - Gensim Part 1
+### 8. Code Demonstration - Gensim Part 2
+### 9. Summary
 # 4. Semantic Processing II
 ## 1. Industry Applications of Distributional Semantics
 ### 1. Architecture for Binary Classification
