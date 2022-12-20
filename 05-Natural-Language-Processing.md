@@ -845,6 +845,7 @@
 - Output of the first layer:
 - Input to the second layer:
 - Output of the second layer:
+- ![Neural Network notations](https://i.imgur.com/6aFBZKE.png)
 ### 3. Input Data for CBOW
 - The Skip-gram model predicts words within a certain range before and after the input word.
 - Continuous Bag of Words predicts the middle word based on the surrounding words.
@@ -854,6 +855,14 @@
 - The length of OHE vector depends on the vocabulary size.
 - ![One Hot Encoding](https://i.imgur.com/d0sCxRu.png)
 ### 4. Training of CBOW Model
+- You decide the number of neurons in the hidden layer according to the number of dimensions that you want in your word embeddings.
+- The number of neurons in the input layer is equal to the vocabulary size.
+- The size of the weight matrix = (the number of neurons in the previous layer, the number of neurons in the next layer)
+- The output of the first hidden layer is calculated by taking the average of the input vectors
+- ![img](https://i.imgur.com/nnlTpSK.png)
+- The output of the neural network will not give a one hot encoding vector of upGrad. As the output layer has the activation function of softmax, we will train the network such that the probability of the target word is high in the output. 
+- The neural network uses a backpropagation algorithm that compares the actual output and predicted output and tries to minimise the loss
+- weight matrices are updated after training for all the training samples that were defined earlier.
 ### 5. Weight Matrices
 ### 6. Skip-Gram Model
 ### 7. Code Demonstration - Gensim Part 1
