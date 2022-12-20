@@ -872,7 +872,13 @@
 - The word embedding of a word not only captures the meaning of the word but also reduces the dimensions of the word vector.
 - The neural network learns by minimizing the loss function and maximizing the dot product between the input word vector and the output word vector. 
 ### 6. Skip-Gram Model
-- 
+- In the case of skip-gram, we try to predict the context words given the target word. So, the training data for the skip-gram model for the context size 1 looks like this.
+- ![Skip-Gram](https://i.imgur.com/8c4E5R1.png)
+- The input of CBOW becomes the output of skip-gram and vice versa
+- |Model | X(input) | Y(output) |
+  |------|-----------|----------|
+  |CBOW|[with, has] | upGrad |
+  |Skip-Gram|upGrad|[with,has]|
 ### 7. Code Demonstration - Gensim Part 1
 ### 8. Code Demonstration - Gensim Part 2
 ### 9. Summary
