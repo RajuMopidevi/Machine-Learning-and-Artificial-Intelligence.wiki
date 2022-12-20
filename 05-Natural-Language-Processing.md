@@ -885,7 +885,8 @@
 - The difference appears when you perform forward pass and backpropagation.
 - The main difference is in the output of the first layer, which appears when you take  the average of two input words in CBOW, but it is not necessary to consider the average of the input words, as only one input word is present in the skip-gram model.
 - ![Skip-Gram Model formulae](https://i.imgur.com/Lb0b6DS.png)
-- 
+- The **input vector** represents the current/target word and is simply represented as a one hot encoded vector. 
+- The **output vector** size depends on vocabulary size
 ### 7. Code Demonstration - Gensim Part 1
 ### 8. Code Demonstration - Gensim Part 2
 ### 9. Summary
