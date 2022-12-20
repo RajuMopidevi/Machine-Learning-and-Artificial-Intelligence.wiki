@@ -891,6 +891,7 @@
 - you can obtain accurate word vectors by changing the parameters such as vector_size, epochs and max_vocab_size of the Word2Vec function
 - the loss decreases with an increasing number of epochs
 ### 8. Code Demonstration - Gensim Part 2
+- [Gensim ![](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RajuMopidevi/Machine-Learning-and-Artificial-Intelligence/blob/main/05-03_SemanticProcessing_I/w2v.ipynb)
 ### 9. Summary
 # 4. Semantic Processing II
 ## 1. Industry Applications of Distributional Semantics
