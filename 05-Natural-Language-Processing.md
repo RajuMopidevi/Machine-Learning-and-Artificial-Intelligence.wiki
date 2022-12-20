@@ -846,6 +846,13 @@
 - Input to the second layer:
 - Output of the second layer:
 ### 3. Input Data for CBOW
+- The Skip-gram model predicts words within a certain range before and after the input word.
+- Continuous Bag of Words predicts the middle word based on the surrounding words.
+- ![CBOW](https://i.imgur.com/TISSluI.png)
+- Words can not be fed into neural networks.
+- We need to encode these words into a numeric input using One Hot Encoding
+- The length of OHE vector depends on the vocabulary size.
+- ![One Hot Encoding](https://i.imgur.com/d0sCxRu.png)
 ### 4. Training of CBOW Model
 ### 5. Weight Matrices
 ### 6. Skip-Gram Model
