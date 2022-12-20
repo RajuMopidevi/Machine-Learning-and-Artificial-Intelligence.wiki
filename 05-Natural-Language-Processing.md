@@ -864,7 +864,15 @@
 - The neural network uses a backpropagation algorithm that compares the actual output and predicted output and tries to minimise the loss
 - weight matrices are updated after training for all the training samples that were defined earlier.
 ### 5. Weight Matrices
+- Word embedding is the OHE of the word multiplied by the weight matrix.
+- Weight matrices are word embeddings
+- Every row of weight matrix is a word vector
+- Size of the word embeddings can be much smaller than the OHE representations
+- Multiplication of OHE with the embedding matrix is equivalent to a lookup
+- The word embedding of a word not only captures the meaning of the word but also reduces the dimensions of the word vector.
+- The neural network learns by minimizing the loss function and maximizing the dot product between the input word vector and the output word vector. 
 ### 6. Skip-Gram Model
+- 
 ### 7. Code Demonstration - Gensim Part 1
 ### 8. Code Demonstration - Gensim Part 2
 ### 9. Summary
