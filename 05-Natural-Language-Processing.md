@@ -888,6 +888,8 @@
 - The **input vector** represents the current/target word and is simply represented as a one hot encoded vector. 
 - The **output vector** size depends on vocabulary size
 ### 7. Code Demonstration - Gensim Part 1
+- you can obtain accurate word vectors by changing the parameters such as vector_size, epochs and max_vocab_size of the Word2Vec function
+- the loss decreases with an increasing number of epochs
 ### 8. Code Demonstration - Gensim Part 2
 ### 9. Summary
 # 4. Semantic Processing II
