@@ -896,6 +896,8 @@
 # 4. Semantic Processing II
 ## 1. Industry Applications of Distributional Semantics
 ### 1. Architecture for Binary Classification
+- In binary classification, if  given a pair of words,  it predicts if they are in each other’s context. The input to the input layer will be concatenation/addition/other heuristic of the OHE of a pair of words. The output neuron will predict 1 if the pairs occur in each other’s context or will output 0 if the pair does not occur in each other’s context
+- 
 ### 2. Training Data for Negative Sampling
 ### 3. Text Pre-Processing - Part 1
 ### 4. Text Pre-Processing - Part 2
