@@ -45,10 +45,36 @@
  - The advantage of this approach is that developers can focus on writing code rather than worrying about other steps. 
 ### 6. Software Versioning and Environments
  - With each new release, bug fix or some modification in the existing code, an unique number is assigned to the newer releases. This process of maintaining different versions of a particular software is called software versioning
-### 7. Session Summary
+ - [img](https://i.imgur.com/slH79ZC.png)
+ - This method of representing versions of software using three numbers is called **semantic versioning**, which follows the structure of Major.Minor.Patch
+   - **Major(X)**: The leftmost integer is incremented only when some major change takes place such as an architectural change. If the major version is incremented, then the minor and the patch versions are set to 0.
+   - **Minor(Y)**: The centre most integer is incremental only when a minor change takes place such as adding a new feature. If the minor version is incremented, then the patch version is set to 0.
+   - **Patch(Z)**: The rightmost integer is incremented in case any bug or issue is fixed. 
+ - Different environments used in software development
+   - **Development Environment** : Used by Dev team for feature preview and Collaboration. No Client data used.
+   - **Testing environment** :  Used by project team for testing the feature with test data. No Client data used.
+   - **Staging environment** : A staging environment is similar to a production environment. It helps us understand how an application will work when it goes into an actual production environment. In the staging environment, a sample group of users use the application and provide feedback. Limited customer data will be used.
+   - **Production environment**: Used by customers with full live data.
 ## 2. Clean Coding Principles
 ### 1. Session Overview
+ - How can one ensure that the code being written has a good quality score in terms of design ?
+   - Developers should follow certain clean coding principles whenever they write code. These principles ensure that the code is written to develop applications that follow the standard practices and are easy to maintain
 ### 2. Introduction to Clean Coding Principles
+ - Martin Fowler once said, “Any fool can write code that a computer can understand. Good programmers write code that humans can understand”
+ - Writing clean code serves as a foundation for the entire project in the long run similar to a building with a strong foundation so that it lasts long
+ - without following any standard principles of code writing, then the code will work initially but can create trouble in the long run because of the following reasons:
+   - Suppose in the absence of the developer who initially worked on the code, a new developer works on it. For the new developer to be able to fix bugs or work on the same code, that is, be productive, will take a lot of time because the code would be very complex and difficult for them to understand.
+   - With each cycle (sprint), testing becomes very difficult, and the cost of adding a new feature increases. For example, adding a simple trivial feature also takes a lot of time.
+   - A lot of design issues may be associated with the code such as tightly coupled components, scaling, reusability, improper variables and class names.
+   - a messy code base is very hard to manage with time and can even result in application downtime
+   - in the worst cases, an organisation might also need to start everything from scratch
+ - a code should always be concise and efficient
+ - clean coding principles
+   - **Meaningful naming convention**: The name of the variable should always be descriptive and highlight its purpose.
+   - **Code modularisation**: This refers to the principle of organising code into functions so that the function can be then reused, and the code looks concise and readable. It is also known as the ‘do not repeat yourself’ (DRY) principle.
+   - **Code optimisation**: Code optimisation deals with the runtime execution and memory utilisation aspects of a program.
+   - **Code documentation**: Code documentation ensures that the code is well-documented and highlights the details of each aspect of the code such as function arguments, return types and description.
+   - **Code linting**: Code linting is the process of checking whether the guidelines associated with the programming language are followed. For example, Python follows the guidelines described in PEP8(Python Enhancement Proposal).
 ### 3. Code Refactoring in Python
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
