@@ -44,7 +44,7 @@
  - customer demands continuously change, and teams deploy their code very frequently; therefore, manually checking for errors, creating packages, deploying a feature, etc. can be done in an automated fashion such that whenever a developer pushes the code, build and test steps are triggered automatically. If the software passes all the tests, it gets deployed into production. Alternatively, if the code fails, developers are notified immediately so that they can check the failed build
  - The advantage of this approach is that developers can focus on writing code rather than worrying about other steps. 
 ### 6. Software Versioning and Environments
- - process of maintaining different versions of a particular software is called software versioning
+ - With each new release, bug fix or some modification in the existing code, an unique number is assigned to the newer releases. This process of maintaining different versions of a particular software is called software versioning
 ### 7. Session Summary
 ## 2. Clean Coding Principles
 ### 1. Session Overview
