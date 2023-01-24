@@ -45,7 +45,7 @@
  - The advantage of this approach is that developers can focus on writing code rather than worrying about other steps. 
 ### 6. Software Versioning and Environments
  - With each new release, bug fix or some modification in the existing code, an unique number is assigned to the newer releases. This process of maintaining different versions of a particular software is called software versioning
- - [img](https://i.imgur.com/slH79ZC.png)
+ - ![img](https://i.imgur.com/slH79ZC.png)
  - This method of representing versions of software using three numbers is called **semantic versioning**, which follows the structure of Major.Minor.Patch
    - **Major(X)**: The leftmost integer is incremented only when some major change takes place such as an architectural change. If the major version is incremented, then the minor and the patch versions are set to 0.
    - **Minor(Y)**: The centre most integer is incremental only when a minor change takes place such as adding a new feature. If the minor version is incremented, then the patch version is set to 0.
