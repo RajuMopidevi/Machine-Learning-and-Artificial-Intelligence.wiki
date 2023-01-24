@@ -1,11 +1,50 @@
 # 1. MLOps : Prerequisite
 ## 1. Introduction to DevOps
+ - How will you deploy your model into production? 
+ - How will you make your model scalable? 
+ - Even if you deploy your model, your model’s performance might decay owing to the constantly evolving nature of data
+ - Automatic training might be required due to situations like a change in user behaviour due to geography, time, etc
 ### 1. Module Introduction
+ - companies are becoming more agile and adaptive to incorporating customer needs as it helps in increasing revenue
+ - **DevOps** helps in becoming quicker or more agile in shipping features in a software product in an iterative manner.
+ - To have an agile movement of ML models from development/ experimentation environment to production, MLOps builds on some of the existing principles of DevOps
 ### 2. Session Overview
+ - A development team creates the code, which is tested by the testing team, deployed and maintained by the operations team
 ### 3. Case Studies - Leading to DevOps
+ - how can companies such as YouTube and Amazon make frequent releases with zero downtime?
+ - Earlier, only the development team used to be more agile, but today, both the development team and the operations team have become agile with a common vision of creating better-quality software
+ - In terms of adding new functionality to an existing application, what are the challenges faced by any MNC?
+    - Compatibility issues with different devices like phones, tablets, etc.
+    - Maintaining the end user experience.
+    - Roll back to the previous version if the application fails.
+    - Any added feature should be compatible with devices such as mobile phones, laptops, etc. Apart from this, a feature should be adequately tested to ensure it does not fail; otherwise, it affects the end user experience. The application should also be able to return to the previous version if it stops working during updation or addition of any new feature.
+ - After going through the given case studies on Amazon and YouTube, it can be concluded that both Amazon and YouTube have implemented DevOps practices to their core, which has helped them scale their system (in the case of Amazon, how it has evolved after its migration to the cloud) and deploy new features and updates with zero downtime experience to the end users.
 ### 4. Understanding DevOps with a Case Study
+ - DevOps can be defined as a culture or a philosophy that aims to enhance the collaboration between the development team (Dev) and the operations team (Ops), resulting in the creation of better-quality software. 
+ - DevOps cycle
+   - **Plan**: In this phase, teams identify the business requirements, have discussions, collect end users’ feedback and create a project road map. They also use project management tools such as the Kanban board
+   - **Code**: In this phase, the developers who might be in different geographical locations write the code.
+   - **Build**: In this phase, developers push their code to source code repositories such as GitHub after ensuring that it is running as expected. 
+   - **Test**: In this phase, the feature being developed is tested thoroughly against different test use cases. 
+   - **Release**: In this phase, the entire engineering team works on scheduling releases and creating release packages(encapsulating all the external libraries and dependencies required by an application).
+   - **deploy**: In this phase, the release package is deployed into the production environment where it is accessible to end users. 
+   - **operate**: In this phase, the engineering team manages the provisioning and configuring of the infrastructure.
+   - **monitor**: In this phase, different performance metrics such as the number of requests, the server response time among others are monitored.
 ### 5. DevOps Principles
+ - Whenever an organisation starts implementing DevOps practices, they look for the following fundamental key principles
+  - Collaboration
+    - DevOps increases collaboration among different teams working on a feature. The development and operation teams work together, share continuous feedback and communicate throughout the entire development cycle. Therefore, high-quality products are created.
+  - Customer-centricity
+    - Customer-centricity focuses on developing a product while keeping customers in mind. It aims at meeting the ever-changing demands of customers and has short feedback loops to gather maximum feedback from users for future improvements. 
+  - Continuous Improvement
+    - DevOps supports rapid deployment and continuous feedback, the application developed keeps continuously improving.
+  - Automation
+    - whenever a developer pushes the code, build and test steps are triggered automatically
+ - In DevOps, development takes place in shorter time sprints; teams collect continuous feedback from end users and make improvements in the future
+ - customer demands continuously change, and teams deploy their code very frequently; therefore, manually checking for errors, creating packages, deploying a feature, etc. can be done in an automated fashion such that whenever a developer pushes the code, build and test steps are triggered automatically. If the software passes all the tests, it gets deployed into production. Alternatively, if the code fails, developers are notified immediately so that they can check the failed build
+ - The advantage of this approach is that developers can focus on writing code rather than worrying about other steps. 
 ### 6. Software Versioning and Environments
+ - process of maintaining different versions of a particular software is called software versioning
 ### 7. Session Summary
 ## 2. Clean Coding Principles
 ### 1. Session Overview
