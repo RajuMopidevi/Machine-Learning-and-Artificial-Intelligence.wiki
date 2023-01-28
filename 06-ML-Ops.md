@@ -106,52 +106,8 @@
 ### 10. Converting Notebooks to Scripts
 ### 11. Handling Exceptions and Logging Error
 ### 12. Session Summary
-# 2. Introduction to ML Ops
-## 1. MLOps as a practice
-### Session Introduction
-### Current State of an ML Model in Production
-### Origin of MLOps
-### Machine Learning Software vs Traditional Software
-### MLOps as a Practice
-## 2. ML System Design Process
-### Session Introduction
-### ML Model vs ML System
-### Design-Thinking Process
-### ML Development and Operation Process
-### ML System Design Process
-### Session Summary
-## 3. Building blocks of an MLOps Stack
-### Session Introduction
-### ML Development
-### Training Operationalization & Continuous Training
-### Model Deployment
-### Prediction Serving
-### Continuous Monitoring
-### Data and Model Management
-### Session Summary
-# 3. Designing Machine Learning Systems
-## 1. Identifying the business context
-### Course Overview
-### Module and Session Introduction
-### Understanding Business Objectives
-### Mapping Stakeholders Requirements
-### PRD Summary
-### Understanding and Evaluating Data
-### Development and Production Environment
-### Automated Data and Training Pipelines
-### Data and Concept Drifts
-### System Design Summary
-## 2. Experimenting with data and models using MLflow-I
-### Session Introduction
-### Understanding the Directory Structure
-### Exploring Datasets
-### Compressing Data and Performing EDA
-### EDA Using Pandas Profiling
-### Feature Engineering
-### Session Summary
-## 3. Experimenting with data and models using MLflow-II
-### Session Overview
-### Loading Data Sets and Setting up the MLflow Server
-### PyCaret - Introduction and Setup
-### PyCaret - Model Creation and Interpretation
-### Session Summary
+# 2. Cloud Essentials: Intro to AWS
+# 3. MLOps : Introduction
+# 4. MLOps : Data Life Cycle
+# 5. MLOps : Model Life Cycle
+# 6. MLOps : Deployment
