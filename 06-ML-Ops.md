@@ -87,7 +87,13 @@
 ```python
    name, profession, age = 'Steve', 'engineer', 30
 ``` 
-
+ 3. Use of any and all functions: You can also use any and all, two built-in Python functions for refactoring your code. any function checks the passed iterable(list, tuple etc) and returns true if any of the elements or the given condition for any element is true.
+|old code| new code|
+|```python 
+    for value in num_list:
+    if value % 2 == 0:
+        is_even_present = True
+        break``` | ```is_even_present = any(value % 2 == 0 for value in num_list)``` |
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
 ### 6. Practice Questions
