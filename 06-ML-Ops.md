@@ -84,9 +84,9 @@
    - Note: Similar to a list, you can also have dictionary comprehensions and set comprehensions.
  2. **Assignment using tuple unpacking**:  
    - Unlike declaring and initialising each variable on a separate line, Python supports a more idiomatic way to achieve this.
-   ```python
+```python
       name, profession, age = 'Steve', 'engineer', 30
-    ``` 
+``` 
 
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
