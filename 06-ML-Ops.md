@@ -97,7 +97,7 @@
 
 | old code                  | new code                                                         |
 |---------------------------|------------------------------------------------------------------|
-|<pre> python def get_greater_number(num_1, num_2): <br/>&emsp;     if num_1 > num_2: <br/>&emsp;return num_1 <br/>&emsp;return num_2 </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
+|<pre> def get_greater_number(num_1, num_2): <br/> if num_1 > num_2: <br/>&emsp;&emsp;return num_1 <br/>&emsp;return num_2 </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
 ### 6. Practice Questions
