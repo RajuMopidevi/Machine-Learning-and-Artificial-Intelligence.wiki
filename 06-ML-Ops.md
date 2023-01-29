@@ -93,12 +93,11 @@
 |---------------------------|------------------------------------------------------------------|
 |<pre> for value in num_list: <br/>&emsp; if value % 2 == 0: <br/>&emsp;&emsp;&emsp; is_even_present = True <br/>&emsp;&emsp;&emsp; break </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
  4. Using lambda functions: Lambda functions can be also used for code refactoring in Python. Often, a function has a single expression. In such cases, a simple anonymous (unnamed) function called lambda function can be defined. The general syntax of lambda functions is as follows.
-  lambda <argument_list>: expression
-```python def get_greater_number(num_1, num_2):
-    if num_1 > num_2:
-        return num_1
-    return num_2
-```
+   lambda <argument_list>: expression
+
+| old code                  | new code                                                         |
+|---------------------------|------------------------------------------------------------------|
+|<pre> python def get_greater_number(num_1, num_2): <br/>&emsp;     if num_1 > num_2: <br/>&emsp;return num_1 <br/>&emsp;return num_2 </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
 ### 6. Practice Questions
