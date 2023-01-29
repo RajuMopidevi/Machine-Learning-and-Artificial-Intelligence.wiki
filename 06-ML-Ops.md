@@ -91,7 +91,7 @@
 
 | old code                  | new code                                                         |
 |---------------------------|------------------------------------------------------------------|
-|<pre> for value in num_list: <br/>&emsp; if value % 2 == 0: <br/>&emsp;&emsp; is_even_present = True <br/>&emsp;&emsp; break </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
+|<pre> for value in num_list: <br/>&emsp; if value % 2 == 0: <br/>&emsp;&emsp;&emsp; is_even_present = True <br/>&emsp;&emsp;&emsp; break </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
 
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
