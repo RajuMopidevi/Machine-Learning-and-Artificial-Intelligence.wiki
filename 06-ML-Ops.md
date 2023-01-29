@@ -85,7 +85,7 @@
  2. **Assignment using tuple unpacking**:  
    - Unlike declaring and initialising each variable on a separate line, Python supports a more idiomatic way to achieve this.
 ```python
-      name, profession, age = 'Steve', 'engineer', 30
+   name, profession, age = 'Steve', 'engineer', 30
 ``` 
 
 ### 4. Code Optimisation
