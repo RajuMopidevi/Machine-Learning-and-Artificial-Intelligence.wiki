@@ -76,6 +76,18 @@
    - **Code documentation**: Code documentation ensures that the code is well-documented and highlights the details of each aspect of the code such as function arguments, return types and description.
    - **Code linting**: Code linting is the process of checking whether the guidelines associated with the programming language are followed. For example, Python follows the guidelines described in PEP8(Python Enhancement Proposal).
 ### 3. Code Refactoring in Python
+ - Often, development teams compromise the quality of the code to release a feature quickly in the market and to meet customer demands. They are able to accomplish their task and gain their customers’ trust but with some trade-off with the quality. This is called ‘**technical debt**’ and needs to be handled by the organisation in the future to maintain the code in the long run. If technical debts continue accumulating, ultimately adding any new feature could ultimately become almost impossible.
+ 1. ****Using list comprehensions****
+   - This is one of the most elegant or Pythonic ways of creating a list based on existing lists. The code written in this way is concise, clean and easy to read. 
+   - Note: Every list comprehension can be written using a for loop, but every loop cannot be written using list comprehension. The basic syntax of list comprehension looks like this.
+   - [<expression> <for item in list> <if conditional>]
+   - Note: Similar to a list, you can also have dictionary comprehensions and set comprehensions.
+ 2. **Assignment using tuple unpacking**:  
+   - Unlike declaring and initialising each variable on a separate line, Python supports a more idiomatic way to achieve this.
+   ```python
+      name, profession, age = 'Steve', 'engineer', 30
+    ``` 
+
 ### 4. Code Optimisation
 ### 5. Code Documentation and Listing
 ### 6. Practice Questions
