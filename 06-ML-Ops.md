@@ -136,6 +136,14 @@ def return_neighbors(input_list, pos):
 
     return neighbors
 ```
+ - **docstring** described the complete behaviour of the function. The docstring contained the name of the function; argument details; return types; and, lastly, sample usage examples. Along with it, a few more inline comments were added.
+ - The general syntax of writing a docstring is between 'triple single inverted commas' or 'triple-double inverted commas'
+ - the docstring for any class, function, etc., needs to be present immediately after the name of the class and functions
+ - This docstring is stored in the __doc__ attribute of the object, which can be accessed by **object_name.__doc__**
+ - **help(function_name)** will also print the docstring of the function or the object passed as an argument
+ - In Python, comments improve readability and indicate how the code works, whereas docstrings indicate what the code does. It provides us with a description of functions, methods or classes. Docstrings can be thought of as a special type of multiline strings or comments placed just the function or class heading in the definition block
+ - Multiline comments can be given anywhere in the program, but docstrings can only be at the top of a function or a class
+
 ### 6. Practice Questions
 ### 7. Session Summary
 ## 3. Understanding Unit Testing
