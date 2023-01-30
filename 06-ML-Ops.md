@@ -275,17 +275,18 @@ help(bar_chart)
 ### 3. Different Types of Software Testing
  - ![img](https://i.imgur.com/GxjcDyD.png)
  - Testing strategies can be broadly classified into functional and non-functional.
- - Functional Testing
+ - **Functional Testing**
    - **Unit Testing**: This is performed by developers in the development environment for checking the functionality of individual (the smallest) features or functionalities. Unit tests are often automated tests that are created and executed by software engineers to ensure that a unit—a piece of an application—meets design requirements and functions as intended. One can create thorough tests for large applications by first writing tests for the smallest testable parts and then for the compound interaction between them.
    - **Integration testing**: This testing is performed to check whether different features work properly when used as a combined entity. This takes place in the testing environment. The integration testing stage in software testing involves combining and evaluating various software modules simultaneously. Usually, it follows unit testing. Unit-tested modules are used as inputs for integration testing, which aggregates them into larger ‘chunks’, runs tests on those chunks and then outputs the integrated system.
    - **Acceptance testing**: This generally involves testing user needs, requirements and business procedures to see if a system satisfies the acceptance criteria. Here, a small group of end users use the application and give their feedback as to whether the application is working as expected or not. This testing takes place in the staging environment.
    - **Regression testing**: This testing is done to ensure that any new feature added or modifications made do not introduce any new or old bug in the existing application. This testing takes place in the testing environment. Re-running functional and non-functional tests as part of regression testing verifies that previously designed and tested software continues to function properly after a recent change.
- - non-functional testing
+ - **Non-Functional testing**
    - **Performance testing**:  This can be further classified into two types
      - **Load testing**: This is done to ensure that the application works well with the workload expected in real life. Suppose the expected workload for the Netflix website is 1 million concurrent users. In this case, we would do load tests for different geographical locations, session times, etc., and try to check if the application is performing well in terms of response time
      - **Stress testing**: This is done to find the breaking point of the application. Here, we provide a higher workload in comparison to the real-life expected workload. Using stress testing helps us ensure that the application works well under unexpected workloads, check if the system saves the data before crashing or not, etc. To read more about load and stress testing, refer to the given link
    - **Usability testing**: This testing is done to understand how easy and user-friendly the application is to use. It takes place in the staging environment. 
 ### 4. Unit Testing with Pytest
+ - Pytest can be used to write both simple as well as complex test cases.
 ### 5. Best Practices for Testing
 ### 6. Session Summary
 ## 4. Exception Handling and Logging
