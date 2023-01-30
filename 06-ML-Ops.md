@@ -143,9 +143,128 @@ def return_neighbors(input_list, pos):
  - **help(function_name)** will also print the docstring of the function or the object passed as an argument
  - In Python, comments improve readability and indicate how the code works, whereas docstrings indicate what the code does. It provides us with a description of functions, methods or classes. Docstrings can be thought of as a special type of multiline strings or comments placed just the function or class heading in the definition block
  - Multiline comments can be given anywhere in the program, but docstrings can only be at the top of a function or a class
-
+ - **Linters** are tools that check your code and try to find inconsistencies or improper code constructs. A few of the famous Python linters are pycodestyle, pylint, etc. The code writing guidelines that need to be followed include  indentation, whitespace, blank line, etc., whenever you are writing code in Python.
+  - Pylint
+  - Flake8
+  - Mypy
+  - pycodestyle(pep8)
+  - Prospector
+  - Pyjama
+ - various problems associated  with unclean code
+  - difficult to review or understand
+  - hard to test
+  - prone to bugs and errors
 ### 6. Practice Questions
+ - **Code Modularisation**
+```python
+# Code_1
+array = [12, 22, 33, 44, 55, 46]
+value = 46
+
+for var in array:
+    if var > value:
+        print(var)
+        break
+    else:
+        continue
+else:
+    print('No value greater than given {} found'.format(value))
+    
+# Code_2
+array = [12, 32, 43, 32, 64, 75, 32]
+value = 332
+
+for var in array:
+    if var > value:
+        print(var)
+        break
+    else:
+        continue
+else:
+    print('No value greater than given {} found'.format(value))
+```
+ - **Solution**:
+```python
+def get_greater_value(array, value):
+    for var in array:
+        if var > value:
+            print(var)
+            break
+        else:
+            continue
+    else:
+        print('No value greater than given {} found'.format(value))
+
+# Post defining function we can resuse it for multiple arrays and value
+get_greater_value([12, 22, 33, 44, 55, 46], 46) 
+get_greater_value([12, 32, 43, 32, 64, 75, 32], 332)
+```
+ - **Code Refactoring**
+```python
+rows = 2
+columns = 3
+main_list = []
+temp_list = []
+
+for i in range(rows):
+    for j in range(columns):
+        temp_list.append(int(input()))
+    main_list.append(temp_list)
+    temp_list = []
+```
+ - **Solution**
+```python
+# The solution can be converted to a single line
+
+main_list = [[int(input()) for i in range(columns)] for j in range(rows)] 
+
+'''
+Here, in the above line of code, we are creating the inner list by taking
+ elements as the input, i.e., int(input()), and then appending this list 
+ as an element to the outer list. This will result in the creation of a 
+ 2D array.
+'''
+```
+ - Code Documentation
+```python
+def bar_chart(feature):
+    survived = train[train['Survived']==1][feature].value_counts()
+    dead = train[train['Survived']==0][feature].value_counts()
+    df = pd.DataFrame([survived,dead])
+    df.index = ['Survived','Dead']
+    df.plot(kind='bar',stacked=True, figsize=(10,5))
+```
+ - Solution:
+```python
+#Created a function to replace the above code
+
+def bar_chart(feature):
+    ''' Plots a graph on the basis of feature passed as an input
+
+        Parameters:
+            feature(string): Represents the particular column of the
+                             Data set 'titanic.csv' on the basis of which
+                             graph is plotted
+
+        Returns:
+            None
+    '''
+    survived = train[train['Survived']==1][feature].value_counts()
+    dead = train[train['Survived']==0][feature].value_counts()
+    df = pd.DataFrame([survived,dead])
+    df.index = ['Survived','Dead']
+    df.plot(kind='bar',stacked=True, figsize=(10,5))
+
+'''
+Multi Line Comment:
+To access the docstring of a particular object, you can use the help 
+function. For eg: 
+help(bar_chart)
+'''
+```
 ### 7. Session Summary
+ - Software testing is the process of confirming and validating whether a piece of software or application is error-free. This also includes checking if all technical specifications established during its design and development have been executed well or not and that it effectively and efficiently satisfies user requirements while handling all ‘fringe’ cases.
+ - Program testing attempts to not only identify flaws in a software/ code but also to identify ways to increase the software's performance and usability.
 ## 3. Understanding Unit Testing
 ### 1. Session Overview
 ### 2. Case Studies - Software Testing
