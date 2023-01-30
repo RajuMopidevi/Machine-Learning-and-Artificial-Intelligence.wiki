@@ -87,19 +87,32 @@
 ```python
    name, profession, age = 'Steve', 'engineer', 30
 ``` 
- 3. Use of any and all functions: You can also use any and all, two built-in Python functions for refactoring your code. any function checks the passed iterable(list, tuple etc) and returns true if any of the elements or the given condition for any element is true.
+ 3. **Use of any and all functions**: You can also use any and all, two built-in Python functions for refactoring your code. any function checks the passed iterable(list, tuple etc) and returns true if any of the elements or the given condition for any element is true.
 
 | old code                  | new code                                                         |
 |---------------------------|------------------------------------------------------------------|
 |<pre> for value in num_list: <br/>&emsp; if value % 2 == 0: <br/>&emsp;&emsp;&emsp; is_even_present = True <br/>&emsp;&emsp;&emsp; break </pre> | ` is_even_present = any(value % 2 == 0 for value in num_list) `  |
- 4. Using lambda functions: Lambda functions can be also used for code refactoring in Python. Often, a function has a single expression. In such cases, a simple anonymous (unnamed) function called lambda function can be defined. The general syntax of lambda functions is as follows.
+ 4. **Using lambda functions**: Lambda functions can be also used for code refactoring in Python. Often, a function has a single expression. In such cases, a simple anonymous (unnamed) function called lambda function can be defined. The general syntax of lambda functions is as follows.
    lambda <argument_list>: expression
 
 | old code                  | new code                                                         |
 |---------------------------|------------------------------------------------------------------|
 |<pre> def get_greater_number(num_1, num_2): <br/> if num_1 > num_2: <br/>&emsp;&emsp;return num_1 <br/>&emsp;return num_2 </pre> | ` get_greater_number = lambda num_1, num_2: num_1 if num_1 > num_2 else num_2  `  |
 ### 4. Code Optimisation
+ - code optimisation can improve either the code execution time or memory utilisation or both.
+ - A developer can optimise the execution time of their code in multiple ways. 
+  - Use list comprehensions in place of for loops
+  - Use built-in functions such as sum, map and reduce wherever possible. These functions are already defined in C and are optimise
+  - Local variables should be preferred instead of global variables because of security vulnerabilities associated with global variables.
+  - Using a 'for loop', you can delete elements using the functions list.pop() or list.remove() in the original list instead of creating a new one
+    - list comprehensions makes the code fast, but the flaw is that they create a new list in every case
+  - using an array is not suitable because values are stored in a contiguous fashion, and it may be possible that such a high amount of contiguous memory is not available. Therefore, linked lists are helpful in such cases. However, searching for elements is slow in the case of a linked list compared with an array. Therefore, there is always some trade-off between choosing an array and a linked list in terms of memory utilisation. 
+  - it became necessary for the company to optimise its code in terms of execution time and memory issues.
 ### 5. Code Documentation and Listing
+ - “Code is read much more often than it is written.” 
+ - if we have given our variables, classes and functions meaningful and descriptive names, then it becomes easy to understand code. 
+ - as the size of the code base increases, it gets difficult to manage because to understand what a particular code does, you will not read your code again from scratch(beginning). This is where the code documentation serves its purpose
+ - A docstring is always placed at the beginning of the function or class. It also gets stored in the __doc__attribute of the object.
 ### 6. Practice Questions
 ### 7. Session Summary
 ## 3. Understanding Unit Testing
