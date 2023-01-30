@@ -113,6 +113,29 @@
  - if we have given our variables, classes and functions meaningful and descriptive names, then it becomes easy to understand code. 
  - as the size of the code base increases, it gets difficult to manage because to understand what a particular code does, you will not read your code again from scratch(beginning). This is where the code documentation serves its purpose
  - A docstring is always placed at the beginning of the function or class. It also gets stored in the __doc__attribute of the object.
+```python
+def return_neighbors(input_list, pos):
+    """Returns the neighbors of a given index in a list.
+
+        Parameters:
+            input_list (list): Any basic list.
+            pos (int): Position of an item in some_list.
+
+        Returns:
+            neighbors (list): A list of the elements besides the index in some_list.
+        Sample usage some_list = [8,7,"car","banana",10]
+          
+    """
+
+    neighbors = [] # creating an empty list
+    #checking the boundary cases
+    if pos - 1 >= 0:
+        neighbors.append(input_list[pos-1])
+    if pos < len(input_list):
+        neighbors.append(input_list[pos+1])
+
+    return neighbors
+```
 ### 6. Practice Questions
 ### 7. Session Summary
 ## 3. Understanding Unit Testing
