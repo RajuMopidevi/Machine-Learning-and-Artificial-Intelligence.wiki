@@ -225,7 +225,7 @@ Here, in the above line of code, we are creating the inner list by taking
  2D array.
 '''
 ```
- - Code Documentation
+ - **Code Documentation**
 ```python
 def bar_chart(feature):
     survived = train[train['Survived']==1][feature].value_counts()
@@ -234,7 +234,7 @@ def bar_chart(feature):
     df.index = ['Survived','Dead']
     df.plot(kind='bar',stacked=True, figsize=(10,5))
 ```
- - Solution:
+ - **Solution**:
 ```python
 #Created a function to replace the above code
 
@@ -262,13 +262,29 @@ function. For eg:
 help(bar_chart)
 '''
 ```
-### 7. Session Summary
- - Software testing is the process of confirming and validating whether a piece of software or application is error-free. This also includes checking if all technical specifications established during its design and development have been executed well or not and that it effectively and efficiently satisfies user requirements while handling all ‘fringe’ cases.
- - Program testing attempts to not only identify flaws in a software/ code but also to identify ways to increase the software's performance and usability.
 ## 3. Understanding Unit Testing
 ### 1. Session Overview
+ - Software testing is the process of confirming and validating whether a piece of software or application is error-free. This also includes checking if all technical specifications established during its design and development have been executed well or not and that it effectively and efficiently satisfies user requirements while handling all ‘fringe’ cases.
+ - Program testing attempts to not only identify flaws in a software/ code but also to identify ways to increase the software's performance and usability.
 ### 2. Case Studies - Software Testing
+ -  Software testing is an important step that must be performed in any software development process before the software is moved to production. It ensures that the software is efficient, reliable and serves the functional requirements expected by the client
+ - Airbus A400M crash that happened near Seville. This incident took place in the year 2015. In this incident, three out of four engines stopped working due to software vulnerability, resulting in the death of 4 out of 6 crew employees
+ - Y2K bug refers to the potential computer error associated with the formatting and storage of calendar data, especially dates. Many computer programs written from the 1960s to the 1980s used to store dates only with the last two digits, excluding the first two digits.
+ - in the year 2022, when Microsoft exchange servers stopped sending emails due to a bug in its anti-malware scanning engine. The issue was due to the limit in the date value that can be stored by the int32 variable. An int32 date variable can store a date with a maximum value of 2,147,483,647, while the dates in 2022 have a minimum value of 2,201,010,001.
+ - Testing helps us find bugs at an early stage of development and reduce development costs, as developers do not have to spend their time working on the same feature repeatedly. It also helps improve performance, resulting in a better end-user experience.
 ### 3. Different Types of Software Testing
+ - ![img](https://i.imgur.com/GxjcDyD.png)
+ - testing strategies can be broadly classified into functional and non-functional.
+ - Functional Testing
+  - **Unit Testing**: This is performed by developers in the development environment for checking the functionality of individual (the smallest) features or functionalities. Unit tests are often automated tests that are created and executed by software engineers to ensure that a unit—a piece of an application—meets design requirements and functions as intended. One can create thorough tests for large applications by first writing tests for the smallest testable parts and then for the compound interaction between them.
+  - **Integration testing**: This testing is performed to check whether different features work properly when used as a combined entity. This takes place in the testing environment. The integration testing stage in software testing involves combining and evaluating various software modules simultaneously. Usually, it follows unit testing. Unit-tested modules are used as inputs for integration testing, which aggregates them into larger ‘chunks’, runs tests on those chunks and then outputs the integrated system.
+  - **Acceptance testing**: This generally involves testing user needs, requirements and business procedures to see if a system satisfies the acceptance criteria. Here, a small group of end users use the application and give their feedback as to whether the application is working as expected or not. This testing takes place in the staging environment.
+  - **Regression testing**: This testing is done to ensure that any new feature added or modifications made do not introduce any new or old bug in the existing application. This testing takes place in the testing environment. Re-running functional and non-functional tests as part of regression testing verifies that previously designed and tested software continues to function properly after a recent change.
+ - non-functional testing
+  - **Performance testing**:  This can be further classified into two types
+    - **Load testing**: This is done to ensure that the application works well with the workload expected in real life. Suppose the expected workload for the Netflix website is 1 million concurrent users. In this case, we would do load tests for different geographical locations, session times, etc., and try to check if the application is performing well in terms of response time
+    - **Stress testing**: This is done to find the breaking point of the application. Here, we provide a higher workload in comparison to the real-life expected workload. Using stress testing helps us ensure that the application works well under unexpected workloads, check if the system saves the data before crashing or not, etc. To read more about load and stress testing, refer to the given link
+  - **Usability testing**: This testing is done to understand how easy and user-friendly the application is to use. It takes place in the staging environment. 
 ### 4. Unit Testing with Pytest
 ### 5. Best Practices for Testing
 ### 6. Session Summary
