@@ -309,8 +309,30 @@ help(bar_chart)
     - **except**: In the except block, you write the set of tasks that need to be performed in case any exception occurs.
     - **else**: The code written in the else block is executed only when no exception occurs. In simple terms, either the except or the else block will be executed.
     - **finally**: The code written in the ‘finally’ block will always be executed, irrespective of whether any exception occurs or not.
-
-### 3. Loggin in Python
+ - he general syntax to define an exception handler is as follows:
+    except <Handler_type> as <object_name>
+     - Handler_type is the type of exception you want to handle.
+     - object_name is the variable in which you want to store the exception object to access it later
+ - advantages of exception handling:
+    - Helps in handling runtime errors so that the application does not go down and continues to run
+    - Separates the error-prone code from the main logic, making it easier to manage
+    - Helps in grouping errors based on different exception blocks
+### 3. Logging in Python
+ - In real-world scenarios, you need to keep track of every small issue or bug that occurs in the application
+ - There are many advanced logging tools available in the market, like ELK Stack, Datadog, etc. Python also has inbuilt support for logging
+ - There are five different levels of logging in python, with each having a different level of severity. These are as follows:
+   - **debug**: This level is used when you are diagnosing some problems. The severity level for debug is 10. It is useful when you are debugging your software to ensure that everything is running fine.
+   - **info**: This level is basically used to inform you that some specific event has occurred, like your application entered in a certain state, etc. In simple words, it gives you a confirmation that everything is working fine. The severity level for info is 20.
+   - **warning**: This level indicates that something unexpected has happened or some problem is going to arise in the future. However, the application is still working. For example, recalling the Netflix example, suppose if, all of a sudden, the number of users on the Netflix platform has increased, which is continuously affecting the response time for a specific feature. Then, it comes under the warning level. The severity level for warning is 30.
+   - **error**: This level indicates that some of the features or functionalities are not working and need to be fixed. The severity level for error is 40. For example, suppose at Netflix, the ‘double thumbs feature’, which was recently added, is not working properly and also affecting other features.
+   - **critical**: This level indicates that some serious error has occurred that needs to be checked as soon as possible. For example, suppose at Netflix, a problem with some feature froze or pulled down the entire website. The severity level for critical is highest, that is, 50.
+ - **basicConfig** : This function is basically used to configure some initial level settings before your logger object can start logging messages. The command that the instructor typed is as follows:
+   logging.basicConfig(filename="code_exec.log", format='%(asctime)s %(message)s', filemode='a')
+   - **filename**: By default, all the log messages are printed on the terminal/ console. But if you want them to be saved in a file, you can specify it here.
+   - **format**: This parameter is used to specify the structure of the log message. For example, in the given case, %(asctime)s is used for date and time, and %(message)s is used for the actual message that needs to be logged. You can find the complete list of formats available [here](https://docs.python.org/3/library/logging.html) in the LogRecord attributes section.
+   - **filemode**: This parameter is used to specify the mode in which you want to open the file. For example, in the given example, ‘a’ stands for the append mode.
+ - If you do not create any logger object, then, by default, the root logger is used as the logger. 
+ - logger.setLevel(logging.DEBUG)
 ### 4. Practice Questions
 ### 5. Session Summary
 ## 5. Convert Notebooks to Scripts
