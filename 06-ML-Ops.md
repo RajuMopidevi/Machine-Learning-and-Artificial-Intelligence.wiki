@@ -288,6 +288,10 @@ help(bar_chart)
 ### 4. Unit Testing with Pytest
  - Pytest can be used to write both simple as well as complex test cases.
 ### 5. Best Practices for Testing
+ - **Working with Test Driven Development(TDD)**: In TDD, test cases are written first before the development of the feature starts. In TDD, developers write code only when the automated tests fail. It also has certain benefits, such as fewer bugs and easier coder refactoring.
+ - **Performing regression testings**: Whenever any new feature is introduced or updates are made, it should not break the stability or introduce any bug in the existing code base. So, regression tests are done to ensure that any changes made do not impact the stability of the code.
+ - **Integrating tests with CI/CD**: This helps in automating test cases. For example, when any code is pushed into a remote repository, automated test cases are triggered to be executed and prepare the test report. Automating tests with CI/CD helps in reducing manual errors. 
+ - **Maximum test coverage**: You should write all types of test cases to cover the maximum. For example, writing test cases that cover both the expected and unexpected scenarios helps us cover the maximum.
 ### 6. Session Summary
 ## 4. Exception Handling and Logging
 ### 1. Session Overview
