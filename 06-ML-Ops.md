@@ -295,11 +295,25 @@ help(bar_chart)
 ### 6. Session Summary
 ## 4. Exception Handling and Logging
 ### 1. Session Overview
+ - Exception handling is the process of dealing with exceptional conditions that occur during runtime so that the program/ software does not crash and continues to run. 
+   - insufficient memory for running the program
+   - database connectivity problems
+   - invalid input entered by the user
 ### 2. Exception Handling in Python
+ - python is a runtime language (interpreter-based and uses no compiler), exception handling becomes a must
+ - In an interpreter-based language, the instructions are converted into machine code and executed one after another
+ - in compile time (or compiler-based) language, the entire source code is first converted into machine code and then executed all at once.
+ - In compiler-based languages, since all the code is first converted to machine language before execution, a lot of errors get identified at the compile stage, which is not the case in interpreter-based languages like Python For example, C++, java, etc
+ - In Python, you write your code in the 'try' block and, if some exceptions occur, then execute the code inside the 'except' block.
+    - **try**: In the try block, you write the code for the task to be performed, where errors can occur during runtime. 
+    - **except**: In the except block, you write the set of tasks that need to be performed in case any exception occurs.
+    - **else**: The code written in the else block is executed only when no exception occurs. In simple terms, either the except or the else block will be executed.
+    - **finally**: The code written in the ‘finally’ block will always be executed, irrespective of whether any exception occurs or not.
+
 ### 3. Loggin in Python
 ### 4. Practice Questions
 ### 5. Session Summary
-5. Convert Notebooks to Scripts
+## 5. Convert Notebooks to Scripts
 ### 1. Session Overview
 ### 2. Understanding Problem Statement
 ### 3. Model Training and Evaluation
