@@ -427,7 +427,7 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
    parser.add_argument('--model',
                         default='adaboost',
                         help='select algorithm: svm or adaboost')
-```
+ ```
  - Now we create a conditional which checks the arguments passed by the users and selects the required model
    ```python
 args = parser.parse_args()
@@ -439,7 +439,6 @@ args = parser.parse_args()
  - the final Python script: **main.py**, which determines the start of any code/ task execution
 ### 11. Handling Exceptions and Logging Error
  - logging in production-level systems helped us track our system, thus helping in identifying points of failure and bugs
-### 12. Session Summary
 # 2. Cloud Essentials: Intro to AWS
 # 3. MLOps : Introduction
 # 4. MLOps : Data Life Cycle
