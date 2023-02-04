@@ -430,7 +430,7 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
    ```
  - Now we create a conditional which checks the arguments passed by the users and selects the required model
    ```python
-args = parser.parse_args()
+    args = parser.parse_args()
     if(args.model == 'svm'):
         model_name = 'aditya_model2_svm.joblib'
     else:
