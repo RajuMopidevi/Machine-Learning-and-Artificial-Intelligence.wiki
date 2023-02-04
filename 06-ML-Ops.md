@@ -337,16 +337,108 @@ help(bar_chart)
 ### 5. Session Summary
 ## 5. Convert Notebooks to Scripts
 ### 1. Session Overview
+ - describing the problem statement
+ - identify and implement a solution
+ - ensure that our code is production-ready
 ### 2. Understanding Problem Statement
+ - Performed initial Exploratory Data Analysis to understand the different columns and their distribution
+ - Cleaned the data
+   - Null values: No null values present in the data
+   - Duplicates: Dropped duplicate values form the data
+ - One hot encoded the categorical features
+ - Performed outlier analysis
+   - Compared min value to 25th percentile value and max value to 75th percentile
+ - Performed data correlation tests
+ - Performed feature engineering
+   - Used Nelson’s rule for outlier removal
+  - Nelson’s rule: Any data point 3 standard deviations away from the mean are considered outliers
+ - Performed data normalisation using MinMaxScaler
+ - Performed train:validation: test split in the ratio ~ 70:20:10
 ### 3. Model Training and Evaluation
+ - we should define metrics to measure the performance of our model.
+ - Defined the following model evaluation metrics
+   - accuracy-score
+   - roc_auc_score
+   - confusion_matrix
+ - Trained a baseline Decision Tree model with default hyper-parameter values and saw that the model overfitted the dataset
+ - Performed hyperparameter tuning using a grid search approach, which resulted in a well-generalized model
+ - Trained the following models along with hyperparameter tuning:
+   - Neural networks
+   - AdaBoost
+   - Support Vector Machines
+   - K Nearest Neighbours
+ - Saved the model’s weight using joblib
+```python
+from joblib import dump
+dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
+```
+ - we first imported 'dump' method from the joblib package, which helps in saving the model. You then pass the model that you wish to save and the file name by which you want to save as attributes to the dump() function. This saves the model in the working directory. 
+ - To load the model, you can simply use the following code : `model = joblib.load('aditya_model1_adaboost.joblib')`
 ### 4. Introduction to Inference Process
+ - Inference, here, refers to getting predictions on unseen data using pre-trained models
+ - The inference notebook is relatively cleaner and smaller than the training notebook.
+   - The reason behind this is that the training notebook is usually where you do a lot of experimentation and come up with the best model, features and data pre-processing steps. Once that is ready, you replicate that for any new unseen data in the inference notebook.
 ### 5. Roadmap
+ - The following issues were identified in the inference process.
+   - Code is not modularised. This means that we will have difficulty maintaining our code base. Unmodularised code is difficult to debug, read, and test.
+   - Constant values are not stored in a file. This creates difficulty in configuring the constant values later.
+   - Difficult to identify the python libraries that are used because they are not imported in one place.
+   - Improper documentation of the code
+   - The variable names used are not very meaningful.
 ### 6. Code Modularization
+ - how modularizing our code helps us:
+   - Modular code is easier to debug
+   - Modular code is easier to read
+   - Quality Assurance is easier in modular code
+ - **Do not repeat yourself** (DRY) principle helps us organize our code properly and improves readability, making it easy to work with our code.
 ### 7. Code Documentation
+ - Documenting will improve our code’s readability and will enable smoother collaboration with other team members
+ - For documenting our code, we used:
+   - **Docstrings**: For documenting what a function/class does. 
+   - **Inline comments**: For documenting certain parts of code that might be difficult to understand
+ - The information that needs to be included in the documentation:
+   - What the function is doing?
+   - Inputs of the function
+   - Output of the function
+   - Inline comments to mention key steps
 ### 8. Code Linting with Pycodestyle
+ - our code should follow pep-8 guidelines
+ - To run 'pycodestyle', use the following command `pycodestyle –first <filename>.py`
+ - ‘pycodestyle’ points out the exact location and type of linting issue that we have in our code
 ### 9. Testing the code
+ - With modularizing, we have ensured that it is easier for us to debug and make changes to our code. With proper documentation and linting, we have made sure that others can read our code
+ - We create test cases that the new function has to pass so as to verify that the new function is working appropriately
+ - An important thing to note is that we must follow the test_<function/class name>.py naming convention when naming our unit test files
+ - Performed unit testing using pytest. An important thing to note is that the command used to run pytest is <pytest -q>. -q suppresses all unnecessary messages
+ - thumb rules for creating unit test cases, which are as follows:
+  - Test input of the function for the length of the input, data type etc.
+  - Test output of the function for the length of the input, data type etc.
+  - Test the core logic of the function
 ### 10. Converting Notebooks to Scripts
+ - Advantages of scripting : 
+   - **Code versioning**: Code versioning is very difficult in notebooks and for industrial use, we need to version our code.
+   - **Difficult to execute**: It is difficult to execute your code from a notebook environment in servers.
+ - Convert notebook to script:
+   - define the main function as a starting point for the execution of code.
+   - adding arg parser for taking inputs from the users whenever necessary. The code snippet for the same is below.
+     `parser = argparse.ArgumentParser(description='Running inference pipeline')`
+ - Once defined we add the arguments that a user can pass.
+   ```python
+   parser.add_argument('--model',
+                        default='adaboost',
+                        help='select algorithm: svm or adaboost')
+```
+ - Now we create a conditional which checks the arguments passed by the users and selects the required model
+   ```python
+args = parser.parse_args()
+    if(args.model == 'svm'):
+        model_name = 'aditya_model2_svm.joblib'
+    else:
+        model_name = 'aditya_model1_adaboost.joblib'
+```
+ - the final Python script: **main.py**, which determines the start of any code/ task execution
 ### 11. Handling Exceptions and Logging Error
+ - logging in production-level systems helped us track our system, thus helping in identifying points of failure and bugs
 ### 12. Session Summary
 # 2. Cloud Essentials: Intro to AWS
 # 3. MLOps : Introduction
