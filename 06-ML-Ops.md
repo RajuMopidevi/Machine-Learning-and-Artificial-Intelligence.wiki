@@ -427,7 +427,7 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
    parser.add_argument('--model',
                         default='adaboost',
                         help='select algorithm: svm or adaboost')
- ```
+   ```
  - Now we create a conditional which checks the arguments passed by the users and selects the required model
    ```python
 args = parser.parse_args()
