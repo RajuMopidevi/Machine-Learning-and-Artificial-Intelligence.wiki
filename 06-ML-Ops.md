@@ -435,8 +435,8 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
         model_name = 'aditya_model2_svm.joblib'
     else:
         model_name = 'aditya_model1_adaboost.joblib'
-```
- - the final Python script: **main.py**, which determines the start of any code/ task execution
+    ```
+ - The final Python script: **main.py**, which determines the start of any code/ task execution
 ### 11. Handling Exceptions and Logging Error
  - logging in production-level systems helped us track our system, thus helping in identifying points of failure and bugs
 # 2. Cloud Essentials: Intro to AWS
