@@ -691,7 +691,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - System architecture for the project
 ### 3. Understanding Business Objectives
  - the formula for calculating churn
- $$Monthly Churn Rate = \frac{Total churned users at the end of the month}{Total number of users active in that month}$$
+ $$Monthly Churn Rate = \frac{Total Churned Users At The End Of The Month}{Total Number Of Users Active In That Month}$$
 ### 4. Mapping Stakeholders Requirements
 ### 5. PRD Summary
 ### 6. Understanding and Evaluating Data
