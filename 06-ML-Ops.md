@@ -565,13 +565,18 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
     - **Monitor**: After you have deployed a model, you must monitor it for different issues such as data drift and model drift. At this stage, the ML operations team and ML engineers are involved.
 ### 5. ML System Design Process
  - ![ML System Design Process](https://i.imgur.com/CQfy7i7.png)
-
+ - ![Proper ML System ](https://i.imgur.com/zreoKYK.png)
  - the MLOps life cycle has the following features:
     - Iterative process of improvement
     - User-centric approach
     - Robust and reproducible models/results
     - Scalable and sustainable process
 ### 6. Session Summary
+ - You learnt the following in this session:
+   - **ML model vs ML system**: You learnt about the differences between an ML model and an ML system. ML model is a small part of an ML system. ML systems consist of multiple parts such as infrastructure, monitoring, testing, process management tools and data sources.  If you concentrate on only the ML model and not the system as a whole, the system fails. This is because a system works only if all the parts work together in proper synchronisation.
+   - **Design thinking process**: You learnt how to apply design-thinking processes to any product. We learnt the design thinking process of a product and included it in our ML system design process.
+   - **ML systems design process**: You learnt how to apply the product design process to the development process and operations cycle. This is important as you must know what each team is working on and where collaboration is required.
+ 
 ## 3. Building Blocks of MLOps Stack
 ### 1. Session Introduction
 ### 2. ML Development
