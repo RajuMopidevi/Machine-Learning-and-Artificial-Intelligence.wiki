@@ -596,6 +596,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - [Weights & Biases](https://wandb.ai/site): It is an MLOps platform to build better models faster with experiment tracking, dataset versioning, and model management
    - [ClearML](https://clear.ml/): ​​Easily Develop, Orchestrate, and Automate ML Workflows at Scale
 ### 3. Training Operationalization & Continuous Training
+ - **Training operationalization** focuses on automating training by converting Notebooks to scripts, following the best practices around modular coding and testing, among others
+   - The inference process - Not everything written in the training notebook was used in building the solution
+   - Figuring out the code and then converting Jupyter Notebooks to modularised Python scripts using recommended software engineering practices, such as code modularisation, code optimisation, exceptional handling and code documentation, helps in the easy deployment of scripts in production systems.
+ - **Continuous training** : Continuous training pipeline consists of other pipelines, such as the continuous integration and continuous testing pipelines
+   - The continuous integration pipeline helps integrate the code changes made to the data or the model pipelines due to issues detected at any other stage in the MLOps life cycle
 ### 4. Model Deployment
 ### 5. Prediction Serving
 ### 6. Continuous Monitoring
