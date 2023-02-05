@@ -470,6 +470,11 @@ learning systems.
  - additional technical debt in machine learning systems:
    - Machine learning systems have a special capacity to incur technical debt than traditional software because machine learning models are intrinsically very dynamic; hence, you need to keep tracking them before they become stale.
 ### 5. Machine Learning Software vs Traditional Software
+ - MLOps = ModelOps + DataOps + DevOps
+ - |DevOps|MLOps|
+   |------|-----|
+   |![img](https://i.imgur.com/RmKt20x.png)|![img](https://i.imgur.com/iiqHN96.png)|
+ - ![img](https://i.imgur.com/KO1R22z.png)
 ### 6. MLOps as a Practice
 ### 7. Session Summary
 ## 2. ML System Design Process
