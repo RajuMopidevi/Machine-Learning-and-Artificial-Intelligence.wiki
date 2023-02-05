@@ -541,7 +541,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - **Solving the right problem** : Often, businesses end up solving the wrong problems, and doing this does not yield any results. You must be careful if you are solving the root cause of the problem or the surface-level problem.
  - Many templates are available for the product design framework, but the main principles remain the same. While this template will initially be completed in sequential order, it will naturally involve non-linear engagement based on iterative feedback.
  - We should follow this template for every major release of our products so the decision-making is transparent and documented.
- - ![ML Canvas])https://i.imgur.com/LKjgiaN.png)
+ - ![ML Canvas](https://i.imgur.com/LKjgiaN.png)
 ### 4. ML Development and Operation Process
 ### 5. ML System Design Process
 ### 6. Session Summary
