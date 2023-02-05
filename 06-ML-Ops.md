@@ -541,10 +541,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - **Solving the right problem** : Often, businesses end up solving the wrong problems, and doing this does not yield any results. You must be careful if you are solving the root cause of the problem or the surface-level problem.
  - Many templates are available for the product design framework, but the main principles remain the same. While this template will initially be completed in sequential order, it will naturally involve non-linear engagement based on iterative feedback.
  - We should follow this template for every major release of our products so the decision-making is transparent and documented.
- - ![ML Canvas](https://i.imgur.com/LKjgiaN.png)
+ ![ML Canvas](https://i.imgur.com/LKjgiaN.png)
 ### 4. ML Development and Operation Process
  - **ML Development Process**
- - ![ML Development Process](https://i.imgur.com/OXAzTtW.png)
+ ![ML Development Process](https://i.imgur.com/OXAzTtW.png)
    - **Data acquisition**: “Garbage in, garbage out”
      - In this phase, you collect data sets from different sources. It is one of the most important steps, as the data that you collect will determine how well your model works
    - **Exploratory Data Analysis (EDA)** : 
@@ -557,7 +557,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
      - You test your final model on the data that you have kept aside for testing and validation and decide if the model that you have trained is good enough to be moved to production. 
      - During this stage, data scientists are the ones working on the project.
  - **ML Ops Stages** :
- - ![ML Ops Stages](https://i.imgur.com/3gQSVCm.png)
+ ![ML Ops Stages](https://i.imgur.com/3gQSVCm.png)
     - **Build**: At this stage, you convert a Jupyter notebook into Python scripts. We also have to serialise the model. Serialising the model means saving the parameters of the final model as a pkl or joblib file. We did something similar on heart disease classification in the previous module.
     - **Test**: At this stage, we perform different types of testing. Unit testing is applied to functions in the Python script. We also have to check data and model tests. We test if the data that we are receiving in the production environment has the same data type and schema as that of the training data. In model tests, we check if the metrics we are achieving are the same as before.
     - **Release**: At this stage, we version the code, model and data. We create different versions for different users. We also perform beta testing at this stage to decide which version works better for which users. For example, whenever facebook launches a new feature, it is not released to every user but to a selected few users at the beginning. After careful evaluation of the feature, it is launched for all the users.
