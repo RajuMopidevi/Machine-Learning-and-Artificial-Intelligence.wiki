@@ -497,7 +497,16 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    4. **MLOps as a practice**: You have learnt about MLOps as a practice rather than a set of tools. There are various practices of MLOps that are adopted by the industry. We have seen a few of the prominent practices of MLOps from the research paper.
 ## 2. ML System Design Process
 ### 1. Session Introduction
+ - After deploying an ML model, you must begin a continuous process of scoring it, monitoring it and performing other maintenance tasks related to it.
+ - The major reason for origination of MLOps as a practice was that ML systems incurred significantly high technical debts.
+ - One of the major changes businesses saw was the change in customer behaviour during the COVID-19 pandemic
+ - ![img](https://i.imgur.com/OqLMgsE.png)
+ - **ML model vs ML system**: Until now, you have developed your code in a Jupyter Notebook and have also tried to save the model parameters in joblib files. ML systems have many components other than ML model.
+  - **Design-thinking process**: You will learn about design-thinking process for a product life cycle. 
+  - **ML systems design process**: You will understand how to inculcate the product life cycle in the ML system process and get to know how different stakeholders get involved at different stages.
 ### 2. ML Model vs ML System
+ - A system is a whole unit that consists of parts, each of which can affect its behaviour or its properties
+ - ![Components of ML System](https://i.imgur.com/iO2jGCT.png)
 ### 3. Design-Thinking Process
 ### 4. ML Development and Operation Process
 ### 5. ML System Design Process
