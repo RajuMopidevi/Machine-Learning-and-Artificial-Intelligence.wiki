@@ -666,7 +666,8 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - **Data and model management**: This part talks about choosing the correct infrastructure to ensure the security of data and models.
 # 3. Designing Machine Learning Systems
 ## 1. Identifying Business Context
- - The ML system depends upon the the use case you are working with and thus varies along the business needs and infrastructure.
+### 1. Course Overview
+- The ML system depends upon the the use case you are working with and thus varies along the business needs and infrastructure.
  - Upon understanding the business objectives and requirements, you will translate them into a set of objectives that’ll act as a guide for model development and operationalisation
  - The primary learning objectives are: 
    - Identifying the business context
@@ -679,7 +680,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - **Automating and Orchestrating Pipelines with Airflow**: Here, you will learn Airflow and convert the raw code and functions into directed acyclic graphs (DAGs) that can be executed automatically based on a schedule or an event.
    - **Building Continually Learning Infrastructure**: Here, you will learn to build training pipelines and testing scenarios for functions and Airflow graphs. You will also build a dashboard to visualise everything.
    - **Data and Model Monitoring**: The main task here is to monitor the model's performance on the live/production data. For this, you will build Airflow graphs that automatically check for deviations in data to help you measure and estimate how the model performs in a live environment. Significant deviations would trigger the data and model training pipeline you built earlier, thus closing the MLOps loop
-### 1. Course Overview
+### 2. Module and Session Introduction
  - Background of the problem statement and its business context
  - Creating the product requirements document (PRD) covering the following:
    - Objectives
@@ -688,8 +689,9 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Creating a system design
    - Problem statement
    - System architecture for the project
-### 2. Module and Session Introduction
 ### 3. Understanding Business Objectives
+ - the formula for calculating churn
+ $$$Monthly Churn Rate = {Total churned users at the end of the month} over {Total number of users active in that month}$$$
 ### 4. Mapping Stakeholders Requirements
 ### 5. PRD Summary
 ### 6. Understanding and Evaluating Data
