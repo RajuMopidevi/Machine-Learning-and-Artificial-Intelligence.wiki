@@ -512,10 +512,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  ![img](https://i.imgur.com/vkkLojY.png)
  - The five steps in the process of design thinking are as follows:
    1. **Empathise** :
-     - Who are the users are ?
-     - Put the user at the centre and understand all the problems that they face
-     - The end users of the application may not be the users of your product
-     - This stage is all about asking the right questions and gaining the relevant insights to formulate the core objective.
+      - Who are the users ?
+      - Put the user at the centre and understand all the problems that they face
+      - The end users of the application may not be the users of your product
+      - This stage is all about asking the right questions and gaining the relevant insights to formulate the core objective.
    2. **Define** :
       - At this stage, all the problems are navigated for the user, and the problem that will generate the maximum return on investment is chosen. We establish criteria for ranking and evaluating solutions/designs on the basis of feasibility.
       - for ex: Telecom churn case the problems that sales and marketing team needs help answering are: 
@@ -538,7 +538,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - **Non-linear process** : In some cases, you might have to go back and change your prototype or change the idea in ideation stage or you can entirely start making the product from scratch and start from empathise stage. In this changing world, customers’ needs change so fast that it is always a non-linear process.
    - **Rapid prototyping and testing** :  customer needs change fast. Hence, you must have a process whereby you can create rapid prototypes and test them efficiently to get user feedback
    - **Baseline approach**: A baseline is the simplest solution that you want to put in production. But this does not mean that you can create any random model. Certain criteria must be adhered to. The performance of the baseline model should be better than the approach that is being followed in the present stage.
-   - **Solving the right problem** : Often, businesses end up solving the wrong problems, and doing this does not yield any results.
+   - **Solving the right problem** : Often, businesses end up solving the wrong problems, and doing this does not yield any results. You must be careful if you are solving the root cause of the problem or the surface-level problem.
+ - Many templates are available for the product design framework, but the main principles remain the same. While this template will initially be completed in sequential order, it will naturally involve non-linear engagement based on iterative feedback.
+ - We should follow this template for every major release of our products so the decision-making is transparent and documented.
+ - ![ML Canvas])https://i.imgur.com/LKjgiaN.png)
 ### 4. ML Development and Operation Process
 ### 5. ML System Design Process
 ### 6. Session Summary
