@@ -599,8 +599,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - **Training operationalization** focuses on automating training by converting Notebooks to scripts, following the best practices around modular coding and testing, among others
    - The inference process - Not everything written in the training notebook was used in building the solution
    - Figuring out the code and then converting Jupyter Notebooks to modularised Python scripts using recommended software engineering practices, such as code modularisation, code optimisation, exceptional handling and code documentation, helps in the easy deployment of scripts in production systems.
- - **Continuous training** : Continuous training pipeline consists of other pipelines, such as the continuous integration and continuous testing pipelines
+ - **Continuous training** : The continuous training pipeline helps in retraining the model as and when required. Continuous training pipeline consists of other pipelines, such as the continuous integration and continuous testing pipelines
    - The continuous integration pipeline helps integrate the code changes made to the data or the model pipelines due to issues detected at any other stage in the MLOps life cycle
+   - The continuous testing pipeline ensures that the data and model pipelines, after integration, pass the required tests.
+ - Some tools that help create these continuous training pipelines are shown in the image given below
+ ![Continuous Training tools](https://i.imgur.com/iEEverv.png)
 ### 4. Model Deployment
 ### 5. Prediction Serving
 ### 6. Continuous Monitoring
