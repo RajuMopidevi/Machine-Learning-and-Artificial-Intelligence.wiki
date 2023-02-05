@@ -543,6 +543,24 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - We should follow this template for every major release of our products so the decision-making is transparent and documented.
  - ![ML Canvas](https://i.imgur.com/LKjgiaN.png)
 ### 4. ML Development and Operation Process
+ - [ML Development Process](https://i.imgur.com/OXAzTtW.png)
+   - **Data acquisition**: “Garbage in, garbage out”
+     - In this phase, you collect data sets from different sources. It is one of the most important steps, as the data that you collect will determine how well your model works
+   - **Exploratory Data Analysis (EDA)** : 
+     - At this stage, you understand the different variables in your data, their distributions and interactions. This helps you in data cleaning as well as in feature engineering. 
+   - **Feature and model development** : 
+     - At this stage, you develop features from the raw data using proper pre-processing. After you have developed your features, you try out different models that are relevant to your use case.
+   - **Model training** :
+     - At this stage, you train your model by changing hyper parameters or the configurations.
+   - **Model validation** : 
+     - You test your final model on the data that you have kept aside for testing and validation and decide if the model that you have trained is good enough to be moved to production. 
+     - During this stage, data scientists are the ones working on the project.
+ - [ML Ops Stages](https://i.imgur.com/3gQSVCm.png)
+    - **Build**: At this stage, you convert a Jupyter notebook into Python scripts. We also have to serialise the model. Serialising the model means saving the parameters of the final model as a pkl or joblib file. We did something similar on heart disease classification in the previous module.
+    - **Test**: At this stage, we perform different types of testing. Unit testing is applied to functions in the Python script. We also have to check data and model tests. We test if the data that we are receiving in the production environment has the same data type and schema as that of the training data. In model tests, we check if the metrics we are achieving are the same as before.
+    - **Release**: At this stage, we version the code, model and data. We create different versions for different users. We also perform beta testing at this stage to decide which version works better for which users. For example, whenever facebook launches a new feature, it is not released to every user but to a selected few users at the beginning. After careful evaluation of the feature, it is launched for all the users.
+    - **Deploy**: At this stage, you deploy the model into a central server where all the users of that particular version can use it. This is similar to publishing a website. Initially, you work on your local system to make changes to the website to make it functional so users can use it. But then after you publish it by hosting it on a server, the website becomes available for everyone to access.
+    - **Monitor**: After you have deployed a model, you must monitor it for different issues such as data drift and model drift. At this stage, the ML operations team and ML engineers are involved.
 ### 5. ML System Design Process
 ### 6. Session Summary
 ## 3. Building Blocks of MLOps Stack
