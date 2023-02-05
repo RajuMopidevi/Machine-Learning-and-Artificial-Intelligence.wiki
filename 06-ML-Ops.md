@@ -442,7 +442,14 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
 # 2. Introduction to MLOps
 ## 1. MLOps as a Practice
 ### 1. Module Introduction
+ - MLOps is the deployment of an ML model and creating an API endpoint from it.
+ - Machine Learning Operations (MLOps) allows organizations to remove many of the obstacles they face in creating production-level ML solutions by providing a technical backbone for managing the ML life cycle
 ### 2. Session Introduction
+ - State of ML in production: We will understand what the current state of production is. 
+ - Origins of MLOps: We will see when and where the term ‘MLOps’ came into existence. We will majorly look into the hidden technical debts in machine 
+learning systems.
+ - MLOps vs DevOps: We will see how MLOps, which has its roots in DevOps, is significantly different from DevOps at the fundamental level.
+ - MLOps best practices: Once we have defined MLOps as a practice, we will look into the best practices that a company needs to follow to put ML models into production.
 ### 3. Current State of ML Model in Production
 ### 4. Origin of MLOps
 ### 5. Machine Learning Software vs Traditional Software
