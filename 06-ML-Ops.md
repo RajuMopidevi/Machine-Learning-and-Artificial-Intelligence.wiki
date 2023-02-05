@@ -564,6 +564,13 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
     - **Deploy**: At this stage, you deploy the model into a central server where all the users of that particular version can use it. This is similar to publishing a website. Initially, you work on your local system to make changes to the website to make it functional so users can use it. But then after you publish it by hosting it on a server, the website becomes available for everyone to access.
     - **Monitor**: After you have deployed a model, you must monitor it for different issues such as data drift and model drift. At this stage, the ML operations team and ML engineers are involved.
 ### 5. ML System Design Process
+ - ![ML System Design Process](https://i.imgur.com/CQfy7i7.png)
+
+ - the MLOps life cycle has the following features:
+    - Iterative process of improvement
+    - User-centric approach
+    - Robust and reproducible models/results
+    - Scalable and sustainable process
 ### 6. Session Summary
 ## 3. Building Blocks of MLOps Stack
 ### 1. Session Introduction
