@@ -692,6 +692,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 ### 3. Understanding Business Objectives
  - the formula for calculating churn
  $$Monthly Churn Rate = \frac{Total Churned Users At The End Of The Month}{Total Number Of Users Active In That Month}$$
+ - Tackling churn problem
+   - **Acquiring new customers**: The company would need to spend a lot of money to acquire new customers. This process takes around 10-15 months to recover the amount spent to acquire the customers, yet there is no guarantee that the new customers will remain in the system for the whole duration. Hence, this is a costly and risky solution.
+   - **Upselling existing customers**: The company could try to increase revenue by making the most of the time for which a customer is on the platform by selling value-added features or new types of packages to them. This is not a very effective way of increasing revenue as there are usually very few customers whom you can upsell, and you are doing nothing to retain the existing customers.
+   - **Analysing customer churn and making predictions**: The company could focus on retaining existing customers and taking preventive steps before these customers leave the system. Building an MLOps pipeline to predict whether a customer will churn or not and taking corrective action for the customers who are likely to churn will ensure recurring revenue in the long run.
+ - MLOps pipeline required because user behaviour is pretty dynamic, and thus, the patterns that will be generated will be dynamic. This is why you need to build an MLOps pipeline that will automate the processes of building models based on changes detected in users' behaviour and reduce the deployment lag.
 ### 4. Mapping Stakeholders Requirements
 ### 5. PRD Summary
 ### 6. Understanding and Evaluating Data
