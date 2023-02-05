@@ -637,7 +637,33 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    |---------------------------|
    |![Continuous monitoring tools](https://i.imgur.com/9z7eQSI.png)|
 ### 7. Data and Model Management
+ - Data and model management is essential for regulating ML artefacts and ensuring their integrity, traceability and compliance. 
+ - Data and modelling management can help make ML assets more shareable, reusable and discoverable. 
+ - Data and model management employs security management of different versions of data and models. 
+ - infrastructure of the ML system can be analysed using : 
+   - **Compute**: This indicates the computational power of an ML model. Some models, like deep learning models, require higher computational power to generate predictions, whereas some simple models require low compute power. So, the compute power is decided on the basis of the algorithm used in the MLOps system.
+    - **Storage**: To store different versions of the data and the model, the storage part of the infrastructure should be large. It should also ensure the security of the versions that are getting stored.
+    - **Cloud, On-Prem or Edge**: There are different ways to deploy an ML model. Most ML models are deployed on cloud systems, as the cloud can be accessed from anywhere. Some ML models are deployed on on-prem systems that are located in specific premises. Unlike cloud deployment, these can be accessed only within the premises of the system and not remotely. Other than these, ML models can run on edge devices, such as cell phones, smart watches, Raspberry Pi and Arduino, which are portable and lightweight but with restricted storage and compute power
+ - Some of the services shown below provide infrastructure for building an MLOps system.
+ - |Infra Services tools|
+   |--------------------|
+   |![Infra tools](https://i.imgur.com/FfLvQm4.png)|
+ - Kubeflow, which can be used in all the phases of the life cycle
+ - It is important to understand software engineering to make a career in ML engineering to be able to integrate ML solutions with existing software systems. 
+ - While writing code, it is important to document, review and refactor the code
+ - You should always ensure that you write clean code for others to understand the logic and the thought process behind writing the code.  -  
+ - This also helps in the collaboration of large codebases. 
+ - Try thinking holistically to come up with best solutions that help end users meet their goals. 
+ - Finally, try keeping the solution simple, as complex solutions can confuse business stakeholders.
 ### 8. Session Summary
+ - The different phases of the life cycle are as follows:
+   - **ML development**: This phase involves rapid experimentation to select a suitable model with the end goal of creating a baseline model.
+   - **Training operationalisation**: This involves converting useful code from a Jupyter Notebook to Python scripts for optimisation.
+   - **Continuous training**: This involves automating the training process so that it can be trained automatically whenever live data comes in.
+   - **Model deployment**: This phase involves the actual deployment of the model by creating an inference pipeline and through continuous integration and deployment of the same pipeline.
+   - **Prediction serving**: This phase usually involves creating APIs to deliver the model predictions to the end user.
+   - **Continuous monitoring**: In this phase, we constantly monitor the model’s performance to continuously integrate and deploy any changes required due to model/concept drift.
+   - **Data and model management**: This part talks about choosing the correct infrastructure to ensure the security of data and models.
 # 3. Designing Machine Learning Systems
 ## 1. Identifying Business Context
 ### 1. Course Overview
