@@ -445,13 +445,30 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
  - MLOps is the deployment of an ML model and creating an API endpoint from it.
  - Machine Learning Operations (MLOps) allows organizations to remove many of the obstacles they face in creating production-level ML solutions by providing a technical backbone for managing the ML life cycle
 ### 2. Session Introduction
- - State of ML in production: We will understand what the current state of production is. 
- - Origins of MLOps: We will see when and where the term ‘MLOps’ came into existence. We will majorly look into the hidden technical debts in machine 
+ - **State of ML in production**: We will understand what the current state of production is. 
+ - **Origins of MLOps**: We will see when and where the term ‘MLOps’ came into existence. We will majorly look into the hidden technical debts in machine 
 learning systems.
- - MLOps vs DevOps: We will see how MLOps, which has its roots in DevOps, is significantly different from DevOps at the fundamental level.
- - MLOps best practices: Once we have defined MLOps as a practice, we will look into the best practices that a company needs to follow to put ML models into production.
+ - **MLOps vs DevOps**: We will see how MLOps, which has its roots in DevOps, is significantly different from DevOps at the fundamental level.
+ - **MLOps best practices**: Once we have defined MLOps as a practice, we will look into the best practices that a company needs to follow to put ML models into production.
 ### 3. Current State of ML Model in Production
+ - There is so much advancement happening in this industry, but many companies are still struggling to get the models into production
+ - The longer the deployment of the model takes, the lesser becomes the value of the models. This is because the data, patterns and the industry change so rapidly that the model that you built some months back may not be the best model for the current time.
+ - Many companies who have successfully put models into production were not able to maintain them.
+ - The major issues with ML model failures are
+   1. Model bias 
+   2. Actual data being different from the historical data that we have trained our model on
+   3. No proper rollbacks
+   4. No stringent testing among others
+ - proper processes need to be in place before you move your AI model into production.
 ### 4. Origin of MLOps
+ - Google released a prominent paper called Hidden Technical Debt in Machine Learning Systems in NIPS 2015. Google applied the technical debt framework to machine learning systems and showed that they had designed a way to ensure technical debt
+ - MLOps has its origins in DevOps, with its primary goal of bridging the gap between development and operations. But when it comes to machine learning, we try to extend these DevOps principles to fit the requirements of machine learning system development
+ - Technical debt occurs when you take shortcuts in the design or development process to move fast.
+ - In software systems, technical debt can occur in scenarios where you wrote a code and put it into production without documentation or testing it
+ - Development team might want to get the best model into production and operations team wants to keep the uptime to maximum
+ - Developing and deploying machine learning systems is relatively fast and cheap, but maintaining them is costly
+ - additional technical debt in machine learning systems:
+   - Machine learning systems have a special capacity to incur technical debt than traditional software because machine learning models are intrinsically very dynamic; hence, you need to keep tracking them before they become stale.
 ### 5. Machine Learning Software vs Traditional Software
 ### 6. MLOps as a Practice
 ### 7. Session Summary
