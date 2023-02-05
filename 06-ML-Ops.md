@@ -586,10 +586,14 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - For industrial ML solutions, we have to do model development in a rapid manner. We have many steps to do exploratory data analysis, which can be done by one line of code by using [Pandas Profiling](https://pandas-profiling.ydata.ai/docs/master/index.html)
  - Similarly, model development and hyperparameter tuning can be automated using tools like [PyCaret ](https://pycaret.org/)and [Optuna](https://optuna.org/) that facilitate rapid experimentation
  - A few tools for performing rapid experimentation are shown in the image given below.
-   - ![Tools](https://i.imgur.com/Bi3wVec.png)
+ - |Experimentation tools|
+   |---------------------|
+   |![Tools](https://i.imgur.com/Bi3wVec.png)|
  - To aid the experiment tracking process, there are tools that help in tracking different experiments that you perform in your project.
  - You can log the metrics and compare and choose the best model for deployment. Tools used in experiment tracking are shown in the image provided below.
-   - ![Experiment Tracking tools]https://i.imgur.com/YBsJUt4.png[/img]
+ - |Experiment Tracking tools|
+   |-------------------------|
+   |![Experiment Tracking tools](https://i.imgur.com/YBsJUt4.png)|
    - [neptune.ai](https://neptune.ai/home?utm_source=googleads&utm_medium=googleads&utm_campaign=brand_ads&gclid=CjwKCAjwlqOXBhBqEiwA-hhitCaa_fH8CEaggj9zzVrdTAAmVo0gSTxPowesY_zba2POiRUT0YUiFxoC62MQAvD_BwE): Neptune helps you automate and standardize things when your team grows or modelling gets to scale. It lets you log, organize, visualize, register, and share all your models and experiments in a single place.
    - [MLflow](https://mlflow.org/): It is an open-source platform to manage the ML lifecycle, including experimentation, reproducibility, deployment, and a central model registry
    - [Valohai](https://valohai.com/): Valohai is an MLOps platform that automates everything from data extraction to model deployment.
@@ -603,18 +607,24 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - The continuous integration pipeline helps integrate the code changes made to the data or the model pipelines due to issues detected at any other stage in the MLOps life cycle
    - The continuous testing pipeline ensures that the data and model pipelines, after integration, pass the required tests.
  - Some tools that help create these continuous training pipelines are shown in the image given below
- ![Continuous Training tools](https://i.imgur.com/iEEverv.png)
+ - |Continuous Training tools|
+   |-------------------------|
+   | ![Continuous Training tools](https://i.imgur.com/iEEverv.png)|
 ### 4. Model Deployment
  - model deployment is nothing but the creation of an inference pipeline and then the continuous integration and deployment (CI/CD) of the same
  - There are specific CI/CD tools for this task, which are shown in the image given below
- ![CI/CD tools](https://i.imgur.com/xIeplWo.png)
- - Deployment Tools
- ![Deployment tools](https://i.imgur.com/hVuuuCG.png)
+ - |CI/CD tools|
+   |-----------|
+   |![CI/CD tools](https://i.imgur.com/xIeplWo.png)|
+ - |Deployment tools|
+   |----------------|
+   |![Deployment tools](https://i.imgur.com/hVuuuCG.png)|
 ### 5. Prediction Serving
  - Prediction serving is the process of providing model predictions to end users. This may vary depending upon who your end user is.
  - One of the most common methods for prediction serving is the creation of  [APIs](https://aws.amazon.com/what-is/api/#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.). API helps in the creation of an endpoint through which you connect the model to the application. The results that the model generates can be relayed through the API to the application.
- - API tools
- ![API Tools](https://i.imgur.com/ZWMJzeY.png)
+ - |API Tools|
+   |---------|
+   |![API Tools](https://i.imgur.com/ZWMJzeY.png)|
  - There are multiple ways to serve model results in an MLOps system, depending on the end user. 
    - Real time prediction : In the case of song recommendation systems, the recommendations have to be generated in near real-time, and hence, prediction serving is done in real-time
    - Batch process : In the customer churn example, the end users are internal teams who plan to target churn predicted customers with some offers. Thus, prediction serving here is a batch process and can be done through an API, a JSON file or a CSV file, depending on what works best for the end user.
@@ -623,7 +633,9 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - In the continuous monitoring phase, we monitor the system's performance, the model's performance and certain elements specific to the ML solutions, like [data drift, concept drift](https://towardsdatascience.com/the-what-why-and-how-of-model-drift-38c2af0e97ee) and model bias
  - In a software system, we monitor the complete system to check for delays in responses, errors and exceptions. But in ML solutions, the focus is more on the data and the performance of the model.
  - Given below are some tools used in the industry for continuous monitoring.
- ![Continuous monitoring tools](https://i.imgur.com/9z7eQSI.png)
+ - |Continuous Monitoring tools|
+   |---------------------------|
+   |![Continuous monitoring tools](https://i.imgur.com/9z7eQSI.png)|
 ### 7. Data and Model Management
 ### 8. Session Summary
 # 3. Designing Machine Learning Systems
