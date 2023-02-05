@@ -508,6 +508,37 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - A system is a whole unit that consists of parts, each of which can affect its behaviour or its properties
  - ![Components of ML System](https://i.imgur.com/iO2jGCT.png)
 ### 3. Design-Thinking Process
+ - Design thinking is a process that involves solving problems creatively. A design mindset can be applied to any life situation, and it aids in making decisions by helping one consider the bigger picture
+ ![img](https://i.imgur.com/vkkLojY.png)
+ - The five steps in the process of design thinking are as follows:
+   1. **Empathise** :
+     - Who are the users are ?
+     - Put the user at the centre and understand all the problems that they face
+     - The end users of the application may not be the users of your product
+     - This stage is all about asking the right questions and gaining the relevant insights to formulate the core objective.
+   2. **Define** :
+      - At this stage, all the problems are navigated for the user, and the problem that will generate the maximum return on investment is chosen. We establish criteria for ranking and evaluating solutions/designs on the basis of feasibility.
+      - for ex: Telecom churn case the problems that sales and marketing team needs help answering are: 
+         - Can you tell us which customers are likely to leave us within the next X months? 
+         - Can you provide any insights into why they are not continuing their subscription?
+         - Can you create an automated mailing systems to the customers who are churning?
+      - After careful consideration of feasibility, your team has decided that you will create an ML model for customers who will churn in the next 1 month and create an explainable model which will give insights into why customers are churning
+      - decision was taken by taking into account the feasibility of each solution and the resources available to us.
+   3. **Ideate** : 
+      - Ideation is about navigating the potential solution space for these problem statements. This is the brainstorming phase, where the team members who are involved in developing the product come together to ideate possible solutions.
+   4. **Prototype** : 
+      - At this stage, we build a set of potential solutions that we aim to test in the ‘real’ world. An ideal experiment or prototype will help you assess viability, usability, feasibility and value with the least amount of labour.
+      - Your prototype does not have to be the best product at one go. Rather, it should have the potential to measure the metrics. It should have the ability to adapt to changes. 
+   5. **Test** : 
+      - The final stage is all about exposing your prototype to the environment it is intended to operate within. 
+      - Based on the results of these tests, we measure and estimate the viability, usability, feasibility and value of the potential solutions/designs
+ - the end user is also a part of the design thinking process
+ - The design-thinking process has the following characteristics: 
+   - **User-centric approach** : The user is kept at the centre of the product design process.
+   - **Non-linear process** : In some cases, you might have to go back and change your prototype or change the idea in ideation stage or you can entirely start making the product from scratch and start from empathise stage. In this changing world, customers’ needs change so fast that it is always a non-linear process.
+   - **Rapid prototyping and testing** :  customer needs change fast. Hence, you must have a process whereby you can create rapid prototypes and test them efficiently to get user feedback
+   - **Baseline approach**: A baseline is the simplest solution that you want to put in production. But this does not mean that you can create any random model. Certain criteria must be adhered to. The performance of the baseline model should be better than the approach that is being followed in the present stage.
+   - **Solving the right problem** : Often, businesses end up solving the wrong problems, and doing this does not yield any results.
 ### 4. ML Development and Operation Process
 ### 5. ML System Design Process
 ### 6. Session Summary
