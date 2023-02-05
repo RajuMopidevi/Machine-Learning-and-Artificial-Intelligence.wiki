@@ -474,7 +474,11 @@ learning systems.
  - |DevOps|MLOps|
    |------|-----|
    |![img](https://i.imgur.com/RmKt20x.png)|![img](https://i.imgur.com/iiqHN96.png)|
+ - The differences between traditional and machine learning softwares
  - ![img](https://i.imgur.com/KO1R22z.png)
+   1. Traditional softwares are deterministic, as logic is provided to them, whereas in machine learning softwares are very probabilistic, as we derive logic as an output.
+   2. In traditional software, there are only code-level tests, whereas in machine learning software, we have to test the code for data processing and models as well.
+   3. In traditional softwares, monitoring helps track the availability and performance of the compute resources, but in machine learning softwares, we also have to monitor the data patterns and model results. Take the example of Meta labelling images of black men as primates. Although this service was running and labelling these images, the actual model was completely flawed.
 ### 6. MLOps as a Practice
 ### 7. Session Summary
 ## 2. ML System Design Process
