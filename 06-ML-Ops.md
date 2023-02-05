@@ -579,7 +579,20 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  
 ## 3. Building Blocks of MLOps Stack
 ### 1. Session Introduction
+ - Without MLOps practices, taking any ML model from ideation to the deployment phase is extremely time-consuming. But with MLOps practices, this time can be reduced.
+ - To build a scalable, robust and reproducible ML system, it is essential to follow MLOps principles
 ### 2. ML Development
+ - ![Data and Model Management](https://i.imgur.com/X7ZwWQO.png)
+ - For industrial ML solutions, we have to do model development in a rapid manner. We have many steps to do exploratory data analysis, which can be done by one line of code by using [Pandas Profiling](https://pandas-profiling.ydata.ai/docs/master/index.html)
+ - Similarly, model development and hyperparameter tuning can be automated using tools like [PyCaret ](https://pycaret.org/)and [Optuna](https://optuna.org/) that facilitate rapid experimentation
+ - A few tools for performing rapid experimentation are shown in the image given below.
+ - ![Tools](https://i.imgur.com/Bi3wVec.png)
+ - To aid the experiment tracking process, there are tools that help in tracking different experiments that you perform in your project.
+[neptune.ai](https://neptune.ai/home?utm_source=googleads&utm_medium=googleads&utm_campaign=brand_ads&gclid=CjwKCAjwlqOXBhBqEiwA-hhitCaa_fH8CEaggj9zzVrdTAAmVo0gSTxPowesY_zba2POiRUT0YUiFxoC62MQAvD_BwE): Neptune helps you automate and standardize things when your team grows or modelling gets to scale. It lets you log, organize, visualize, register, and share all your models and experiments in a single place.
+[MLflow](https://mlflow.org/): It is an open-source platform to manage the ML lifecycle, including experimentation, reproducibility, deployment, and a central model registry
+[Valohai](https://valohai.com/): Valohai is an MLOps platform that automates everything from data extraction to model deployment.
+[Weights & Biases](https://wandb.ai/site): It is an MLOps platform to build better models faster with experiment tracking, dataset versioning, and model management
+[ClearML](https://clear.ml/): ​​Easily Develop, Orchestrate, and Automate ML Workflows at Scale
 ### 3. Training Operationalization & Continuous Training
 ### 4. Model Deployment
 ### 5. Prediction Serving
