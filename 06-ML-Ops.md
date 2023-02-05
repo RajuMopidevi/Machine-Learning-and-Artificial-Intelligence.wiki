@@ -605,8 +605,25 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Some tools that help create these continuous training pipelines are shown in the image given below
  ![Continuous Training tools](https://i.imgur.com/iEEverv.png)
 ### 4. Model Deployment
+ - model deployment is nothing but the creation of an inference pipeline and then the continuous integration and deployment (CI/CD) of the same
+ - There are specific CI/CD tools for this task, which are shown in the image given below
+ ![CI/CD tools](https://i.imgur.com/xIeplWo.png)
+ - Deployment Tools
+ ![Deployment tools](https://i.imgur.com/hVuuuCG.png)
 ### 5. Prediction Serving
+ - Prediction serving is the process of providing model predictions to end users. This may vary depending upon who your end user is.
+ - One of the most common methods for prediction serving is the creation of  [APIs](https://aws.amazon.com/what-is/api/#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.). API helps in the creation of an endpoint through which you connect the model to the application. The results that the model generates can be relayed through the API to the application.
+ - API tools
+ ![API Tools](https://i.imgur.com/ZWMJzeY.png)
+ - There are multiple ways to serve model results in an MLOps system, depending on the end user. 
+   - Real time prediction : In the case of song recommendation systems, the recommendations have to be generated in near real-time, and hence, prediction serving is done in real-time
+   - Batch process : In the customer churn example, the end users are internal teams who plan to target churn predicted customers with some offers. Thus, prediction serving here is a batch process and can be done through an API, a JSON file or a CSV file, depending on what works best for the end user.
 ### 6. Continuous Monitoring
+ - After successful delivery, the model needs to be monitored to detect anomalies, if any, and keep a check on the model's performance
+ - In the continuous monitoring phase, we monitor the system's performance, the model's performance and certain elements specific to the ML solutions, like [data drift, concept drift](https://towardsdatascience.com/the-what-why-and-how-of-model-drift-38c2af0e97ee) and model bias
+ - In a software system, we monitor the complete system to check for delays in responses, errors and exceptions. But in ML solutions, the focus is more on the data and the performance of the model.
+ - Given below are some tools used in the industry for continuous monitoring.
+ ![Continuous monitoring tools](https://i.imgur.com/9z7eQSI.png)
 ### 7. Data and Model Management
 ### 8. Session Summary
 # 3. Designing Machine Learning Systems
