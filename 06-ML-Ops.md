@@ -439,8 +439,57 @@ dump(tuned_adaBoost, "aditya_model1_adaboost.joblib")
  - The final Python script: **main.py**, which determines the start of any code/ task execution
 ### 11. Handling Exceptions and Logging Error
  - logging in production-level systems helped us track our system, thus helping in identifying points of failure and bugs
-# 2. Cloud Essentials: Intro to AWS
-# 3. MLOps : Introduction
+# 2. Introduction to MLOps
+## 1. MLOps as a Practice
+### 1. Module Introduction
+### 2. Session Introduction
+### 3. Current State of ML Model in Production
+### 4. Origin of MLOps
+### 5. Machine Learning Software vs Traditional Software
+### 6. MLOps as a Practice
+### 7. Session Summary
+## 2. ML System Design Process
+### 1. Session Introduction
+### 2. ML Model vs ML System
+### 3. Design-Thinking Process
+### 4. ML Development and Operation Process
+### 5. ML System Design Process
+### 6. Session Summary
+## 3. Building Blocks of MLOps Stack
+### 1. Session Introduction
+### 2. ML Development
+### 3. Training Operationalization & Continuous Training
+### 4. Model Deployment
+### 5. Prediction Serving
+### 6. Continuous Monitoring
+### 7. Data and Model Management
+### 8. Session Summary
+# 3. Designing Machine Learning Systems
+## 1. Identifying Business Context
+### 1. Course Overview
+### 2. Module and Session Introduction
+### 3. Understanding Business Objectives
+### 4. Mapping Stakeholders Requirements
+### 5. PRD Summary
+### 6. Understanding and Evaluating Data
+### 7. Development and Production Environment
+### 8. Automated Data and Training Pipelines
+### 9. Data and Concept Drifts
+### 10. System Design Summary
+## 2. Experimenting with Data and models using MLflow-I
+### 1. Session Introduction
+### 2. Understanding the Directory Structure
+### 3. Exploring Datasets
+### 4. Compressing Data and Performing EDA
+### 5. EDA Using Pandas Profiling
+### 6. Feature Engineering
+### 7. Session Summary
+## 3. Experimenting with Data and models using MLflow-II
+### 1. Session Overview
+### 2. Loading Data Sets and setting up the MLflow Server
+### 3. PyCaret - Introduction and Setup
+### 4. PyCaret - Model Creation and Interpretation
+### 5. Session Summary
 # 4. MLOps : Data Life Cycle
 # 5. MLOps : Model Life Cycle
 # 6. MLOps : Deployment
