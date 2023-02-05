@@ -480,7 +480,21 @@ learning systems.
    2. In traditional software, there are only code-level tests, whereas in machine learning software, we have to test the code for data processing and models as well.
    3. In traditional softwares, monitoring helps track the availability and performance of the compute resources, but in machine learning softwares, we also have to monitor the data patterns and model results. Take the example of Meta labelling images of black men as primates. Although this service was running and labelling these images, the actual model was completely flawed.
 ### 6. MLOps as a Practice
+ - One of the major principles of MLOps is the reduction of complexity and deletion of unused features
+ - Every feature or data source that is available need not to be taken into consideration while building the model for inference. There can be cases where a data source fails or provides error in data. This will cause the entire system to go down. Hence, it is suggested to keep the dataset as simple as possible
+ - Explicitly deprioritise machine learning gains and aim for a neutral first launch. This first launch or first release might even be the baseline model. A baseline model is key because it is a reference point for further iterations of the product
+ - Best practices of MLOps
+   1. **Automating as much as possible**: There can be different types of automation, such as automated testing, automated training, automated pipelines, etc.
+   2. **Testing**: Testing is necessary for data, models and code used for integrating all the elements.
+Adopting monitoring and alerting: Monitoring is very important in the machine learning context because of the silent failures that happened in the case of Twitterbot and Zillow. 
+   3. **Explainability over performance**: Being able to explain why you are making a certain prediction is often more valuable to the business than the prediction itself. So, in many contexts, try to stick to explainable modelling approaches. 
+   4. **Doing risk assessments**: Before pushing your machine learning models into production, make sure that you spend some time doing risk assessments so that your model is robust and does not fail in production.  Ensure you have a plan of action because you might end up in a scenario that will deeply hurt your brand or even cause the failure of your startup. 
+   5. **Automated rollbacks**: Automated rollbacks are necessary in case of any disaster.
 ### 7. Session Summary
+   1. **State of Machine Learning in Production**: According to different business reports we looked at, you understood that the state of machine learning in production is not very promising today. MLOps as a practice is an evolving field that is trying to tackle the issues faced when putting a model into production.
+   2. **Origins of MLOps**: ‘MLOps’ as a term came into existence in the year 2015 when the paper Hidden Technical Debt in Machine Learning Systems was published by Google.
+   3. **MLOps vs DevOps**: MLOps has its roots in DevOps and is deeply inspired by it, but it is a little different from DevOps, as it is probabilistic in nature. It also has complexities of the model and the data phases in addition to all the complexities of traditional software.
+   4. **MLOps as a practice**: You have learnt about MLOps as a practice rather than a set of tools. There are various practices of MLOps that are adopted by the industry. We have seen a few of the prominent practices of MLOps from the research paper.
 ## 2. ML System Design Process
 ### 1. Session Introduction
 ### 2. ML Model vs ML System
