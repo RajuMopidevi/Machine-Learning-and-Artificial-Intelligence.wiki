@@ -699,11 +699,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - MLOps pipeline required because user behaviour is pretty dynamic, and thus, the patterns that will be generated will be dynamic. This is why you need to build an MLOps pipeline that will automate the processes of building models based on changes detected in users' behaviour and reduce the deployment lag.
 ### 4. Mapping Stakeholders Requirements
  - The various requirements collected from the business and marketing team are summarised in the following table
- |Business Team|Marketing Team|
- |-------------|--------------|
- |The output is an ML model that can predict customer churn. Also, the results of the model should be interpretable and provide insight about the reasons for exit. |A weekly report should be sent via email containing all the details of the users who are about to churn.|
- |The model should reduce churn by 7% and adapt to users' new dynamic behaviour.|The prediction report should be sent one month before the actual churn, so that corrective action can be taken in time.|
- |The entire system needs to be completely automated, and the overall time frame is 6 months to execute.|The model should also help in selecting the optimum discounts that can be given to the users who are about to churn.|
+  |Business Team    |Marketing Team      |
+  |-----------------|--------------------|
+  |The output is an ML model that can predict customer churn. Also, the results of the model should be interpretable and provide insight about the reasons for exit. |A weekly report should be sent via email containing all the details of the users who are about to churn.|
+  |The model should reduce churn by 7% and adapt to users' new dynamic behaviour.|The prediction report should be sent one month before the actual churn, so that corrective action can be taken in time.|
+  |The entire system needs to be completely automated, and the overall time frame is 6 months to execute.|The model should also help in selecting the optimum discounts that can be given to the users who are about to churn.|
  - Requirements Categorization
    - **Must have**: These are crucial to deliver.
    - **Good to have**: These are not essential, but the product will have better features if they are delivered.
