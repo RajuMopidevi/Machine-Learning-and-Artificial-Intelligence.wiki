@@ -712,8 +712,8 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    |----------|-------------|--------------|
    |The output is a machine learning model that can predict customer churn. | The model results should be interpretable for analysing the reasons for customers' exit.|The model should be capable of reducing churn by 7%. |
    |The model should be capable of reducing the churn by 2-3%. |A weekly report should be sent via email containing the details of users who are about to churn. | An entirely automated (no manual intervention) system should be developed in 6 months.|
-   |The model should be able to adapt to the new dynamic behaviour of the user. | | The model should also help select the optimum discounts that can be sent to a user who is about to churn.|
-   |The prediction report should be sent one month prior to the actual churn to enable corrective action to be taken. | | |
+   |The model should be able to adapt to the new dynamic behaviour of the user. |  | The model should also help select the optimum discounts that can be sent to a user who is about to churn.|
+   |The prediction report should be sent one month prior to the actual churn to enable corrective action to be taken. |  |  |
 ### 5. PRD Summary
 ### 6. Understanding and Evaluating Data
 ### 7. Development and Production Environment
