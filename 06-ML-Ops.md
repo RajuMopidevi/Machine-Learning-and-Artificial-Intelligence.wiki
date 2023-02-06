@@ -714,6 +714,20 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    |The model should be capable of reducing the churn by 2-3%. |A weekly report should be sent via email containing the details of users who are about to churn. | An entirely automated (no manual intervention) system should be developed in 6 months.|
    |The model should be able to adapt to the new dynamic behaviour of the user. |  | The model should also help select the optimum discounts that can be sent to a user who is about to churn.|
    |The prediction report should be sent one month prior to the actual churn to enable corrective action to be taken. |  |  |
+ - Divide the customers into categories
+   - Calculate the probability of a user getting churned in the next 30 days using an ML model.
+   - All the probable churned users should be assigned an action category (bucket) A, B or C based on their probability.
+     - 'A' is the bucket with a very high probability of churning and 'C' has the lowest probability of churning.
+     - The marketing team can then use this bucket to assign the discount to the respective customer.
+       - A (users who will churn anyway): To retain them, the company might need to call them and understand their pain points and try to address them.
+       - B (users who are on the fence): To retain them, the company can provide discounts on their subscriptions.
+       - C (users who will be retained anyway): The company does not need to focus much on them as they will not churn. However, the marketing team can send personalized emails to show them appreciation. 
+  ![User's propensity to churn](https://i.imgur.com/hx2R4RJ.png)
+ - Checklist
+   - Understanding the policies around sharing and sourcing data: They would need to check that it is technically feasible to access the data and that the team has all the required access from stakeholders. 
+   - Checking if, historically, labels are present in data: If not, then the building of that mapping should be adjusted in the timeline. 
+   - Getting a data quality evaluation from the data stakeholders: The team needs to be aware of the correctness of the data since everything will be built around those inputs. 
+   - Evaluating thoroughly that the problem being solved is an ML problem and can be solved by building a model.
 ### 5. PRD Summary
 ### 6. Understanding and Evaluating Data
 ### 7. Development and Production Environment
