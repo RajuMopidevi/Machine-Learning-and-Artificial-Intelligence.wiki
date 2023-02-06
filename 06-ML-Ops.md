@@ -729,7 +729,20 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - Getting a data quality evaluation from the data stakeholders: The team needs to be aware of the correctness of the data since everything will be built around those inputs. 
    - Evaluating thoroughly that the problem being solved is an ML problem and can be solved by building a model.
 ### 5. PRD Summary
+ - the entire process of creating the PRD:
+   - Identified the problem that the company is facing and how it is affecting their business and growth.
+   - Proposed multiple solutions to the problem and concluded that building an ML model will help predict whether a customer will churn or not. You also looked at the steps required to retain customers.
+   - Gathered requirements from different stakeholders, checked the feasibility of these requirements and defined the scope of the project.
+   - Defined the success metrics for the project.
 ### 6. Understanding and Evaluating Data
+ - The first task is to access and evaluate the data. The data comes from several sources and contains information about each user's subscription and streaming activities.
+ - Create the final data, by merging the data sources using the primary key. The resulting data will be stored in a feature repository containing all the necessary user behavior features for model training.
+ - The features created/engineered from the data are the ‘fuel’ for a model. While creating an ML system, it is essential to have a feature store/repository that can act as an interface between the models and the data. 
+ - The feature store is a central repository where you can either create or update groups of features developed from multiple data sources. Using the feature store, you can quickly train models or just retrieve the features whenever the model needs to make predictions.
+ - A feature store helps you in
+   - Providing consistent features for model training and prediction: the features, once saved in the feature store, can be used in model prediction/inference. This helps in avoiding the repetition of the same steps while performing model prediction. 
+   - Sharing and Reusing of features across teams: Feature store enables re-use and discoverability on ML use cases across organizations. Data scientists can save/register the final features in the feature store, which can be easily accessed by different teams for any other purpose.
+   - Isolation between data and model: ML workflow consists of complicated systems and components. Feature stores act as a bridge between different ML pipeline and data engineering pipeline and thus yields efficiency and avoid any complexities.
 ### 7. Development and Production Environment
 ### 8. Automated Data and Training Pipelines
 ### 9. Data and Concept Drifts
