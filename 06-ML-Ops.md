@@ -723,7 +723,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
        - B (users who are on the fence): To retain them, the company can provide discounts on their subscriptions.
        - C (users who will be retained anyway): The company does not need to focus much on them as they will not churn. However, the marketing team can send personalized emails to show them appreciation. 
   ![User's propensity to churn](https://i.imgur.com/hx2R4RJ.png)
- - Checklist
+ - **Checklist **: [comprehensive machine learning checklist](https://microsoft.github.io/code-with-engineering-playbook/machine-learning/ml-feasibility-study/) while performing the feasibility study
    - Understanding the policies around sharing and sourcing data: They would need to check that it is technically feasible to access the data and that the team has all the required access from stakeholders. 
    - Checking if, historically, labels are present in data: If not, then the building of that mapping should be adjusted in the timeline. 
    - Getting a data quality evaluation from the data stakeholders: The team needs to be aware of the correctness of the data since everything will be built around those inputs. 
