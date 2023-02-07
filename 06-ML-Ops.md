@@ -744,6 +744,16 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - Sharing and Reusing of features across teams: Feature store enables re-use and discoverability on ML use cases across organizations. Data scientists can save/register the final features in the feature store, which can be easily accessed by different teams for any other purpose.
    - Isolation between data and model: ML workflow consists of complicated systems and components. Feature stores act as a bridge between different ML pipeline and data engineering pipeline and thus yields efficiency and avoid any complexities.
 ### 7. Development and Production Environment
+ - The ML system is designed considering all the components, tools, methods and procedures to help deliver the overall requirements drafted earlier in the PRD
+ - The system architecture is divided into two environments:
+   - **Development environment**: This environment is structured to help you understand which model will perform the best for the given problem statement and data. This is an environment where you can perform rapid experimentation around data and models. 
+   - **Production environment**: This environment is where you operationalise the best model identified from the development environment/stage.
+  ![Development flow](https://i.imgur.com/2xD9zuW.png)
+  ![Workflow of production stage environment](https://i.imgur.com/nWYXJHg.png)
+  ![Data and Training pipeline](https://i.imgur.com/5FWXWpT.png)
+  ![Workflow for the testing component](https://i.imgur.com/lR8eLr1.png)
+  ![Inference](https://i.imgur.com/5PH5CNi.png)
+  ![Data and Model Monitoring](https://i.imgur.com/zajGsLX.png)
 ### 8. Automated Data and Training Pipelines
 ### 9. Data and Concept Drifts
 ### 10. System Design Summary
