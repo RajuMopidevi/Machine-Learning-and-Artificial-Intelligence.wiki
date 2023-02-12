@@ -771,6 +771,39 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 ### 3. PyCaret - Introduction and Setup
 ### 4. PyCaret - Model Creation and Interpretation
 ### 5. Session Summary
-# 4. MLOps : Data Life Cycle
-# 5. MLOps : Model Life Cycle
-# 6. MLOps : Deployment
+# 4. Experimenting with Data and Model using MLflow
+## 1. Experimenting Data and Models with MLflow - III
+### 1. Module Overview
+### 2. Session Overview
+### 3. Processing Members Data
+### 4. Featuring Transactions Data
+### 5. Featuring User_logs Data
+### 6. Session Summary
+## 2. Experimenting Data and Models with MLflow - IV
+### 1. Session Overview
+### 2. Loading Datasets and Comparing Different Models
+### 3. Registering and Creating Models
+### 4. Tuning Models in PyCaret
+### 5. Session Summary
+# 5. Automating Machine Learning Workflows
+## 1. Introduction to automation using Airflow
+### 1. Module Overview
+### 2. Session Mindmap
+### 3. Introduction to Automation
+### 4. Introduction to Apache Airflow
+### 5. Directed Acyclic Graphs
+### 6. Tasks and Relations
+### 7. Organising Code 
+### 8. Modifying Inference Code
+### 9. Defining the Pipeline
+### 10. Defining Tasks and Relation 
+### 11. Code debugging and Sanity Checks
+### 12. Navigating Airflow's UI
+### 13. Airflow's Architecture and Usescases
+### 14. Session Summary
+## 2. Automating Data Pipeline With Airflow
+### 1. Session Overview
+### 2. Initialising Airflow Server 
+### 3. Understanding Data Pipeline - I
+### 4. Understanding Data Pipeline - II
+### 5. Executing the Data Pipeline and Checking Logs 
