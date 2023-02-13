@@ -823,7 +823,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - 3_Feature_engineering.ipynb: In this notebook, you will explore and add more features to improve model performance.
    - 4_Model_after_feature_engg.ipynb: Once you add more features, you will again perform model building to improve the metrics of the model. Additionally, you will also perform hyperparameter tuning.
 ### 2. Understanding the Directory Structure
- ![Directory Structure]https://i.imgur.com/S29w8Ma.png[/img]
+ ![Directory Structure](https://i.imgur.com/S29w8Ma.png)
  - **data**: This folder can be subdivided into four sub-folders.
    - interim: This folder will be used to store the intermediate data on which you will apply the transformations. However, this data will not be the final data.
    - processed: This folder will be used to store the processed form of the intermediate data. The data present here will be the final data that will be used for modelling.
