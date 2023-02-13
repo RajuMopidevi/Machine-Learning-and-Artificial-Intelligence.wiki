@@ -846,6 +846,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 # 4. Experimenting with Data and Model using MLflow
 ## 1. Experimenting Data and Models with MLflow - III
 ### 1. Module Overview
+ ![Metrics Value sheet](https://i.imgur.com/Or2oK9Q.png)
 ### 2. Session Overview
 ### 3. Processing Members Data
 ### 4. Featuring Transactions Data
