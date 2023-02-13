@@ -810,6 +810,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Concept drift occurs when the relationship between the input and target variables changes over time. 
  - ![Examples of concept Drift](https://i.imgur.com/pQQU927.png)
 ### 10. System Design Summary
+ - Create a development environment for performing rapid data and model experimentation. This will help you in identifying which model performs the best for the given data.
+ - Once you have finalised the model, you need to automate the entire process by converting the codes in the notebook to a production-level script. The entire automation process can be done by building DAGs through Airflow.
+ - To bring in the characteristics of ‘Continuous Integration & Deployment (CI/CD)', you need to add different protocols for testing the different components of data and training pipelines and it working as a whole. 
+ - Finally, you need to build a  continuous monitoring system for active health checks and tracking any model staleness.
 ## 2. Experimenting with Data and models using MLflow-I
 ### 1. Session Introduction
 ### 2. Understanding the Directory Structure
