@@ -802,7 +802,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - The next action can be taken based on the deviation detected. This is configured in the component called ‘trigger’. 
    - 1-2% deviation: No action is needed as the deviation is not significant.
    - 5-8% deviation: The data and model training pipelines are triggered for retraining the model with the new data.
-   - >10% deviation: This can occur when the user behaviour changes drastically. In such scenarios, you must go back to the development environment to perform data and model experimentation.
+   - 10% + deviation: This can occur when the user behaviour changes drastically. In such scenarios, you must go back to the development environment to perform data and model experimentation.
 ### 9. Data and Concept Drifts
 ### 10. System Design Summary
 ## 2. Experimenting with Data and models using MLflow-I
