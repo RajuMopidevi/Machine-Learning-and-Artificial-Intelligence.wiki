@@ -804,6 +804,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - 5-8% deviation: The data and model training pipelines are triggered for retraining the model with the new data.
    - 10% + deviation: This can occur when the user behaviour changes drastically. In such scenarios, you must go back to the development environment to perform data and model experimentation.
 ### 9. Data and Concept Drifts
+ - No model can live forever. Over time, it will lose its predictive power. Very rarely, a deployed model can serve continuously without any degradation in its performance. It has to be replaced with a new model trained on new data. 
+ ![Model Graph basis the retraining time](https://i.imgur.com/oIMHrcr.png)
+ - Data drift is a type of drift that occurs when the properties of the independent variable(s) change(s) through time. Because of this, the previously trained model is no longer relevant on the new data and hence, will perform poorly.
+ - Concept drift occurs when the relationship between the input and target variables changes over time. 
+ - ![Examples of concept Drift](https://i.imgur.com/pQQU927.png)
 ### 10. System Design Summary
 ## 2. Experimenting with Data and models using MLflow-I
 ### 1. Session Introduction
