@@ -816,6 +816,12 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Finally, you need to build a  continuous monitoring system for active health checks and tracking any model staleness.
 ## 2. Experimenting with Data and models using MLflow-I
 ### 1. Session Introduction
+ - **beatit.ai** is one of the music streaming startup in South Asia. They offer their services to millions of people, supported by advertising and paid subscriptions. It uses free or discounted trials to entice a customer who arrives on their platform. However, with the arrival of some new competitors and other macroeconomic factors, the company’s churn rate is rising high. 
+ - The task at hand is to predict the propensity of customer churn for the company. In the project, we would like to build a model which can predict in advance the customers who are at risk of not renewing the beatit.ai music streaming service after their membership expiration date, based on available data around the user's past activity and interaction logs with the service.
+   - 1_Data_preparation.ipynb: In this notebook, you will perform some basic preprocessing for creating a baseline model.
+   - 2_ModelBaseline.ipynb: In this notebook, you will be scoping the possibility of creating a baseline model with the available features.
+   - 3_Feature_engineering.ipynb: In this notebook, you will explore and add more features to improve model performance.
+   - 4_Model_after_feature_engg.ipynb: Once you add more features, you will again perform model building to improve the metrics of the model. Additionally, you will also perform hyperparameter tuning.
 ### 2. Understanding the Directory Structure
 ### 3. Exploring Datasets
 ### 4. Compressing Data and Performing EDA
