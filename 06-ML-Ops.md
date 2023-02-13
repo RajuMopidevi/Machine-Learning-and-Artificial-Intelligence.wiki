@@ -748,7 +748,8 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - The system architecture is divided into two environments:
    - **Development environment**: This environment is structured to help you understand which model will perform the best for the given problem statement and data. This is an environment where you can perform rapid experimentation around data and models. 
    - **Production environment**: This environment is where you operationalise the best model identified from the development environment/stage.
- - Development Environment: model development in the development environment is an interactive process and broadly consists of the following steps
+ - **Development Environment**:  model development in the development environment is an interactive process and broadly consists of the following steps
+  ![Development flow](https://i.imgur.com/2xD9zuW.png)
    - **Exploratory data analysis**: In this step, you will understand the patterns and infer insights from the given data using data visualisations. Some of the tools used in this stage will be Pandas Profiling, matplotlib, Seaborn etc. 
    - **Data preparation**: Once you have understood the data and its distribution, you can move to the other operations to perform cleaning, pre-processing and feature engineering on the given data. This step is crucial for performing experimentation using the features extracted from the data. 
    - **Model training and tuning**: You can start building the model using the features extracted from the previous step. As you learned in the previous module, **rapid experimentation** is essential to selecting the baseline model in this stage. Here, you can experiment with multiple models/algorithms; however, it is essential to strategise which models you want to select. For your use case, you will majorly work with classical ML models owing to their simplicity and explainability.  
@@ -756,11 +757,22 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
      - MLflow will help you track every experiment and log parameters, models, artifacts, metadata, accuracy numbers, timestamps, execution time, etc.
    - **Model validation**: In this step, based on the performance of all the candidates (models used for experimentation), you will select the best one that meets the evaluation criteria (recall or lower false Negatives). If it doesn’t meet the standards, you must go back and experiment until you reach acceptable numbers. 
    - **Model serving**: Once you have finalised the best-performing model, you can directly serve the model as an API for end users/stakeholders to consume. 
-  ![Development flow](https://i.imgur.com/2xD9zuW.png)
+
+ - **Production Environment**: ML system's success criterion is an average reduction of 3-4%, it is essential that it keeps accurately predicting on the live data for a prolonged duration, let’s say for three months.
+   - As soon as new data comes in, you should retrain your old model (linear regression) and update its parameters by training it on the most recent data so as to capture the evolving and emerging patterns. This is a characteristic of the continuous learning/training that you’ll build as part of your ML system.
+   - The continuous training pipeline can re-train your model whenever there is a change in the live data. Therefore, this helps create a robust system that can account for dynamic user behaviours.
+   - a development environment by itself isn't enough to create an ML system. You need to move away from your conventional ML workflow and bring in the production environment, which can help manage the dynamic patterns of live data. 
+   - The concept of the pipeline is introduced to split up your machine learning workflows into independent, reusable, modular parts that can then be integrated together to serve any task like feature creation, model training, prediction serving, etc.
+   - An ML pipeline is made up of multiple components which need to be reusable, composable, and potentially shareable across the entire ML pipeline
+   - different components of the production environment
   ![Workflow of production stage environment](https://i.imgur.com/nWYXJHg.png)
+     - **Data and training pipeline**: This component focuses on automating model training by converting the code developed in notebooks to Python scripts. With automation coupled with using a feature store, the data and training pipelines can run whenever there is any change in the live data. This helps in the continuous delivery of existing deployed models after it is re-trained on the newly transformed data stored in the feature store. The tool used for automation in this stage is Airflow.
   ![Data and Training pipeline](https://i.imgur.com/5FWXWpT.png)
+     - **Testing**: In this step, you will test the different methods used in data preparation, feature extraction and model validation to effectively track whether all the components are working in the desired manner.  The tests applied here are unit tests, integration tests, and user acceptance testing (UAT). If the model passes all these tests, it can be moved to production, that is, it can be used for making inferences/predictions. Therefore, testing helps in the continuous integration of models trained on new data. 
   ![Workflow for the testing component](https://i.imgur.com/lR8eLr1.png)
+     - **Inference**: In this stage, once the model/code passes all the tests, you will go ahead and deploy the model for serving predictions. The tool used in this stage is Streamlit, with  MLflow Serving for quickly deploying the models.
   ![Inference](https://i.imgur.com/5PH5CNi.png)
+     - **Data and model monitoring**: Keeping a continuous check on the deployed model is essential for tracking the model performance and ensuring that the model doesn't go stale. It signals what action needs to be performed based on any changes in the live data. The ‘trigger’ connected to this component decides what action to take: model experimentation or model retraining. The tool used in this stage for monitoring any data drifts is called Evidently.
   ![Data and Model Monitoring](https://i.imgur.com/zajGsLX.png)
 ### 8. Automated Data and Training Pipelines
 ### 9. Data and Concept Drifts
