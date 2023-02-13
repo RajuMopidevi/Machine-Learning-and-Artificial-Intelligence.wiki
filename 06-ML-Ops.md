@@ -775,6 +775,34 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
      - **Data and model monitoring**: Keeping a continuous check on the deployed model is essential for tracking the model performance and ensuring that the model doesn't go stale. It signals what action needs to be performed based on any changes in the live data. The ‘trigger’ connected to this component decides what action to take: model experimentation or model retraining. The tool used in this stage for monitoring any data drifts is called Evidently.
   ![Data and Model Monitoring](https://i.imgur.com/zajGsLX.png)
 ### 8. Automated Data and Training Pipelines
+ - A DAG or a Direct Acyclic Graph in Airflow describes a sequence of execution steps or tasks in the complex non-recurring computation. It is acyclic because the graph or the sequence of steps cannot form a loop. Simply put, they cannot be cyclic.
+ - Every component you see in the workflow for our use case, the data pipeline, the training pipeline or the inference pipeline, are in themselves smaller DAGs.
+ - Building Automated Data and Training Pipelines
+   - You will primarily build Airflow DAGs (directed acyclic graphs), which are acyclic graphs for executing tasks. 
+   - All you have to do at this stage is to convert your raw code for data preparation, feature engineering, model training and validation from your notebooks into Python functions. These can then be converted into Airflow DAGs, such that they can be executed automatically based on some time or action triggers. 
+   - Note: At this stage, you will not be automating the EDA part because of two  main reasons:
+     - EDA requires manual intervention to understand and interpret the results.
+     - EDA is not required in the data pipeline because you perform the data preparation steps in the same way as you did in the development phase/environment. Hence, you do not need EDA to figure out the data transformations and preparation as you already have them from the development environment. 
+   - In the production environment, you will constantly keep track of your model in the model training pipeline using MLflow as you would have done in the development environment.
+   - In the training pipeline, you won’t perform the rapid experimentation again as you did in the development environment. As Lavi mentioned, you simply use the best model that you identified earlier in the development stage. You load this model with all its parameters and hyperparameters. Now, there are two ways of training this loaded model in the model pipeline whenever new data comes in: 
+     - You can fit the model on the new data by keeping the hyperparameters as they are, that is, retrain the model without changing the hyperparameters.
+     - You can both fit and tune the hyperparameters on the new data, that is, retrain the model by exploring the hyperparameter space.
+   - Whatever method you use to retrain the model on new data, all the experiments get logged on the MLflow server as the training pipeline is connected to the MLfLow tracking server that keeps logs of every model that runs in the training pipeline.
+   - Therefore, this part is also called  ‘continuous training’, as the same model is continuously trained with the new data. 
+ - Using the MLflow registry, which is the model-management feature of MLflow, you can manage different versions of your model and push them into various stages as and when needed.
+ - There are three stages in the model registry: 'None', 'Staging', and 'Production
+ -  Labelling the different versions of a model as ‘None’, ‘Staging’, or ‘Production’ helps you decide which model or version of a model should be put into production, that is, for making inferences in the inference pipeline.
+   - once the final model is received from the model training pipeline, the model and its details are logged in the model registry. This model can then be tested on the validation data, completely unseen by the model. It can then go through unit and integration tests using Pytest. 
+   - Once all the tests are successfully validated (indicating the successful integration of data and training pipeline), the model will be pushed to 'staging', where it will be used to predict churn on real-world data. Here, you perform the UAT (user acceptance testing), that is, you provide the model with sample data that mimics live data. Once the model results on this data are as expected and satisfactory, you can finally push the model artifact to ‘Production’. This means that the model can be used for making predictions/ inferences in the inference pipeline.
+ - In the Inference stage, you expose the final model from the production stage as an API using a simple FastAPI interface with MLFlow Serve
+ - A typical continuous monitoring process consists of the following steps: 
+   - In the inference stage, a sample of the request-response (user-model) interaction during prediction serving is captured as serving logs 
+   - A comparison is made between the original data/ feature schema or distribution and the generated schema or distribution from the serving logs.
+   - If there is any deviation between the two schemas/ distribution, an alert is raised to the respective stakeholders to detect data drift.
+ - The next action can be taken based on the deviation detected. This is configured in the component called ‘trigger’. 
+   - 1-2% deviation: No action is needed as the deviation is not significant.
+   - 5-8% deviation: The data and model training pipelines are triggered for retraining the model with the new data.
+   - > 10% deviation: This can occur when the user behaviour changes drastically. In such scenarios, you must go back to the development environment to perform data and model experimentation.
 ### 9. Data and Concept Drifts
 ### 10. System Design Summary
 ## 2. Experimenting with Data and models using MLflow-I
