@@ -748,6 +748,14 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - The system architecture is divided into two environments:
    - **Development environment**: This environment is structured to help you understand which model will perform the best for the given problem statement and data. This is an environment where you can perform rapid experimentation around data and models. 
    - **Production environment**: This environment is where you operationalise the best model identified from the development environment/stage.
+ - Development Environment: model development in the development environment is an interactive process and broadly consists of the following steps
+   - **Exploratory data analysis**: In this step, you will understand the patterns and infer insights from the given data using data visualisations. Some of the tools used in this stage will be Pandas Profiling, matplotlib, Seaborn etc. 
+   - **Data preparation**: Once you have understood the data and its distribution, you can move to the other operations to perform cleaning, pre-processing and feature engineering on the given data. This step is crucial for performing experimentation using the features extracted from the data. 
+   - **Model training and tuning**: You can start building the model using the features extracted from the previous step. As you learned in the previous module, **rapid experimentation** is essential to selecting the baseline model in this stage. Here, you can experiment with multiple models/algorithms; however, it is essential to strategise which models you want to select. For your use case, you will majorly work with classical ML models owing to their simplicity and explainability.  
+     - PyCaret helps with code automation and lets you build different modelling experiments quickly without worrying about building code. 
+     - MLflow will help you track every experiment and log parameters, models, artifacts, metadata, accuracy numbers, timestamps, execution time, etc.
+   - **Model validation**: In this step, based on the performance of all the candidates (models used for experimentation), you will select the best one that meets the evaluation criteria (recall or lower false Negatives). If it doesn’t meet the standards, you must go back and experiment until you reach acceptable numbers. 
+   - **Model serving**: Once you have finalised the best-performing model, you can directly serve the model as an API for end users/stakeholders to consume. 
   ![Development flow](https://i.imgur.com/2xD9zuW.png)
   ![Workflow of production stage environment](https://i.imgur.com/nWYXJHg.png)
   ![Data and Training pipeline](https://i.imgur.com/5FWXWpT.png)
