@@ -882,4 +882,45 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 ### 5. Executing the Data Pipeline and Checking Logs 
 # 6. Building Continuous Learning Infrastructure
 # 7. Application of DL in NLP - I
+## 1. Introduction to Machine Translation
+### 1. Introduction to the Module
+### 2. Evolution of Machine Translation
+### 3. Understanding the Encoder-Decoder Architecture
+### 4. Requirements of NMT Architecture
+### 5. Model Training and Prediction
+### 6. Implementing NMT using Tensorflow
+### 7. Summary
+## 2. Attention-Based NMT Model
+### 1. Intuition to Attention Mechanism
+### 2. Mathematics Behind the Attention Model
+### 3. Model Training and Prediction
+### 4. Implementing Attention-Based NMT using Tensorflow
+### 5. Graded Questions
+### 6. Summary
+## 3. Custom Model Building in Tensorflow
+### 1. Introduction
+### 2. Sequential vs Functional API
+### 3. Model Subclassing
+### 4. Building Custom Models
+### 5. Building Custom Layers
+### 6. Building Datasets
+### 7. Building Custom Training Loop
+### 8. Summary
 # 8. Application of DL in NLP - II
+## 1. Introduction to Transformers
+### 1. Introduction to the Module
+### 2. The Birth of Transformers
+### 3. Understanding the Encoder-Decoder
+### 4. Self-Attention in a Transformers
+### 5. Multi-Head Attention
+### 6. Pointwise Feed-forward Network
+### 7. Understanding the Decoder
+### 8. Variants of Transformers
+### 9. Summary
+## 2. Fine-Tuning Transformers
+### 1. Introduction to the Session
+### 2. Introduction to the Pipelines()
+### 3. Exploring the Tokenization Pipelines
+### 4. Fine-Tuning BERT Model - Part1
+### 5. Fine-Tuning BERT Model - Part2
+### 6. Summary
