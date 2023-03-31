@@ -880,3 +880,6 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 ### 3. Understanding Data Pipeline - I
 ### 4. Understanding Data Pipeline - II
 ### 5. Executing the Data Pipeline and Checking Logs 
+# 6. Building Continuous Learning Infrastructure
+# 7. Application of DL in NLP - I
+# 8. Application of DL in NLP - II
