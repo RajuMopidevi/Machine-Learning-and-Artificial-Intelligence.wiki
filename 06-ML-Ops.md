@@ -896,6 +896,11 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 # 7. Application of DL in NLP - I
 ## 1. Introduction to Machine Translation
 ### 1. Introduction to the Module
+ - Advanced NLP targets
+   - Building Neural Machine Translation using Attention Mechanisms
+   - Fine-tuning advanced language models such as Transformers 
+   - Creating an end-to-end pipeline in AWS Sagemaker for NLP use case of Automatic Ticket Classification 
+   - Assignment: Create an end-to-end pipeline in AWS Sagemaker for another NLP use case of NER in the healthcare dataset
 ### 2. Evolution of Machine Translation
 ### 3. Understanding the Encoder-Decoder Architecture
 ### 4. Requirements of NMT Architecture
