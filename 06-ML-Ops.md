@@ -881,6 +881,18 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 ### 4. Understanding Data Pipeline - II
 ### 5. Executing the Data Pipeline and Checking Logs 
 # 6. Building Continuous Learning Infrastructure
+## 1. Automating Production Pipelines With Airflow
+### 1. Module Overview
+### 2. Session Introduction
+### 3. Automating the Model Building Pipeline
+### 4. Automating the Model Inference Pipeline
+### 5. Session Summary
+## 2. Automating Model Monitoring Pipeline With Airflow
+### 1. Session Overview
+### 2. Automating a Model Monitoring Pipeline: Part I 
+### 3. Automating a Model Monitoring Pipeline: Part II 
+### 4. Creating a visualisation dashboard using Streamlit
+### 5. Session Summary
 # 7. Application of DL in NLP - I
 ## 1. Introduction to Machine Translation
 ### 1. Introduction to the Module
