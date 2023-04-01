@@ -919,7 +919,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  -  The entire information acts as the context for this new class 
  - Sequence-to-sequence (seq2seq) model follows an encoder-decoder architecture, where it is made up of two RNN’s. Both the encoder & decoder consists of a series of RNN cells where each layer’s output is the input to the next layer. 
  ![Encoder-decoder](https://i.imgur.com/c1jvl1s.png)
-
+ ![Decoder-probability](https://i.imgur.com/UoZwbTL.gif)
 ### 4. Requirements of NMT Architecture
 ### 5. Model Training and Prediction
 ### 6. Implementing NMT using Tensorflow
