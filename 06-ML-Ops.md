@@ -916,6 +916,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - With the development of neural-based language models by **Yoshua Bengio**, it was understood that the neural networks-based model could perform better in understanding languages. His work laid the foundation for using neural networks in machine translation.
  - In 2014, Sutskever et al. and Cho et al. developed a model known as **sequence to sequence (seq2seq)** for the task of Neural Machine Translation(NMT). This model used **long short-term memory (LSTM)** for both encoder and decoder, which together framed end-to-end learning of the model. As an encoder, LSTM maps the input sequence to a vector of fixed dimensions. This vector is then propagated to the decoder as a context. Using this context vector, another LSTM decodes a target sequence which forms the translation. 
 ### 3. Understanding the Encoder-Decoder Architecture
+ -  The entire information acts as the context for this new class 
+ - Sequence-to-sequence (seq2seq) model follows an encoder-decoder architecture, where it is made up of two RNN’s. Both the encoder & decoder consists of a series of RNN cells where each layer’s output is the input to the next layer. 
+ ![Encoder-decoder](https://i.imgur.com/c1jvl1s.png)
+
 ### 4. Requirements of NMT Architecture
 ### 5. Model Training and Prediction
 ### 6. Implementing NMT using Tensorflow
