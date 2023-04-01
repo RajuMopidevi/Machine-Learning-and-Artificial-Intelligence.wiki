@@ -896,12 +896,22 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
 # 7. Application of DL in NLP - I
 ## 1. Introduction to Machine Translation
 ### 1. Introduction to the Module
- - Advanced NLP targets
+ - Advanced NLP topics
    - Building Neural Machine Translation using Attention Mechanisms
    - Fine-tuning advanced language models such as Transformers 
    - Creating an end-to-end pipeline in AWS Sagemaker for NLP use case of Automatic Ticket Classification 
    - Assignment: Create an end-to-end pipeline in AWS Sagemaker for another NLP use case of NER in the healthcare dataset
+ - Language translation has become an important tool to connect us to different parts of the world. With the progress of digitalisation, the internet has become more accessible across geographies and language translation play a key role in breaking the language barriers
+ - Tech giants like Google, Microsoft and Facebook are integrating their applications with machine translation to make the user experience better and help cater to a wider audience
+ - This topic consists of two sessions. The first session deals with the understanding of machine translation and sequence to sequence models. The second session introduces the concept of attention and how it helps in building a better translation model. 
+ - The entire topic can be segregated into the following sub topics:
+   - Evolution of machine translation
+   - Traditional sequence to sequence models
+   - Attention-based sequence to sequence models
 ### 2. Evolution of Machine Translation
+ - With the help of machine translation, we can remove this barrier between different languages and have seamless communication between two people from different parts of the globe.
+ - Mapping an input sentence present in one language to a sentence in another language is called machine translation. 
+ - In 1949, Warren Weaver gave the idea of language translation using machines. To perform translation, all the linguistic relationship between the source and the target language was studied. This kind of translation was called Rule-Based Machine Translation (RBMT) as it was based on dictionaries and grammar.
 ### 3. Understanding the Encoder-Decoder Architecture
 ### 4. Requirements of NMT Architecture
 ### 5. Model Training and Prediction
