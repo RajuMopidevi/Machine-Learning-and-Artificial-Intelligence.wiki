@@ -919,8 +919,10 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  -  The entire information acts as the context for this new class 
  - Sequence-to-sequence (seq2seq) model follows an encoder-decoder architecture, where it is made up of two RNN’s. Both the encoder & decoder consists of a series of RNN cells where each layer’s output is the input to the next layer. 
  ![Encoder-decoder](https://i.imgur.com/c1jvl1s.png)
- ![Decoder-probability](https://i.imgur.com/UoZwbTL.gif)
+
  - A language model estimates the unconditional probability of a sequence $p(y_{t}|y_{t-1})$  but a seq-2-seq model estimates the conditional probability $p(y_{t}|y_{t-1} , x)$ of a sequence given a source. 
+ - To understand the decoding process, let's assume that the input sentence is represented by $(x_{1},x_{2},....,x_{n})$ , and the target is represented by $(y_{1},y_{2},....,y_{n})$. At a timestep t, the model produces a probability distribution $p(*|y_{1},y_{2},...,y_{t-1},x_{1},x_{2},....,x_{n})$
+ ![Decoder-probability](https://i.imgur.com/UoZwbTL.gif)
 ### 4. Requirements of NMT Architecture
 ### 5. Model Training and Prediction
 ### 6. Implementing NMT using Tensorflow
