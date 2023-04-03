@@ -926,6 +926,17 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - You must have noticed that once the input tokens are read by the encoder, we pass a special token to the encoder `<stop>/<end>`. This token indicates the encoder to stop encoding and pass the last layer’s hidden state to the decoder. The special token can be named as `<eos>` (end of sentence) or anything else as it is just an indicator for the model’s convenience. 
  - Along with the context vector, the decoder receives a special token as well. In this case, the `<start>/<sos>` (start of sentence) token indicates the model to start decoding. Once it has provided the relevant translation, it will generate an `<end>/<eos>` token indicating the end of the target sentence.
 ### 4. Requirements of NMT Architecture
+ - To produce an efficient translation, the architecture should be robust enough to handle the variable length of the input sentence and the output sentence. It should be able to understand the subject, object and action present in the sentence to produce the best translation.
+ - A good NMT model should have the following characteristics to produce a good translation for an input sentence:
+   - **It should handle sequences of variable length:** The output of the NMT model should not be dependent on the input length such that any length input can be passed in and any length output can be generated. 
+   - **It should be able to maintain the correct information**: While providing translation, the decoder should maintain the syntactic as well as the semantic information as stated in the input sequence, else the meaning may change entirely.
+   - **It should share parameters across the sequences**: To train the entire seq2seq model, all the parameters should be shared such that during the backpropagation, both the encoder and the decoder could be trained simultaneously. 
+   - **It should track long-term dependencies**: It should be able to remember information over long time periods.
+ - for a word that appears at the end of a long sentence and to be dependent by a word placed at the beginning of the sentence is called **long-term dependency**
+ - long, short-term memory network, or the LSTM. LSTMs have proven to be so effective that they have almost replaced vanilla RNNs.
+ - With the introduction of different **gating mechanisms and explicit memory**, the LSTM memory can be updated or deleted such that only the relevant part of the information is kept at all times. This mechanism **controls the problem of exploding/vanishing gradients** and, thus, helps in capturing/retaining information about long-term dependencies.
+ ![LSTM Architecture](https://i.imgur.com/Fih0YIc.png)
+ - **Gated recurrent unit (GRU)**, considered as a variation of LSTM, produces equally good results. GRUs by design and training are simpler than LSTM as they also have only two gates compared to its counterpart. This makes it computationally faster as well  and can therefore be used to build bigger models. 
 ### 5. Model Training and Prediction
 ### 6. Implementing NMT using Tensorflow
 ### 7. Summary
