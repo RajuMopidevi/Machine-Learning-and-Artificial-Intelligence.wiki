@@ -938,6 +938,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  ![LSTM Architecture](https://i.imgur.com/Fih0YIc.png)
  - **Gated recurrent unit (GRU)**, considered as a variation of LSTM, produces equally good results. GRUs by design and training are simpler than LSTM as they also have only two gates compared to its counterpart. This makes it computationally faster as well  and can therefore be used to build bigger models. 
 ### 5. Model Training and Prediction
+ - ![NMT Architecture](https://i.imgur.com/VPIPhEp.png)
 ### 6. Implementing NMT using Tensorflow
 ### 7. Summary
 ## 2. Attention-Based NMT Model
