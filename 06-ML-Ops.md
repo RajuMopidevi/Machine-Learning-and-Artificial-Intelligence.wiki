@@ -923,6 +923,8 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - A language model estimates the unconditional probability of a sequence $p(y_{t}|y_{t-1})$  but a seq-2-seq model estimates the conditional probability $p(y_{t}|y_{t-1} , x)$ of a sequence given a source. 
  - To understand the decoding process, let's assume that the input sentence is represented by $(x_{1},x_{2},....,x_{n})$ , and the target is represented by $(y_{1},y_{2},....,y_{n})$. At a timestep t, the model produces a probability distribution $p(*|y_{1},y_{2},...,y_{t-1},x_{1},x_{2},....,x_{n})$
  ![Decoder-probability](https://i.imgur.com/UoZwbTL.gif)
+ - You must have noticed that once the input tokens are read by the encoder, we pass a special token to the encoder <stop>/<end>. This token indicates the encoder to stop encoding and pass the last layer’s hidden state to the decoder. The special token can be named as <eos> (end of sentence) or anything else as it is just an indicator for the model’s convenience. 
+ - Along with the context vector, the decoder receives a special token as well. In this case, the <start>/<sos> (start of sentence) token indicates the model to start decoding. Once it has provided the relevant translation, it will generate an <end>/<eos> token indicating the end of the target sentence.
 ### 4. Requirements of NMT Architecture
 ### 5. Model Training and Prediction
 ### 6. Implementing NMT using Tensorflow
