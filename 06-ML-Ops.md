@@ -946,12 +946,12 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    5. This predicted word is passed as an input to the next cell of the decoder and thus the GRU repeats the generation. This sequence is continued till we receive the `<end>/<stop>` token at the end, which signifies the end of the translation. 
  - The input sequence to the NMT model needs to be of fixed length and, generally, it is limited to the maximum length of a sentence present in the sample data.
  - The shape of the input data should be of (batch_size, max_length). Therefore, for sentences shorter than the maximum length, paddings (empty tokens) are added to make all sequences in a batch fit a given standard length.
- |Step|Data|
- |----|----|
- |Tokenized Words|[ [“<start>”,”Those”,”are”,”sunflowers”,”<end>”], [“<start>”,”Tom”,”bought”,”a”,”new”,”car”,”<end>”], 
+  |Step|Data|
+  |----|----|
+  |Tokenized Words | [ [“<start>”,”Those”,”are”,”sunflowers”,”<end>”], [“<start>”,”Tom”,”bought”,”a”,”new”,”car”,”<end>”], 
 [“<start>”,”Can”,”you”,”please”,”call”,”me”,”tomorrow”,”<end>”]] |
- |Converting the sentences to respective tokens|[ [2,71,1331,4231,3 ], [2, 73, 8, 3215, 55, 927, 3], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
- |post padding |[ [2,71,1331,4231,3,0,0,0 ], [2, 73, 8, 3215, 55, 927, 3,0], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
+  |Converting the sentences to respective tokens | [ [2,71,1331,4231,3 ], [2, 73, 8, 3215, 55, 927, 3], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
+  |post padding | [ [2,71,1331,4231,3,0,0,0 ], [2, 73, 8, 3215, 55, 927, 3,0], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
 ### 6. Implementing NMT using Tensorflow
 ### 7. Summary
 ## 2. Attention-Based NMT Model
