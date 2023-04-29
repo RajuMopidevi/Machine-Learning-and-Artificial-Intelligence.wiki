@@ -866,16 +866,27 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
    - Tracking all your experiments: MLflow can track all the details of runs and experiments while working with your notebooks/scripts. You don’t have to keep a manual log of all the metrics, hyperparameters, models, etc. 
    - Managing all models in a Centralized Repository: A data science team creates multiple models every day and without a central repository it is difficult to manage models stages: from development to staging, and finally, to archiving or production. MLflow helps in storing all the runs that you do in a centralized repository.
  - MLflow requires a database to store details(metrics, parameters etc) of your entire experiments.
-  ```mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0```
-  --backend-store-uri defined the database file path, a
-  --default-artifact-root defined the path of the mlruns folder that was going to be used
+ 
+### 2. Loading Data Sets and setting up the MLflow Server
+ ```mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0```
+ - **--backend-store-uri** defined the database file path, a
+ - **--default-artifact-root** defined the path of the mlruns folder that was going to be used
  - MLflow primarily kept track of the following:
    - **Runs**: A run is a collection of parameters, metrics, labels, and artifacts related to the training process of the machine learning model.
    - **Experiments**: This is where the details of the different runs are logged, for example, the start time, run, duration, etc. Also, you can compare different runs.
    - **Models**: This is where you can keep track of good models. For example, if you run 100 experiments and get five good candidate models, then these candidate models can be pushed here. 
    - `mlflow.set_tracking_uri(‘http://0.0.0.0:6006’)` to let the notebook know the location where our MLflow server was running.
-### 2. Loading Data Sets and setting up the MLflow Server
 ### 3. PyCaret - Introduction and Setup
+ - The [PyCaret](https://pycaret.readthedocs.io/en/stable/), library can be used as an approachable alternative hereby reducing the number of lines of code, libraries, and tasks required to build models.
+ - By default, PyCaret supports six different libraries/modules that can be used according to the problem statement you are trying to solve
+  ![Different functions of PyCaret at each stage](https://imgur.com/VzJg5vm.png)
+   - setup() function in PyCaret initialises the environment and creates the transformation pipeline to prepare the data for modelling and deployment.
+     - the column names given in ignore_features are ignored during the model training process, n_jobs defines the number of jobs to run in parallel, 
+     - PyCaret’s compare_models function only does the comparison of models and gives you the result showing the values for different metrics. It does not give you any model object.
+   - get_config function
+   - **get_transformation_from_pipleine** function provides us the transformation pipeline being used and helps us understand the steps being performed
+   - **compare_models** : compare_models function only does the comparison of models and gives you the result showing the values for different metrics. It does not give you any model object.
+   - The different parameters, like CPU Jobs, Categorical Features, etc., and the metrics are stored in the SQLite database.
 ### 4. PyCaret - Model Creation and Interpretation
 ### 5. Session Summary
 # 4. Experimenting with Data and Model using MLflow
