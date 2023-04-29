@@ -1055,11 +1055,55 @@ load_task = PythonOperator(
   ```
 ### 12. Session Summary
 ## 2. Automating Data Pipeline With Airflow
-### 1. Session Overview
-### 2. Initialising Airflow Server 
-### 3. Understanding Data Pipeline - I
-### 4. Understanding Data Pipeline - II
-### 5. Executing the Data Pipeline and Checking Logs 
+### 1. Initialising Airflow Server 
+ - create a user to access the Airflow database
+ ```shell
+airflow users create --username upgrad --firstname upgrad --lastname upgrad --role Admin --email spiderman@superhero.org --password admin
+ ```
+
+### 2. Understanding Data Pipeline - I
+ - The movement of data is not a good practice in Airflow. Therefore, you can see that for each task, we are writing the output to a database first and then for the next task, reading the same output from the database.
+ ```shell
+default_arguments = {
+    'owner': 'upGrad',
+    'depends_on_past': False,
+    'start_date': days_ago(2),
+    'email': ['airflow@upgrad.com'],
+    'email_on_failure': False,
+    'email_on_retry': True,
+    'retries': 2,
+    'retry_delay': timedelta(minutes=5),
+}
+ ```
+ - It defines a common set of parameters inherited by all the tasks
+ - An email is sent to the email ID specified by the ‘email’ parameter if any task fails and a retry happens.
+### 3. Understanding Data Pipeline - II
+ ```shell
+op_process_members = PythonOperator(task_id='process_members', 
+                     python_callable=utils.get_membership_data_transform,
+                     op_kwargs={'db_path': db_path, 'db_file_name': db_file_name,
+                     'drfit_db_name':drfit_db_name},
+                     dag=dag)
+op_merge = PythonOperator(task_id='merge_data',
+                     python_callable=utils.get_final_data_merge,
+                     op_kwargs={'db_path': db_path, 'db_file_name': db_file_name,
+                     'drfit_db_name':drfit_db_name},
+                     dag=dag)
+op_process_data = PythonOperator(task_id='data_preparation', 
+                     python_callable=utils.get_data_prepared_for_modeling,
+                     op_kwargs={'db_path': db_path,
+                     'db_file_name': db_file_name,
+                     'drfit_db_name':drfit_db_name,
+                     'date_columns':date_columns,
+                      'date_transformation':date_transformation
+                     },
+                     dag=dag)
+EmailOperator( task_id='send_email', 
+                     to='***@gmail.com', 
+                     subject='Data Pipeline Execution Finished', 
+                      html_content=f"The execution of data pipeline is finished @ {timestamp}. Check Airflow Logs for more details or check SQLite Backend for Transformed Data", 
+                     dag=dag)
+### 4. Executing the Data Pipeline and Checking Logs 
 # 6. Building Continuous Learning Infrastructure
 ## 1. Automating Production Pipelines With Airflow
 ### 1. Module Overview
@@ -1138,8 +1182,7 @@ load_task = PythonOperator(
 ### 2. Mathematics Behind the Attention Model
 ### 3. Model Training and Prediction
 ### 4. Implementing Attention-Based NMT using Tensorflow
-### 5. Graded Questions
-### 6. Summary
+### 5. Summary
 ## 3. Custom Model Building in Tensorflow
 ### 1. Introduction
 ### 2. Sequential vs Functional API
