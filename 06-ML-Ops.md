@@ -1105,6 +1105,18 @@ EmailOperator( task_id='send_email',
                      dag=dag)
  ```
 ### 4. Executing the Data Pipeline and Checking Logs 
+ - following can be seen on the AIrflow UI
+  - List of DAGs and logs of a DAG run
+  - Graphical view showing the flow of task execution
+  - Time taken by a task to perform its execution
+ - order for the building the op_process_data operator.
+   - Check the process flags
+   - Load the final dataset(final_features_v01) from the database
+   - Drop the highly correlated features
+   - Extract the date features from all the date type columns
+   - Scale the numerical features using Standard Scaler
+   - Merge the features
+   - Extract X and y from the merged data and save it in the database
 # 6. Building Continuous Learning Infrastructure
 ## 1. Automating Production Pipelines With Airflow
 ### 1. Module Overview
