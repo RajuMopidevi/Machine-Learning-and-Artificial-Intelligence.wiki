@@ -919,7 +919,22 @@ last_login: It tells us the last login time of the user. A user who is not activ
  - compare_models function. The top three models you got here as a result are the same as the top three models you got as a result in the previous module, which are ‘lightbgm’, ‘xgboost’ and ‘rf’.
 
 ### 2. Registering and Creating Models
+ - models can be also moved into different stages such as Staging, Production and Archived.
+ - one important point to consider is that it is often not only the accuracy of the model that you should consider. You want a model which is less complicated (i.e., simpler)
+ - To register any model in MLflow, you must go to the MLflow UI and register it manually.
+ - create_model function provides details specific to each cross-validation fold for a particular model.
+ - create_model function does not provide us with the mean and standard deviation values for different metrics specific to each particular fold.
+  - compare_model function does not provide a reference(pointer) to any model object.
 ### 3. Tuning Models in PyCaret
+ - Any model that you create using the  create_models function is trained using the default hyperparameters. If you want to customise the hyperparameter tuning process, you can use the tune_model function. This function automatically tunes the hyperparameters of a model on a pre-defined search space and scores it with stratified cross-validation. The output prints a scoring grid that shows Accuracy, AUC, Recall, Precision, F1, and Kappa by fold.
+ - This function tune_model was passed with different parameters:
+   - **estimator**: The name of the model object to be tuned
+   - **folds**: The number of cross-validation folds to be applied
+   - **optimize**: The metric value to be optimised
+   - **choose_better**: Takes two values - True or False. If the value is True, then the returned object is better performed for the metric value passed in the optimise parameter.
+   - **return_tuner**: Takes two values - True or False. If the value is True, then the tuner object is returned.
+ - The ‘scikit-optimize’ search library uses Bayesian search by default.
+ - To change the search strategy, the search_algorithm parameter is used.
 ### 4. Session Summary
 # 5. Automating Machine Learning Workflows
 ## 1. Introduction to automation using Airflow
