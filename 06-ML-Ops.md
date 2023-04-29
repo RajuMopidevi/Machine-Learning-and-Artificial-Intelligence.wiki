@@ -845,6 +845,9 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Identify the relationship between data like one-to-one OR many-to-one or one-to-many or many-to-many etc
  - Identify incorrect data. Example, some data cannot be zero, some data can not be NaN, some data can not be greater than other columns.
 ### 4. Compressing Data and Performing EDA
+ - **compress_dataframes function** - This function basically takes the list of dataframes as an argument and compresses them so that they take up less space in memory
+   - By default, pandas stores all numeric values in the int64 data type, which represents an 8-byte integer. But there are often scenarios where we do not require our data to take up such a huge chunk of memory. For example, the maximum integer value that an int64 data type can store is 2^64, i.e., 9,223,372,036,854,775,807, which is a massive number. These values can also be stored in the int8, int16 or int32 data types depending on the maximum value they need to store
+ - Use seaborn count_plot function and observe the data distribution
 ### 5. EDA Using Pandas Profiling
 ### 6. Feature Engineering
 ### 7. Session Summary
