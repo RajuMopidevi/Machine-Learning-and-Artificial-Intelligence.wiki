@@ -951,8 +951,27 @@ last_login: It tells us the last login time of the user. A user who is not activ
    - **Schedule-based automation**: Schedule-based automation allows us to automatically trigger a process at a fixed interval of time irrespective of external factors. An example of this would be an Amazon user getting emails daily about the offers applicable on products on that particular day.
    - **Event-based automation**: Event-based automation allows us to automatically trigger a process based on some external factors. An example of this would be an Amazon user getting emails to reset a password whenever the user forgets their password and clicks on “forgot password” while logging into their account.
 ### 2. Introduction to Apache Airflow
+ - Apache Airflow is a versatile tool using which you can:
+   - **Create pipelines**: Using Apache Airflow, you can create complex pipelines easily. In the upcoming segments, you will learn that you can create pipelines using tasks and dependencies. These tasks and dependencies when put together in an acyclic manner form directed acyclic graphs.
+   - **Manage pipelines**: Using Apache Airflow, you can easily manage the pipelines created. This means that using Apache Airflow, you can schedule or trigger your pipeline based on some events. Apache Airflow can backfill.  example: There can be the case when you may want to run the DAG for a specified historical period e.g., A data filling DAG is created with start_date 2019-11-21, but another user requires the output data from a month ago i.e., 2019-10-21. In such a case you run your pipeline to get the data for the required date. This process is known as Backfill.  
+   - **Monitor pipelines**: Apache Airflow has inbuilt features that help you in monitoring a pipeline’s run. Recall that in order to create a production-level script, you had to include logging and exception handling in our code among other things. In Apache Airflow, you do not have to include these manually. As you will see in the following segments, Apache Airflow automatically creates logs and handles runtime errors by retrying failed tasks. Because of the aforementioned reasons, Apache Airflow is a widely adopted tool in the industry and is used by many well-known companies such as Adobe, Airbnb and Walmart.
+
 ### 3. Directed Acyclic Graphs
+ - **Tasks**: A DAG is a collection of tasks/nodes. In the following segments, you will learn that each function in our modularised code will constitute a task. In some places, you will find that people call this a node, which is nothing but its mathematical name
+ - **Direction/Dependency/Relation**: The arrows in this figure represent direction/dependency. As the name suggests, directed acyclic graphs must have a direction in which tasks are executed.
+ - **Acyclicity**:  The most important constraint put on DAGs is acyclicity, meaning that no two tasks must have a cyclic relation. In the figure given above, you can see that tasks are not connected in a cyclic manner.   
 ### 4. Tasks and Relations
+ - **Tasks are the basic units of execution**: You learnt that tasks in Apache Airflow are basic units of execution. Usually, there are multiple tasks in a pipeline, which are executed based on their dependencies once the pipeline is triggered.
+ - **Tasks are independent**: Any two tasks in Apache Airflow are independent of each other. A major implication of this is that we cannot pass a huge amount of information between two tasks. Practically, this means that we need to write the output of each task to a database or file and read it from there for the next task. This is the standard way of passing a huge amount of data between two tasks.                                                                              A sample DAG is given below.
+ - **Operators act as templates for defining tasks**:In order to define a task in Airflow, you use operators. Operators are essentially templates that take functions/commands as input. You saw that you can construct pipelines with tasks in different languages. This is a major implication of tasks being independent. Tasks being independent means that in a pipeline, we can have one task in, say, Python and another task in, say, Java.
+ - Three types of relations between tasks:
+   - Upstream: Upstream dependency means that a given task must be completed before the task on which it has an upstream dependency. From the diagram given above, you can see that Task 2.1 needs to be executed before Task 3. This means that Task 2.1 has an upstream dependency on Task 3.
+   - Downstream: Downstream dependency means that a given task can only be executed once the task on which it has a downstream dependency is completed. From the diagram, you can see that Task 3 has a downstream dependency on Task 2.1 and Task 2.2. 
+   - Branching: Branching dependency means that the task will branch out from a given task. From the diagram, you can see that Task 2.2 has a branching dependency on Task 3 and Task 4.
+ - In Airflow, we can use bitwise operators to define relations between tasks. 
+   - Downstream relations are defined using >>.
+   - Upstream relations are defined using <<.
+   - Branching relations are defined using [ ].
 ### 5. Organising Code 
 ### 6. Modifying Inference Code
 ### 7. Defining the Pipeline
