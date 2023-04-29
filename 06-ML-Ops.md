@@ -895,8 +895,15 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  ![Metrics Value sheet](https://i.imgur.com/Or2oK9Q.png)
 ### 2. Session Overview
 ### 3. Processing Members Data
+ - filled all the missing values
+ - label encoding ex: gender column as {‘male’: 0, ‘female’: 1, ‘others’: 2}.
+ - Aggregation - calculated the average of the bd column and stored the result in the average variable
 ### 4. Featuring Transactions Data
+ - we applied different aggregation techniques on each column to generate additional features that will be helpful in the model-building process. For example, you calculated the ‘mean’ for the plan_list_price column to know the average amount each user was charged.
 ### 5. Featuring User_logs Data
+ - two new features in the user_logs dataset. These are as follows:
+login_frequency: It tells the number of times the user has used the platform in a given period of time. Here, it is expected that the user who is engaged with the platform has less propensity to churn.
+last_login: It tells us the last login time of the user. A user who is not active recently has a higher propensity to churn.
 ### 6. Session Summary
 ## 2. Experimenting Data and Models with MLflow - IV
 ### 1. Session Overview
