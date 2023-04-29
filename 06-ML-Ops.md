@@ -906,11 +906,12 @@ login_frequency: It tells the number of times the user has used the platform in 
 last_login: It tells us the last login time of the user. A user who is not active recently has a higher propensity to churn.
 ### 6. Session Summary
 ## 2. Experimenting Data and Models with MLflow - IV
-### 1. Session Overview
-### 2. Loading Datasets and Comparing Different Models
-### 3. Registering and Creating Models
-### 4. Tuning Models in PyCaret
-### 5. Session Summary
+### 1. Loading Datasets and Comparing Different Models
+ - pyCaret setup function. This function basically initialises an environment in PyCaret and takes different parameters.
+ - compare_models function. The top three models you got here as a result are the same as the top three models you got as a result in the previous module, which are ‘lightbgm’, ‘xgboost’ and ‘rf’.
+### 2. Registering and Creating Models
+### 3. Tuning Models in PyCaret
+### 4. Session Summary
 # 5. Automating Machine Learning Workflows
 ## 1. Introduction to automation using Airflow
 ### 1. Module Overview
