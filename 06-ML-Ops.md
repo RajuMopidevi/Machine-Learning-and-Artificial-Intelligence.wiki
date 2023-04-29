@@ -868,7 +868,7 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - MLflow requires a database to store details(metrics, parameters etc) of your entire experiments.
  
 ### 2. Loading Data Sets and setting up the MLflow Server
- ```mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0```
+  - ```mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0```
  - **--backend-store-uri** defined the database file path, a
  - **--default-artifact-root** defined the path of the mlruns folder that was going to be used
  - MLflow primarily kept track of the following:
@@ -908,7 +908,16 @@ last_login: It tells us the last login time of the user. A user who is not activ
 ## 2. Experimenting Data and Models with MLflow - IV
 ### 1. Loading Datasets and Comparing Different Models
  - pyCaret setup function. This function basically initialises an environment in PyCaret and takes different parameters.
+   - the two **mandatory parameters** required by this function are a **dataframe** and the **target** column
+   - **fold_shuffle** parameter enables the data sets to be shuffled before the split is made in cross-validation
+   - **ignore_low_varaiance** is used to remove all the columns with insignificant variances from the data
+   - log_experiment argument takes boolean values and when it is set to True, all the experiments are logged in the MLflow UI.
+   - experiment_name argument defines the name of the experiment you want to log.
+   - **the parameter fix_imbalance** : informs PyCaret to handle the imbalances present in the data sets. This function internally uses the SMOTE technique. 
+      - SMOTE basically stands for Synthetic Minority Over-Sampling Technique. It handles the imbalances present in a data set by creating synthetic data points
+   - different parameters that the setup function takes [here](https://pycaret.readthedocs.io/en/stable/api/classification.html)
  - compare_models function. The top three models you got here as a result are the same as the top three models you got as a result in the previous module, which are ‘lightbgm’, ‘xgboost’ and ‘rf’.
+
 ### 2. Registering and Creating Models
 ### 3. Tuning Models in PyCaret
 ### 4. Session Summary
