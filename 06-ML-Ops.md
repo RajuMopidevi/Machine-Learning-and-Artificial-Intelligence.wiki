@@ -989,32 +989,32 @@ mkdir /home/airflow/dags
 
 
 ### 7. Defining the Pipeline
-    ```shell
+  ```shell
 default_args = {
     'owner': 'airflow',
     'start_date': datetime(2022,7,30),
     'retries' : 1,
     'retry_delay' : timedelta(seconds=30)
 }
-    ```
-   - **owner**: This is the name of the owner of the pipeline. It can be the name of the company or organisation. We have randomly set this argument to ‘airflow’.
-   - **start_date**: This is the date from which the scheduling of the pipeline needs to be started. If the start date is a past date, then Airflow will automatically run the pipeline for the previous dates. This is called catchup
-   - **retries**: This is the number of times a particular task is to be retried once it fails. This argument needs to be a whole number. In our case, we have instructed Airflow to retry failed tasks just once. This is similar to exception handling that you learnt about in the previous modules.
-   - **retry_delay**: This is the duration to wait before retrying a failed task. We have instructed Airflow to wait five minutes before retrying a failed task.
+   ```
+ - **owner**: This is the name of the owner of the pipeline. It can be the name of the company or organisation. We have randomly set this argument to ‘airflow’.
+ - **start_date**: This is the date from which the scheduling of the pipeline needs to be started. If the start date is a past date, then Airflow will automatically run the pipeline for the previous dates. This is called catchup
+ - **retries**: This is the number of times a particular task is to be retried once it fails. This argument needs to be a whole number. In our case, we have instructed Airflow to retry failed tasks just once. This is similar to exception handling that you learnt about in the previous modules.
+ - **retry_delay**: This is the duration to wait before retrying a failed task. We have instructed Airflow to wait five minutes before retrying a failed task.
 
  - To create instance of a dag
-   ```shell
+  ```shell
 ML_inference_dag = DAG(
           dag_id = 'Heart_Disease_ML_dag',
           default_args = default_args,
           description = 'Dag to run inferences on predictions of heart disease patients',
           schedule_interval = '@hourly'
 )
-   ```
-    - **dag_id**: It is a unique identifier associated with every DAG in Airflow. It is essentially the name of the DAG. An important point to note is that there should not be any whitespces in the DAG’s ID.                                                                                                                                                 
-    - **default_args**: These are a set of arguments that configure a DAG. Here, we will pass the arguments that we defined earlier in the default_args dictionary.
-    - **description**: This is a brief description of what your DAG does.
-    - **schedule_interval**: This specifies the interval at which your DAG will be triggered. We can trigger our DAGs hourly, daily, weekly, monthly or yearly. In our case, we have instructed Airflow to trigger our DAG hourly, as we are getting new inference data hourly.
+  ```
+ - **dag_id**: It is a unique identifier associated with every DAG in Airflow. It is essentially the name of the DAG. An important point to note is that there should not be any whitespces in the DAG’s ID.                                                                                                                                                 
+ - **default_args**: These are a set of arguments that configure a DAG. Here, we will pass the arguments that we defined earlier in the default_args dictionary.
+ - **description**: This is a brief description of what your DAG does.
+ - **schedule_interval**: This specifies the interval at which your DAG will be triggered. We can trigger our DAGs hourly, daily, weekly, monthly or yearly. In our case, we have instructed Airflow to trigger our DAG hourly, as we are getting new inference data hourly.
 ### 6. Modifying Inference Code
 ### 8. Defining Tasks and Relation 
  - Arguments for defining a task
@@ -1024,9 +1024,9 @@ load_task = PythonOperator(
             python_callable = get_inference_data,
             dag = ML_inference_dag)
 ```
-   - **task_id**: This is a unique identifier for a task. Essentially, this is the name of the task. Here, we have used ‘load_task’ as our task_id.
-   - **python_callable**: This argument takes in the Python function that the task will execute. Since we are using a Python operator, we need to pass in the python function. This is the same function that is present in utils.py.
-   - **dag**: This is the name of the DAG instance in which we will add this task. Recall that we used the following snippet to instantiate our DAG.
+ - **task_id**: This is a unique identifier for a task. Essentially, this is the name of the task. Here, we have used ‘load_task’ as our task_id.
+ - **python_callable**: This argument takes in the Python function that the task will execute. Since we are using a Python operator, we need to pass in the python function. This is the same function that is present in utils.py.
+ - **dag**: This is the name of the DAG instance in which we will add this task. Recall that we used the following snippet to instantiate our DAG.
  - We can set TaskB to downstream of TaskA using TaskA.set_downstream(TaskB).
  - We can set TaskB to downstream of TaskA using TaskB.set_upstream(TaskA). This is the same as setting TaskA upstream to TaskB.
  - We can also set a downstream relation using the ‘>>’ operator and an upstream relation using the ‘<<’ operator.
