@@ -1041,7 +1041,18 @@ load_task = PythonOperator(
    |Initiates the scheduler in airflow that takes care of scheduling all the pipelines| `airflow scheduler` |
    |get a GUI for airflow |  `airflow webserver --port <port number(6006/6007/6008/6009)>` |
 ### 10. Navigating Airflow's UI
+ - Airflow’s UI
+   - **Grid**: Status of all the executed and running tasks
+   - **Graph**: View DAG in the form of graph
+   - **Calendar**: Schedule for the DAG
+   - **Code**: Code where we defined the tasks and relations. Note that the code that we see is not editable
 ### 11. Airflow's Architecture and Usescases
+ - Commands sequence
+   ```shell
+  airflow db init
+  airflow scheduler 
+  airflow webserver
+   ```
 ### 12. Session Summary
 ## 2. Automating Data Pipeline With Airflow
 ### 1. Session Overview
