@@ -973,6 +973,17 @@ last_login: It tells us the last login time of the user. A user who is not activ
    - Upstream relations are defined using <<.
    - Branching relations are defined using [ ].
 ### 5. Organising Code 
+   ```shell
+airflow db init
+airflow users create \
+    --username upgrad \
+    --firstname upgrad \
+    --lastname upgrad \
+    --role Admin \
+    --email upgrad@upgrad.com\
+    --password upgrad
+mkdir /home/airflow/dags
+   ```
 ### 6. Modifying Inference Code
 ### 7. Defining the Pipeline
 ### 8. Defining Tasks and Relation 
