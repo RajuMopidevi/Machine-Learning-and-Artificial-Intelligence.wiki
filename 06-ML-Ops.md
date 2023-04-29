@@ -1048,11 +1048,11 @@ load_task = PythonOperator(
    - **Code**: Code where we defined the tasks and relations. Note that the code that we see is not editable
 ### 11. Airflow's Architecture and Usescases
  - Commands sequence
-   ```shell
+  ```shell
   airflow db init
   airflow scheduler 
   airflow webserver
-   ```
+  ```
 ### 12. Session Summary
 ## 2. Automating Data Pipeline With Airflow
 ### 1. Session Overview
