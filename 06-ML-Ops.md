@@ -850,10 +850,30 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - Use seaborn count_plot function and observe the data distribution
 ### 5. EDA Using Pandas Profiling
  - Pandas profiling is an open-source library in Python that is used for generating profile reports for univariate and multivariate analysis for a given dataframe. 
+ - pandas profiling helped us understand our data in a much sorted and descriptive manner and enabled us to decide our next steps.
+ - the profile report should be saved at some path rather than being embedded in a cell.
+ - Using pandas profiling, EDA can be done only with a few lines of code.
+ - The ProfileReport function takes the data frame as an input and generates the profile report for the same.
+ - Pandas profiling helps you visualise the relationship between two columns with the help of scatter plots.
+
 ### 6. Feature Engineering
-### 7. Session Summary
+ - inner join can be used to merge the different datasets with each other.
+ - We have used log transformation to handle the skewness in the data.
 ## 3. Experimenting with Data and models using MLflow-II
 ### 1. Session Overview
+ - [MLflow](https://mlflow.org/) is an open-source platform to manage the ML lifecycle, including experimentation, reproducibility, deployment, and a central model registry.  Therefore it is an excellent solution for tracking all your model development experiments.
+ - **Advantages**
+   - Tracking all your experiments: MLflow can track all the details of runs and experiments while working with your notebooks/scripts. You don’t have to keep a manual log of all the metrics, hyperparameters, models, etc. 
+   - Managing all models in a Centralized Repository: A data science team creates multiple models every day and without a central repository it is difficult to manage models stages: from development to staging, and finally, to archiving or production. MLflow helps in storing all the runs that you do in a centralized repository.
+ - MLflow requires a database to store details(metrics, parameters etc) of your entire experiments.
+  ```mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0```
+  --backend-store-uri defined the database file path, a
+  --default-artifact-root defined the path of the mlruns folder that was going to be used
+ - MLflow primarily kept track of the following:
+   - **Runs**: A run is a collection of parameters, metrics, labels, and artifacts related to the training process of the machine learning model.
+   - **Experiments**: This is where the details of the different runs are logged, for example, the start time, run, duration, etc. Also, you can compare different runs.
+   - **Models**: This is where you can keep track of good models. For example, if you run 100 experiments and get five good candidate models, then these candidate models can be pushed here. 
+   - `mlflow.set_tracking_uri(‘http://0.0.0.0:6006’)` to let the notebook know the location where our MLflow server was running.
 ### 2. Loading Data Sets and setting up the MLflow Server
 ### 3. PyCaret - Introduction and Setup
 ### 4. PyCaret - Model Creation and Interpretation
