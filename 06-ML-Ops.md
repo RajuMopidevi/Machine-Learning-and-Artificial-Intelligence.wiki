@@ -1032,6 +1032,14 @@ load_task = PythonOperator(
  - We can also set a downstream relation using the ‘>>’ operator and an upstream relation using the ‘<<’ operator.
 ### 9. Code debugging and Sanity Checks
  - A list of sanity checks that should be performed before finalising the pipeline
+   | Check | Airflow Command |
+   |-------| ----------------|
+   |Whether our DAG is showing up in the list of all dags in Airflow. NOTE: When you run the given command many DAGs will be listed. These DAGs are sample DAGs provided by default in Airflow. | `airflow dags list` |
+   |Whether the DAG has all the tasks that we defined | `airflow task list <dag_id>` |
+   |Whether the relationship between the tasks defined in the DAG is proper | `airflow task list <dag_id> -tree` |
+   |Whether the individual tasks are running properly | `airflow tasks test <dag_id> <task_id> <date>` |
+   |Initiates the scheduler in airflow that takes care of scheduling all the pipelines| `airflow scheduler` |
+   |get a GUI for airflow |  `airflow webserver --port <port number(6006/6007/6008/6009)>` |
 ### 10. Navigating Airflow's UI
 ### 11. Airflow's Architecture and Usescases
 ### 12. Session Summary
