@@ -1103,6 +1103,7 @@ EmailOperator( task_id='send_email',
                      subject='Data Pipeline Execution Finished', 
                       html_content=f"The execution of data pipeline is finished @ {timestamp}. Check Airflow Logs for more details or check SQLite Backend for Transformed Data", 
                      dag=dag)
+ ```
 ### 4. Executing the Data Pipeline and Checking Logs 
 # 6. Building Continuous Learning Infrastructure
 ## 1. Automating Production Pipelines With Airflow
