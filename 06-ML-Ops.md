@@ -938,20 +938,29 @@ last_login: It tells us the last login time of the user. A user who is not activ
 ### 4. Session Summary
 # 5. Automating Machine Learning Workflows
 ## 1. Introduction to automation using Airflow
-### 1. Module Overview
-### 2. Session Mindmap
-### 3. Introduction to Automation
-### 4. Introduction to Apache Airflow
-### 5. Directed Acyclic Graphs
-### 6. Tasks and Relations
-### 7. Organising Code 
-### 8. Modifying Inference Code
-### 9. Defining the Pipeline
-### 10. Defining Tasks and Relation 
-### 11. Code debugging and Sanity Checks
-### 12. Navigating Airflow's UI
-### 13. Airflow's Architecture and Usescases
-### 14. Session Summary
+### 1. Introduction to Automation
+ - When should you automate?
+   - We should automate whenever the following conditions are met:
+     - Repetitive: The process that we are trying to automate is repetitive.
+     - Non-unique: The process must be the same every time. If the process changes every time, we cannot automate it.
+ - What are the advantages of automation?
+   - Streamlined process
+   - Reduced errors
+   - Reduced costs      
+ - What are the types of automation in software engineering?
+   - **Schedule-based automation**: Schedule-based automation allows us to automatically trigger a process at a fixed interval of time irrespective of external factors. An example of this would be an Amazon user getting emails daily about the offers applicable on products on that particular day.
+   - **Event-based automation**: Event-based automation allows us to automatically trigger a process based on some external factors. An example of this would be an Amazon user getting emails to reset a password whenever the user forgets their password and clicks on “forgot password” while logging into their account.
+### 2. Introduction to Apache Airflow
+### 3. Directed Acyclic Graphs
+### 4. Tasks and Relations
+### 5. Organising Code 
+### 6. Modifying Inference Code
+### 7. Defining the Pipeline
+### 8. Defining Tasks and Relation 
+### 9. Code debugging and Sanity Checks
+### 10. Navigating Airflow's UI
+### 11. Airflow's Architecture and Usescases
+### 12. Session Summary
 ## 2. Automating Data Pipeline With Airflow
 ### 1. Session Overview
 ### 2. Initialising Airflow Server 
