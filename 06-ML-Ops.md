@@ -1120,10 +1120,44 @@ EmailOperator( task_id='send_email',
 # 6. Building Continuous Learning Infrastructure
 ## 1. Automating Production Pipelines With Airflow
 ### 1. Module Overview
-### 2. Session Introduction
-### 3. Automating the Model Building Pipeline
-### 4. Automating the Model Inference Pipeline
-### 5. Session Summary
+ - But why do we even need model building and inference pipelines?
+   - The model in production needs to handle all the variations in the incoming data in order to serve the end user continuously. However, there are situations where the model may perform worse and directly affect the business because of inaccurate predictions. During such instances, you need an automated model pipeline that can train the model with the additional/new data so that it can learn the new variations in the distribution of data. 
+### 2. Automating the Model Building Pipeline
+ - There are two pipelines present in the ml_pipeline category which you will be learning about.  These are the **model building pipeline** and **inference pipeline**.
+ - model building pipeline = data pipeline + op_model_training_with_tuning
+   - The reason for having similar tasks is that the model pipeline builds the machine learning model on the processed data (i.e., data on which various transformations and feature engineering are applied), which comes from the data pipeline
+ - pipeline_model_building.py
+   - Imported the required libraries and called the module_from_file function to load the utils.py file.
+   - Defined the name of the experiment in a variable called ‘experiment_name’. 
+   - Called the mlflow.set_tracking_uri function to tell MLflow the location/URL of the server where it is running or has been initiated. The URL of this server is stored in the ‘mlflow_tracking_uri’ variable.
+   - Note: The variables such as ‘experiment_name’ and ‘mflow_tracking_uri’ along with other variables are defined in the file ‘constants_model_building.py’ 
+   - Defined a try-except block, in which you called the logger.info method and mlflow.create_experiment function, respectively. The logger.info method logs a simple message stating that the experiment has been created, whereas the mlflow.create_experiment function creates an experiment with a name passed as an argument. Recall that in your case, you created an experiment with the name defined by the ‘experiment_name’ variable (which you had defined earlier). However, if there is any exception, then the code goes to the 'else' block.
+   - Called the mlflow.set_experiment function to set the experiment to 'active' in the environment. 
+   - Now, what is the difference between the mlflow.set_experiment and mlflow.create_experiment functions? The mlflow.create_experiment function creates an experiment and returns its ID. Let’s say you created an experiment named ‘new_experiment’. Now, to create a run under this experiment, you need to pass its ID to the mlflow.start_run function (which you will learn shortly). Now, the mlflow.set_experiment basically sets an experiment to active, and if no argument is passed to the mlflow.start_run function, then all the runs are launched under this experiment. If the experiment does not exist, then the mlflow.set_experiment function first creates it and then sets it to active. 
+   - Defined a DAG with the same parameters as the data pipeline except for the 'tag' argument. This time, the value that you passed to the tag parameter was ‘ml_pipeline’.
+   - Defined the **op_model_training_with_tuning** task. The different parameters passed to this function are as follows:
+     - task_id: ‘Model_Training_hpTuning’
+     - python_callable: get_train_model_hptune() function, which is defined in utils.py
+     - op_kwargs: {'db_path': db_path, 'db_file_name': db_file_name, 'drfit_db_name':drfit_db_name}
+     - dag: the DAG object that you created
+ - get_train_model_hptune() function 
+   - This function takes three arguments – db_path, db_file_name and drfit_db_name – and performs hyperparameter tuning for the lightbgm (lgbm) model.
+   - The function starts by establishing a connection with the database. It then reads the X (features) and y (target variable) from the X and y tables respectively. It then calls the train_test_split function over X and y, and divides them into X_train, X_test, y_train and y_test respectively.
+   - The function then creates indices of categories and stores them in the ‘index_of_categories’ variable. This is done so that the lgbm can perform the conversion of category columns into numerical ones.
+   - Then, it calls the StratifiedKFold function, which first generates the train/test indices and then uses these indices to split X and y into train and test dataframes, respectively. 
+   - Then, it defines various grid (learning_rate, objective etc) and model (objective, num_boost_round etc) parameters.
+After defining the grid and model parameters, it creates an LGBMClassifier object and sets model parameters using the set_params function.
+   - Then, it calls a BayesSearchCV function and creates a search object. Using this search object, it tries to fit on the estimator (mode passed) with randomly drawn parameters and stores the best model and the best score, respectively.
+   - Then, it runs a loop over the grid parameters dictionary (defined earlier) and prints their values for the best model. 
+ - The  get_train_model_hptune() function 
+   - uses the mlflow.start_run function to start a new run under a particular experiment. If no experiment name is passed to the mlflow.start_run function as an argument, it uses the experiment which has been set active by the mlflow.set_experiment function.
+   - Then, it calls the predict method over the best_model (estimator) and stores the result in the ‘y_pred’ variable.
+   - Then, it calls the mlflow.sklearn.log_model function to log the model at a specific path defined by the argument artifact_path.
+   - Then, it calls the mlflow.log_param function over the grid parameters dictionary and logs the hyperparameters.
+   - Then, it calculates different metrics, such as accuracy, precision, recall etc. and logs them using the mlflow.log_metric function.
+   - All the parameters, metrics and artifacts that get_train_model_hptune() logs can be checked on the MLflow dashboard.
+ - mlflow.create_experiments only creates an experiment, whereas mlflow.set_experiment sets an experiment to active, and if the experiment does not exist, then it first creates it and then sets it to active. Now, if no experiment ID is passed to the mlflow.start_run function, then it uses the experiment which has been set to active by mlflow.set_experimen
+### 3. Automating the Model Inference Pipeline
 ## 2. Automating Model Monitoring Pipeline With Airflow
 ### 1. Session Overview
 ### 2. Automating a Model Monitoring Pipeline: Part I 
