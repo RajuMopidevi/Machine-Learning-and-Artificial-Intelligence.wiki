@@ -832,7 +832,18 @@ Adopting monitoring and alerting: Monitoring is very important in the machine le
  - **database**: This folder will be used to store files related to the databases.  
  - **notebooks**: This folder contains the notebooks that will be used for EDA, feature engineering and finding the best model. Simply, you can think of it as a pre-production space where you will do all sorts of experiments and exploration.
  - **scripts**: In this folder, you will keep supporting scripts, functions, classes etc., which will be used in the data science and machine learning processes. For example, recall that the 'scripts' folders contain the utils.py file. All the functions that you are going to use in your notebooks are written in this file. 
+ - before loading the datasets, a series of steps were performed. 
+   - First, the path was set to the source folder using the command %cd home.
+   - Then, the !pwd command was executed to confirm that you were in the source folder. In the above case, the source folder is /home. 
+   - Then you defined this source folder as the root folder. 
+   - Finally, you defined the paths to other folders with respect to this root folder.
+ - some excepional cases while reading files
+  - An empty list is passed as an argument.
+  - The file does not exist at the given path.
+  - Currently, the function only reads .csv files. What if it is required to read data from a .json file or .txt file? 
 ### 3. Exploring Datasets
+ - Identify the relationship between data like one-to-one OR many-to-one or one-to-many or many-to-many etc
+ - Identify incorrect data. Example, some data cannot be zero, some data can not be NaN, some data can not be greater than other columns.
 ### 4. Compressing Data and Performing EDA
 ### 5. EDA Using Pandas Profiling
 ### 6. Feature Engineering
