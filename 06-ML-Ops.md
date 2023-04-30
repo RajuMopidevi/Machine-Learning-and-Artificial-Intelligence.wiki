@@ -1277,12 +1277,16 @@ streamlit run /home/dashboard/main.py --server.port 6008
    |Tokenized Words | `[ [“<start>”,”Those”,”are”,”sunflowers”,”<end>”], [“<start>”,”Tom”,”bought”,”a”,”new”,”car”,”<end>”],[“<start>”,”Can”,”you”,”please”,”call”,”me”,”tomorrow”,”<end>”]]` |
    |Converting the sentences to respective tokens | [ [2,71,1331,4231,3 ], [2, 73, 8, 3215, 55, 927, 3], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
    |post padding | [ [2,71,1331,4231,3,0,0,0 ], [2, 73, 8, 3215, 55, 927, 3,0], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
+ - BLEU (BiLingual Evaluation Understudy) is an evaluation metric for automatically evaluating a machine-translated text. The value of the  BLEU score determines the ‘difference’ between the predicted sentence from the high-quality reference translations and is represented by a value between zero and one
+ - In order to capture the quality of the prediction better the BLEU score is taken as a fraction of n-grams in the predicted sentence that appears in the ground truth. You can choose the number of words to be matched for example 1-gram matches or in pairs (2-gram) or triplets (3-grams) or (4-grams). The default BLEU calculates a score for up to 4-grams using uniform weights (thus called BLEU-4)
+
 ### 6. Implementing NMT using Tensorflow
  - Data pre-processing steps can be summarised as :
    - Create the tokenized vectors by tokenizing the sentences and stripping the input and output of extra unnecessary characters. This gives us a vocabulary of all of the unique words in the data. Keep the total number of sentences to 70000 for saving memory.
    - Add <sos> (start-of-sentence) and <eos> (end-of-sentence) to each sentences.
    - Create word-to-index and index-to-word mappings.
    - Pad all sequences to be the same length as the longest one.
+ - NMT implementation. We have seen that the model works very well for shorter sentences. However, whenever it is fed with longer sentences, the model fails to understand the context and performs poorly.
 ### 7. Summary
 ## 2. Attention-Based NMT Model
 ### 1. Intuition to Attention Mechanism
