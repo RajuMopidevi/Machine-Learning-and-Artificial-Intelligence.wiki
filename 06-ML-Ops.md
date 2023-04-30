@@ -1210,8 +1210,13 @@ mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-a
 airflow webserver --port 6007
  ```
  - Once the webserver is connected, run the scheduler on a separate terminal
-
-
+ ```shell
+airflow scheduler 
+ ```
+ - Once all the servers for MLflow and Airflow is connected, run the following command to open the Streamlit web page
+ ```shell
+streamlit run /home/dashboard/main.py --server.port 6008
+ ```
 ### 4. Creating a visualisation dashboard using Streamlit
 ### 5. Session Summary
 # 7. Application of DL in NLP - I
@@ -1273,6 +1278,11 @@ airflow webserver --port 6007
    |Converting the sentences to respective tokens | [ [2,71,1331,4231,3 ], [2, 73, 8, 3215, 55, 927, 3], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
    |post padding | [ [2,71,1331,4231,3,0,0,0 ], [2, 73, 8, 3215, 55, 927, 3,0], [2, 83, 91, 1, 645, 1253, 927, 3], ] |
 ### 6. Implementing NMT using Tensorflow
+ - Data pre-processing steps can be summarised as :
+   - Create the tokenized vectors by tokenizing the sentences and stripping the input and output of extra unnecessary characters. This gives us a vocabulary of all of the unique words in the data. Keep the total number of sentences to 70000 for saving memory.
+   - Add <sos> (start-of-sentence) and <eos> (end-of-sentence) to each sentences.
+   - Create word-to-index and index-to-word mappings.
+   - Pad all sequences to be the same length as the longest one.
 ### 7. Summary
 ## 2. Attention-Based NMT Model
 ### 1. Intuition to Attention Mechanism
