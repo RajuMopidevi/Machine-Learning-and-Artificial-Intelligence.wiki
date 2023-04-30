@@ -1201,6 +1201,17 @@ All the parameters, metrics and artifacts that get_train_model_hptune() logs can
    - If the level of the drift is between the secondary and tertiary thresholds, the model’s performance will worsen further. However, it is still not advisable to throw away the deployed model. Rather than training a new model, you can tune the model on the new data to learn the data distribution better.
    - If the level of the drift is beyond the tertiary threshold, then the deviation in the data is beyond the understanding of the current model. In this case, you have to go back to the development environment and perform the model experimentation to find another model that fits on the new data.
 ### 3. Automating a Model Monitoring Pipeline: Part II 
+ - Run MLflow server on a terminal
+ ```shell
+mlflow server --backend-store-uri='sqlite:///database/mlflow_v01.db' --default-artifact-root="/home/mlruns/" --port=6006 --host=0.0.0.0
+ ```
+ - Run Airflow server on another terminal
+ ```shell
+airflow webserver --port 6007
+ ```
+ - Once the webserver is connected, run the scheduler on a separate terminal
+
+
 ### 4. Creating a visualisation dashboard using Streamlit
 ### 5. Session Summary
 # 7. Application of DL in NLP - I
