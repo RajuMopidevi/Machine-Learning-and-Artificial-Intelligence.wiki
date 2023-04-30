@@ -1378,17 +1378,17 @@ Words of a similar family have similar embeddings. Therefore, if we get the word
 ### 8. Variants of Transformers
  - you can categorise the variants into three different categories:
    - Autoregressive models
-* * * They correspond to the decoder of the original transformer model.
-* * * They are pre-trained on the classic language modelling task: such as next word prediction. 
-* * * Their most natural application is text generation, e.g., the GPT family.
+     - They correspond to the decoder of the original transformer model.
+     - They are pre-trained on the classic language modelling task: such as next word prediction. 
+     - Their most natural application is text generation, e.g., the GPT family.
    - Autoencoding models
-* * * They correspond to the encoder of the original transformer model. 
-* * * They are pre-trained by masking the input tokens and training the model to reconstruct the original sentence. 
-* * * Their most natural application is sentence classification or token classification, e.g., the BERT family.
+     - They correspond to the encoder of the original transformer model. 
+     - They are pre-trained by masking the input tokens and training the model to reconstruct the original sentence. 
+     -  Their most natural application is sentence classification or token classification, e.g., the BERT family.
     - Sequence-to-sequence models 
-* * * They use both the encoder and the decoder of the original transformer.
-* * * Their most natural applications are translation, summarisation and question answering. 
-* * * The original transformer model is an example of such a model (only for translation). Other examples include T5, BART, etc.
+     - They use both the encoder and the decoder of the original transformer.
+     - Their most natural applications are translation, summarisation and question answering. 
+     - The original transformer model is an example of such a model (only for translation). Other examples include T5, BART, etc.
 
 ### 9. Summary
 ## 2. Fine-Tuning Transformers
