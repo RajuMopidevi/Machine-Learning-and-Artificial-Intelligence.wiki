@@ -1166,9 +1166,40 @@ After defining the grid and model parameters, it creates an LGBMClassifier objec
    - Loaded the test data and apply the .predict() and .predict_proba() methods to generate the predictions and their probabilities, respectively
    - Mapped their index with their respective msno to accurately track each member ID and their predictions. This is done through column index_msno_mapping from the test data. 
    - Once all the columns were merged, you stored the final predictions in the database for further analysis
+### 3. Summary
+
+ - Model Building Pipeline
+   - You learnt about the different tasks(operators) present in the model buulding pipeline. They are mainly the same as the tasks of the data pipeline, except for one task. The reason for having similar tasks is because of the fact that the model pipeline builds the machine learning model on the processed data (i.e., data on which various transformations and feature engineering are applied), which comes from the data pipeline. The new task which has been added to the model pipeline is op_model_training_with_tuning.
+   - The op_model_training_with_tuning task, calls the get_train_model_hptune() function as the python_callable argument to perform the model tuning operation.
+   - The  get_train_model_hptune()  function uses the mlflow.start_run function to start a new run under a particular experiment. If no experiment name is passed to the mlflow.start_run function as an argument, it uses the experiment which has been set active by the mlflow.set_experiment function.
+   - The function calls the predict method over the best_model (estimator) and stores the result in the ‘y_pred’ variable.
+Once the prediction is generated, it calls the mlflow.sklearn.log_model function to log the model at a specific path defined by the argument artifact_path.
+   - After logging the model, the function calls the mlflow.log_param function over the grid parameters dictionary and logs the hyperparameters.
+   - Then, it calculates different metrics, such as accuracy, precision, recall etc. and logs them using the mlflow.log_metric function.
+All the parameters, metrics and artifacts that get_train_model_hptune() logs can be checked on the MLflow dashboard.
+ 
+
+ - Model Inference Pipeline
+   - Once you have built this pipeline, the next step is to use the trained model for serving the predictions to the end user. This will be the model inference pipeline and the active pipeline for your entire ML system.
+   -  The model inference pipeline extracts the trained model from the path given in the 'ml_flow_model_path' variable (present in the constants file). Once loaded, the pipeline will use the trained model to serve the predictions through the operator op_predict_data, which calls the get_predict() function to generate the predictions for the batch input data. 
+   - The get_predict() function loads the model using mlflow.sklearn.load_model() and the path given in the ‘ml_flow_model_path’ variable (present in the constants file).
+   - Once the model is loaded, it applies the .predict() and .predict_proba() methods on the input data to generate the predictions and their probabilities, respectively.
+   - The function maps the generated predictions with the user ids and stores the resulting data in the database for further analysis.
 ## 2. Automating Model Monitoring Pipeline With Airflow
 ### 1. Session Overview
+ - What is the need for a model monitoring pipeline?
+   - A business needs to serve the input data with accurate predictions; otherwise, its revenue will be largely affected
 ### 2. Automating a Model Monitoring Pipeline: Part I 
+ - there are four pipelines in the production environment:
+   1. Data_End2End_Processing
+   2. Model_Building_pipeline
+   3. Inference
+   4. Drift_pipeline (Model Monitoring pipeline)
+ - Drift pipeline performs the following actions
+   - If the level of the drift is below the primary threshold, then no action is needed, considering that the model will be able to handle the minor deviations in the incoming data.
+   - If the level of the drift is between the primary and secondary thresholds, the model will not be able to accurately predict on the new data. In such a situation, the drift pipeline should train the model again on the new data to learn the recent data distribution. 
+   - If the level of the drift is between the secondary and tertiary thresholds, the model’s performance will worsen further. However, it is still not advisable to throw away the deployed model. Rather than training a new model, you can tune the model on the new data to learn the data distribution better.
+   - If the level of the drift is beyond the tertiary threshold, then the deviation in the data is beyond the understanding of the current model. In this case, you have to go back to the development environment and perform the model experimentation to find another model that fits on the new data.
 ### 3. Automating a Model Monitoring Pipeline: Part II 
 ### 4. Creating a visualisation dashboard using Streamlit
 ### 5. Session Summary
