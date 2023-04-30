@@ -1158,6 +1158,14 @@ After defining the grid and model parameters, it creates an LGBMClassifier objec
    - All the parameters, metrics and artifacts that get_train_model_hptune() logs can be checked on the MLflow dashboard.
  - mlflow.create_experiments only creates an experiment, whereas mlflow.set_experiment sets an experiment to active, and if the experiment does not exist, then it first creates it and then sets it to active. Now, if no experiment ID is passed to the mlflow.start_run function, then it uses the experiment which has been set to active by mlflow.set_experimen
 ### 3. Automating the Model Inference Pipeline
+ - If process flags for Prediction is 1(ON)
+   - Called the mlflow.set_tracking_uri() function to inform MLflow of the location/URL of the server where it is running or has been initiated
+   - The URL of this server is stored in the ‘mlflow_tracking_uri’ variable.
+   - Note: The variables such as ‘experiment_name’ and ‘mflow_tracking_uri’, along with other variables, are defined in the file ‘constants_model_building.py’. 
+   - Loaded the model using mlflow.sklearn.load_model() and the path given in the ‘ml_flow_model_path’ variable (present in the constants file)
+   - Loaded the test data and apply the .predict() and .predict_proba() methods to generate the predictions and their probabilities, respectively
+   - Mapped their index with their respective msno to accurately track each member ID and their predictions. This is done through column index_msno_mapping from the test data. 
+   - Once all the columns were merged, you stored the final predictions in the database for further analysis
 ## 2. Automating Model Monitoring Pipeline With Airflow
 ### 1. Session Overview
 ### 2. Automating a Model Monitoring Pipeline: Part I 
